@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fittory · 학습용 동작 수집</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#15263b;font:16px system-ui,sans-serif}main{max-width:1200px;margin:32px auto;padding:0 24px}h1{font-size:30px;margin:8px 0}p{line-height:1.7}.muted,small{color:#5c6c80}.grid{display:grid;grid-template-columns:350px 1fr;gap:20px}.card{background:white;padding:24px;border:1px solid #dce3ea;border-radius:16px;margin-bottom:18px}label{display:block;margin:14px 0 6px}input,select,button{font:inherit;padding:10px;border:1px solid #bcc9d7;border-radius:8px;max-width:100%}input,select{width:100%}input[type=checkbox]{width:auto}button{background:white;cursor:pointer}button:disabled{opacity:.42;cursor:default}.buttons{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.primary{background:#235dd3;color:white;border-color:#235dd3}.stop{background:#ae3641;color:white;border-color:#ae3641}#preview{width:100%;max-height:65vh;object-fit:contain;display:block;border-radius:10px;background:#142439}#framing{padding:12px;background:#edf3ff;border-radius:8px}#telemetry{font-variant-numeric:tabular-nums;white-space:pre-line}#placeholder{padding:90px 20px;background:#142439;color:#c9d7eb;text-align:center;border-radius:10px}#badge{font-weight:bold;color:#235dd3}#error{color:#a82135;white-space:pre-wrap}#result{white-space:pre-wrap;overflow-wrap:anywhere}#clock{font-variant-numeric:tabular-nums;font-size:28px}dt{font-weight:600;margin-top:12px}dd{margin:4px 0;line-height:1.6}a{color:#235dd3}[hidden]{display:none!important}@media(max-width:800px){.grid{grid-template-columns:1fr}}
+</style>
+<main>
+<small>FITTORY / 학습용 동작 수집 · 평가 실행과 별도</small><h1>동작 수집 · 촬영하고 사람이 정답을 확인하세요</h1>
+<p class="muted">① 운동·촬영자 선택 → ② 카메라 연결 및 구도 확인 → ③ 촬영 시작 → ④ 종료·저장 → ⑤ 실제 동작 라벨 확인</p>
+<div class="grid"><section><div class="card"><h2>촬영 설정</h2>
+<label for="exercise">이번 클립의 목표 운동</label><select id="exercise"></select>
+<label for="participant">촬영자 ID</label><input id="participant" value="p01" pattern="[A-Za-z0-9_-]+">
+<label for="session">촬영 세션 ID</label><input id="session" value="s01">
+<small>같은 사람은 같은 촬영자 ID. 독립된 촬영 세션을 시작할 때 세션 ID를 바꿉니다.</small>
+<label for="frontLeg">제자리 런지의 앞발</label><select id="frontLeg"><option value="unspecified">선택 안 함 / 해당 없음</option><option value="left">왼발이 앞</option><option value="right">오른발이 앞</option></select>
+<label for="cameraView">카메라 시점</label><select id="cameraView"><option value="unspecified">선택 안 함</option><option value="front">정면</option><option value="oblique">사선</option><option value="side">측면</option></select>
+<label for="captureNotes">촬영 메모 (선택)</label><input id="captureNotes" maxlength="1000" placeholder="예: 조명, 가림, 평소 동작 범위">
+<label for="seconds">자동 종료 시간 (초)</label><input id="seconds" type="number" value="60" min="1" max="3600">
+<label for="camera">카메라 번호</label><input id="camera" type="number" value="0" min="0">
+<label for="resolution">촬영 해상도</label><select id="resolution"><option value="1280x720">1280×720 · 기본</option><option value="640x480">640×480 · 4:3 비교</option><option value="1920x1080">1920×1080</option><option value="0x0">카메라 기본값</option></select>
+<label for="fps">요청 FPS</label><select id="fps"><option value="30">30</option><option value="15">15</option><option value="60">60</option><option value="0">카메라 기본값</option></select>
+<label for="rotation">영상 방향 보정</label><select id="rotation"><option value="0">회전 없음</option><option value="90">시계 방향 90°</option><option value="180">180°</option><option value="270">시계 방향 270°</option></select><small>카메라를 실제로 돌려 설치한 경우에만 방향을 보정하세요. 영상 회전·해상도 변경이 렌즈 화각을 넓히지는 않습니다.</small>
+<label><input id="saveVideo" type="checkbox"> 원본 영상도 로컬 저장</label><small>기본은 관절만 저장합니다. 영상을 함께 저장하면 동작과 경계를 검토하기 편합니다.</small>
+</div><div class="card"><h3 id="guideTitle">촬영 안내</h3><p id="guide"></p><details><summary>운동 단계의 경계 기준</summary><dl id="boundaries"></dl><p id="repEnd"></p></details></div></section>
+<section><div class="card"><span id="badge" role="status">카메라 꺼짐</span> · <span id="clock">0.0초</span><div class="buttons">
+<button id="connect">카메라 연결·미리보기</button><button id="start" class="primary" disabled>촬영 시작</button><button id="stop" class="stop" disabled>촬영 종료·저장</button></div>
+<div id="placeholder">카메라 연결 버튼을 누르면 미리보기가 표시됩니다.<br>촬영 시작 전에는 데이터가 저장되지 않습니다.</div><img id="preview" alt="현재 카메라 미리보기" hidden>
+<p id="framing" role="status">카메라 연결 후 필요한 부위가 보이는지 확인합니다. 자세 정확도 평가는 아닙니다.</p><p id="telemetry" class="muted"></p><p id="hint">한 번의 시작·종료가 한 클립입니다. 한 클립 안에서 운동을 여러 번 반복해도 됩니다.</p><p id="error" role="alert"></p>
+</div><div class="card"><h3>저장 및 정답 확인</h3><p id="result">아직 새 촬영이 없습니다. 선택한 운동은 촬영 의도이며 자동 정답이 아닙니다.</p>
+<button id="review">선택한 운동의 라벨 화면 열기</button> <a id="reviewLink" target="_blank" rel="noopener" hidden>라벨 화면으로 이동</a>
+<p class="muted">영상 또는 관절을 재생해 한 반복의 시작·끝을 지정하고, 반복별 운동·자세 라벨을 사람이 입력한 뒤 ‘주석 저장’을 누르세요. 단계 라벨은 별도입니다. 촬영이나 저장만으로 모델이 학습되지는 않습니다.</p></div>
+<details class="card"><summary>수집·평가·학습은 어떻게 다른가요?</summary><p>이 화면은 관절과 선택적 영상을 저장합니다. start_evaluation.py는 이미 학습한 모델로 동작을 평가합니다. 수집한 자료는 사람이 반복별 정답을 검토한 뒤 학습 데이터로 변환하고, 사람별 분할을 고정해 별도로 학습해야 합니다. 현재 게임 모델의 가중치는 여기서 자동으로 바뀌지 않습니다. 양팔 올리기는 이전 수집 기능이며 현재 게임 모델의 대상은 아닙니다.</p></details>
+</section></div></main>
+<script>
+const $=id=>document.getElementById(id),token='__TOKEN__';let catalog=[],busy=false,state='idle',previewEpoch=0;
+const names={idle:'카메라 꺼짐',connecting:'카메라 연결 중',preview:'미리보기 · 저장 안 함',starting:'촬영 시작 중',recording:'● 촬영 중',stopping:'종료 및 파일 정리 중',saved:'저장 완료 · 카메라 꺼짐',cancelled:'미리보기 종료 · 저장 없음',error:'오류 · 카메라 종료'};
+const active=()=>['connecting','preview','starting','recording','stopping'].includes(state);
+async function api(path,body){const r=await fetch(path,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-Jellygym-Token':token},body:JSON.stringify(body)});const j=await r.json();if(!r.ok)throw Error(j.error||'요청 실패');return j}
+function controls(){for(const id of ['exercise','participant','session','seconds','camera','saveVideo','resolution','fps','rotation','frontLeg','cameraView','captureNotes'])$(id).disabled=active()||busy;$('frontLeg').disabled=active()||busy||$('exercise').value!=='lunge';$('connect').disabled=active()||busy;$('start').disabled=state!=='preview'||busy;$('stop').disabled=!['connecting','preview','starting','recording'].includes(state)||busy;$('review').disabled=active()||busy;$('stop').textContent=['connecting','preview'].includes(state)?'미리보기 종료 (저장 없음)':'촬영 종료·저장'}
+function guide(){const c=catalog.find(c=>c.id===$('exercise').value);if(!c)return;$('guideTitle').textContent=c.name+' 촬영 안내';$('guide').textContent=c.guide;$('boundaries').replaceChildren();for(const [key,value]of Object.entries(c.boundaries)){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=key;dd.textContent=value;$('boundaries').append(dt,dd)}$('repEnd').textContent='반복 완료: '+c.rep_end;$('reviewLink').hidden=true;if(c.id!=='lunge')$('frontLeg').value='unspecified';controls()}
+async function act(path,payload){busy=true;controls();$('error').textContent='';try{const r=await api(path,payload);await poll(false);return r}catch(e){$('error').textContent=e.message;return null}finally{busy=false;controls()}}
+$('connect').onclick=()=>act('/api/connect',{exercise:$('exercise').value,participant:$('participant').value.trim(),session:$('session').value.trim(),seconds:Number($('seconds').value),camera:Number($('camera').value),save_video:$('saveVideo').checked,context:{front_leg:$('exercise').value==='lunge'?$('frontLeg').value:'unspecified',camera_view:$('cameraView').value,...($('captureNotes').value.trim()?{notes:$('captureNotes').value.trim()}:{})},camera_options:{width:Number($('resolution').value.split('x')[0]),height:Number($('resolution').value.split('x')[1]),fps:Number($('fps').value),rotation:Number($('rotation').value)}});
+$('start').onclick=()=>act('/api/start',{});$('stop').onclick=()=>act('/api/stop',{});$('exercise').onchange=guide;
+$('review').onclick=async()=>{const r=await act('/api/review',{exercise:$('exercise').value});if(r){$('reviewLink').href=r.url;$('reviewLink').hidden=false;window.open(r.url,'_blank','noopener')}};
+async function poll(repeat=true){try{const s=await api('/api/status');if(state!==s.state&&!['preview','starting','recording'].includes(s.state))previewEpoch++;state=s.state;showDiagnostics(s.diagnostics);$('badge').textContent=names[state]||state;$('clock').textContent=s.elapsed.toFixed(1)+'초';if(!s.preview_available){$('preview').hidden=true;$('preview').removeAttribute('src');$('placeholder').hidden=false}if(s.selection&&active()){$('exercise').value=s.selection.exercise;for(const k of ['participant','session','seconds','camera'])$(k).value=s.selection[k];$('saveVideo').checked=s.selection.save_video;$('frontLeg').value=s.selection.context?.front_leg||'unspecified';$('cameraView').value=s.selection.context?.camera_view||'unspecified';$('captureNotes').value=s.selection.context?.notes||'';if(s.selection.camera_options){const o=s.selection.camera_options;$('resolution').value=`${o.width}x${o.height}`;$('fps').value=o.fps;$('rotation').value=o.rotation}guide()}if(s.error)$('error').textContent=s.error;if(s.result){const m=s.result.meta,q=m.capture_quality;const rate=q?.tracking_valid_fraction;const name=catalog.find(c=>c.id===s.selection.exercise)?.name||m.exercise;$('result').textContent=`${name} · ${m.participant_id}/${m.session_id}\n${m.duration_s.toFixed(2)}초 · ${m.frame_count}프레임\n${s.result.path}\n필수 관절 유효 비율: ${rate==null?'측정 없음':(rate*100).toFixed(1)+'%'} (운동 정확도 아님)\n자동 정답 없음. 라벨 화면에서 실제 동작을 확인하세요.`}else if(state==='cancelled')$('result').textContent='미리보기를 종료했습니다. 새 파일은 만들지 않았습니다.';controls()}catch(e){$('error').textContent='서버 연결 오류: '+e.message+' · 화면 연결이 15초 이상 끊기면 촬영을 종료합니다.'}finally{if(repeat)setTimeout(poll,300)}}
+function showDiagnostics(d){
+ if(!d){$('telemetry').textContent='';$('framing').textContent='카메라 연결 후 필요한 부위가 보이는지 확인합니다. 자세 정확도 평가는 아닙니다.';return}
+ const c=d.camera,fmt=v=>v==null?'측정 중':Number(v).toFixed(1);
+ $('framing').textContent=d.framing.message;
+ $('framing').style.background=d.framing.state==='ready'?'#e5f5e9':'#fff3db';
+ $('telemetry').textContent=`실제 영상 ${c.frame_width}×${c.frame_height} · 카메라 관측 ${fmt(c.observed_fps)} FPS · 처리 ${fmt(d.processed_fps)} FPS\n관절 추출 ${fmt(d.pose_inference_ms)} ms · 프레임 수신→결과 ${fmt(d.capture_to_result_ms)} ms · 최신 프레임 선택으로 건너뜀 ${d.skipped_source_frames}개\n요청한 촬영 모드는 장치에 따라 다르게 적용될 수 있습니다. 지연은 센서·브라우저·게임 표시 시간을 포함하지 않습니다.`;
+}
+// At most one image fetch/decode at a time; never queue old preview frames.
+async function previewLoop(){
+ const begin=performance.now(),epoch=previewEpoch;
+ if(active()){
+  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),2000);
+  let url=null;
+  try{
+   const response=await fetch('/api/preview',{signal:controller.signal,cache:'no-store'});
+   if(response.status===200){
+    url=URL.createObjectURL(await response.blob());
+    const image=new Image();image.src=url;await image.decode();
+    if(epoch===previewEpoch&&active()){
+     const previous=$('preview').dataset.objectUrl;
+     $('preview').src=url;$('preview').dataset.objectUrl=url;url=null;
+     $('preview').hidden=false;$('placeholder').hidden=true;
+     if(previous)URL.revokeObjectURL(previous);
+    }
+   }
+  }catch(e){/* Status polling reports disconnects; next image request retries. */}
+  finally{clearTimeout(timeout);if(url)URL.revokeObjectURL(url)}
+ }else if($('preview').dataset.objectUrl){URL.revokeObjectURL($('preview').dataset.objectUrl);delete $('preview').dataset.objectUrl}
+ setTimeout(previewLoop,active()?Math.max(0,33-(performance.now()-begin)):200);
+}
+previewLoop();
+(async()=>{try{catalog=await api('/api/catalog');for(const c of catalog)$('exercise').add(new Option(c.name,c.id));guide();poll()}catch(e){$('error').textContent=e.message}})();
+</script></html>

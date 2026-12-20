@@ -1,0 +1,482 @@
+{
+ "T_GH_Icon_Book": {
+  "src": "m06_tutorial_start.png",
+  "box": [
+   487,
+   276,
+   536,
+   320
+  ],
+  "offset": [
+   488,
+   280
+  ],
+  "size_px": [
+   54,
+   42
+  ]
+ },
+ "T_GH_Step_Warmup": {
+  "src": "tools/make_hipcircle_icon.py (drawn, 12/06)",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   52,
+   48
+  ]
+ },
+ "T_GH_Step_Squat": {
+  "src": "m06_tutorial_start.png",
+  "box": [
+   725,
+   408,
+   773,
+   455
+  ],
+  "offset": [
+   728,
+   412
+  ],
+  "size_px": [
+   48,
+   46
+  ]
+ },
+ "T_GH_Step_Oblique": {
+  "src": "m06_tutorial_start.png",
+  "box": [
+   908,
+   408,
+   947,
+   456
+  ],
+  "offset": [
+   913,
+   412
+  ],
+  "size_px": [
+   34,
+   47
+  ]
+ },
+ "T_GH_Step_Lunge": {
+  "src": "m06_tutorial_start.png",
+  "box": [
+   1073,
+   402,
+   1131,
+   458
+  ],
+  "offset": [
+   1077,
+   405
+  ],
+  "size_px": [
+   55,
+   56
+  ]
+ },
+ "T_GH_Chevron": {
+  "src": "m06_tutorial_start.png",
+  "box": [
+   652,
+   438,
+   672,
+   462
+  ],
+  "offset": [
+   657,
+   444
+  ],
+  "size_px": [
+   14,
+   18
+  ]
+ },
+ "T_GH_Icon_Flag": {
+  "src": "m09_chapter_start.png",
+  "box": [
+   512,
+   382,
+   554,
+   431
+  ],
+  "offset": [
+   512,
+   385
+  ],
+  "size_px": [
+   46,
+   48
+  ]
+ },
+ "T_GH_Icon_Home": {
+  "src": "m09_chapter_start.png",
+  "box": [
+   1080,
+   526,
+   1136,
+   574
+  ],
+  "offset": [
+   1083,
+   526
+  ],
+  "size_px": [
+   59,
+   52
+  ]
+ },
+ "T_GH_Icon_Check": {
+  "src": "m08_tutorial_clear.png",
+  "box": [
+   666,
+   385,
+   723,
+   442
+  ],
+  "offset": [
+   669,
+   387
+  ],
+  "size_px": [
+   60,
+   59
+  ]
+ },
+ "T_GH_Icon_Retry": {
+  "src": "m08_tutorial_clear.png",
+  "box": [
+   1000,
+   488,
+   1050,
+   540
+  ],
+  "offset": [
+   1004,
+   492
+  ],
+  "size_px": [
+   48,
+   48
+  ]
+ },
+ "T_GH_Card_JumpSquat": {
+  "src": "m10_running_hud.png",
+  "box": [
+   1326,
+   114,
+   1382,
+   210
+  ],
+  "offset": [
+   1332,
+   118
+  ],
+  "size_px": [
+   49,
+   102
+  ]
+ },
+ "T_GH_Card_Oblique": {
+  "src": "m06_tutorial_start.png",
+  "box": [
+   908,
+   408,
+   947,
+   456
+  ],
+  "offset": null,
+  "size_px": [
+   72,
+   102
+  ]
+ },
+ "T_GH_Card_HipCircle": {
+  "src": "tools/make_hipcircle_icon.py (drawn, 12/06)",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   75,
+   102
+  ]
+ },
+ "T_GH_Card_Lunge": {
+  "src": "m06_tutorial_start.png",
+  "box": [
+   1073,
+   402,
+   1131,
+   458
+  ],
+  "offset": null,
+  "size_px": [
+   103,
+   102
+  ]
+ },
+ "T_GH_Card_Squat": {
+  "src": "m10_running_hud.png",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   49,
+   82
+  ]
+ },
+ "T_GH_Gauge_Key": {
+  "src": "m05_wind_gauge.png",
+  "box": [
+   40,
+   14,
+   146,
+   110
+  ],
+  "offset": [
+   45,
+   19
+  ],
+  "size_px": [
+   97,
+   87
+  ]
+ },
+ "T_GH_Gauge_CellOn": {
+  "src": "m05_wind_gauge.png",
+  "box": [
+   183,
+   24,
+   330,
+   102
+  ],
+  "offset": [
+   186,
+   26
+  ],
+  "size_px": [
+   141,
+   73
+  ]
+ },
+ "T_GH_Gauge_CellOff": {
+  "src": "m05_wind_gauge.png",
+  "box": [
+   748,
+   24,
+   884,
+   102
+  ],
+  "offset": [
+   750,
+   26
+  ],
+  "size_px": [
+   130,
+   74
+  ]
+ },
+ "T_GH_Demo_Squat": {
+  "src": "m07_exercise_panel.png",
+  "box": [
+   989,
+   305,
+   1283,
+   605
+  ],
+  "offset": null,
+  "size_px": [
+   338,
+   450
+  ]
+ },
+ "T_GH_Demo_Oblique": {
+  "src": "source/T_UI_Oblique_Tile.png",
+  "box": [
+   92,
+   92,
+   1162,
+   1160
+  ],
+  "offset": null,
+  "size_px": [
+   338,
+   450
+  ]
+ },
+ "T_GH_CamMask9": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   64,
+   64
+  ]
+ },
+ "T_GH_Box9_Panel": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   46,
+   46
+  ]
+ },
+ "T_GH_Box9_Card": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   46,
+   46
+  ]
+ },
+ "T_GH_Box9_Gauge": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   48,
+   48
+  ]
+ },
+ "T_GH_Box9_Badge": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   48,
+   48
+  ]
+ },
+ "T_GH_Box9_DemoFrame": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_CamFrame": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_CheckBar": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_StepBox": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_HomeBtnN": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_HomeBtnH": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_HomeBtnP": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_RetryBtnN": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_RetryBtnH": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Box9_RetryBtnP": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   38,
+   38
+  ]
+ },
+ "T_GH_Step_Obstacle": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   54,
+   52
+  ]
+ },
+ "T_GH_Panel9": {
+  "src": "",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   128,
+   128
+  ]
+ },
+ "T_GH_Demo_HipCircle": {
+  "src": "../WarmupCard/T_UI_Warmup_Hip_Circle_Tile.png",
+  "box": [
+   254,
+   131,
+   1000,
+   1126
+  ],
+  "offset": null,
+  "size_px": [
+   338,
+   450
+  ]
+ },
+ "T_GH_Icon_HipCircle": {
+  "src": "textures/T_GH_Card_HipCircle.png (yellow)",
+  "box": null,
+  "offset": null,
+  "size_px": [
+   128,
+   128
+  ]
+ }
+}

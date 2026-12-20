@@ -1,0 +1,38 @@
+{
+  "original_dataset": "UI-PRMD",
+  "original_doi": "10.3390/data3010002",
+  "original_license": "Open Data Commons Public Domain Dedication and License 1.0 (paper statement)",
+  "original_host_status": "403 during this acquisition",
+  "redistributor": "EGCN / Yu et al., IJCAI 2022",
+  "repository": "https://github.com/bruceyo/EGCN",
+  "commit": "13e99a5ec9182ac9c12acf12f344a5416cf95c1f",
+  "archive_url": "https://drive.usercontent.google.com/download?id=1bGVFdyi-ZaTX9UGBV9EnuuBSS8i1iSqq&export=download&confirm=t",
+  "archive_sha256": "c7ee4ff0b9b3b1c1c6e6f238c4a676c8564dbed72c124a3ae17de873d1de8e9f",
+  "bytes": 65913658,
+  "checksum_kind": "locally recorded SHA256; not an original-author signature",
+  "selection": "A01 deep squat; C01 correct, C02 incorrect; 180 segmented repetitions, 10 subject IDs",
+  "coordinate_contract": "22 joints; xyz are local offsets; ab_xyz in columns 6..8 are absolute positions",
+  "source_documents": [
+    {
+      "url": "https://raw.githubusercontent.com/bruceyo/EGCN/13e99a5ec9182ac9c12acf12f344a5416cf95c1f/README.md",
+      "path": "source/README.md",
+      "sha256": "dbfc0a3df63f623e66ddd00048e5ba9bf283b9e88c2dac0a1b496cd3b559e5e7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bruceyo/EGCN/13e99a5ec9182ac9c12acf12f344a5416cf95c1f/LICENSE",
+      "path": "source/LICENSE",
+      "sha256": "610e56075fb38be52ec7740beb4a50681035e946dd4f97bcff417c6f25264051"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bruceyo/EGCN/13e99a5ec9182ac9c12acf12f344a5416cf95c1f/tools/gen/ui_prmd_read.py",
+      "path": "source/tools/gen/ui_prmd_read.py",
+      "sha256": "a957ffac69ba90e71c6ba6a841afead1f6301046375fe8d776ebcfd0dad9f91b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/bruceyo/EGCN/13e99a5ec9182ac9c12acf12f344a5416cf95c1f/tools/gen/ui_prmd_gendata_cv_cs.py",
+      "path": "source/tools/gen/ui_prmd_gendata_cv_cs.py",
+      "sha256": "72a02e29afdcb84860b983f47e5cdb08cda0852f518b67e07e5febb03091397e"
+    }
+  ],
+  "demographics_verified": false
+}

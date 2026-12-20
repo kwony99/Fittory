@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "exercise": "lunge",
+  "labels": [
+    "ready",
+    "raising",
+    "holding",
+    "lowering",
+    "other"
+  ],
+  "preprocess": {
+    "version": "causal-shoulder-v1",
+    "joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "required_joints": [
+      11,
+      12,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "fps": 20,
+    "window_seconds": 1.2,
+    "visibility_threshold": 0.5,
+    "presence_threshold": 0.5,
+    "min_shoulder_width": 0.05,
+    "max_fill_seconds": 0.15,
+    "max_gap_seconds": 0.3,
+    "min_valid_fraction": 0.8
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 50,
+    "patience": 8,
+    "stride_seconds": 0.1,
+    "seed": 42,
+    "class_weighting": true
+  },
+  "model": {
+    "hidden": 48,
+    "dropout": 0.15
+  },
+  "inference": {
+    "min_score": 0.6,
+    "min_margin": 0.15,
+    "stable_seconds": 0.12,
+    "recovery_seconds": 0.3,
+    "min_hold_seconds": 0
+  },
+  "counter": {
+    "cycle": [
+      "ready",
+      "lowering",
+      "holding",
+      "raising",
+      "ready"
+    ],
+    "hold_label": "holding",
+    "optional_phases": [
+      "holding"
+    ]
+  },
+  "baseline": {
+    "lookback_seconds": 0.2,
+    "ready_knee_degrees": 160,
+    "holding_knee_degrees": 115,
+    "speed_degrees_per_s": 20,
+    "max_asymmetry_degrees": 35
+  },
+  "collection": {
+    "name": "제자리 런지",
+    "preview_hint": "Keep both knees and ankles visible in a fixed split stance.",
+    "guide": "한 발을 뒤로 놓고 몸을 세워 준비 → 발 위치를 고정한 채 두 무릎을 굽혀 내려가기 → 같은 발 배치로 처음 높이까지 올라오기. 한 클립에는 같은 앞발로 반복하고 반대쪽은 새 클립으로 촬영하세요. 양쪽 무릎·발목이 가려지지 않게 구도를 확인합니다.",
+    "boundaries": {
+      "ready": "발을 앞뒤로 고정하고 몸을 세운 준비 자세",
+      "lowering": "두 무릎을 굽혀 골반이 내려가기 시작한 때부터 하강이 끝날 때까지",
+      "holding": "낮은 자세에서 실제로 멈춘 구간. 바로 올라왔으면 만들지 않습니다",
+      "raising": "낮은 자세에서 올라가기 시작한 때부터 처음 높이로 돌아올 때까지",
+      "other": "걷기, 발 바꾸기, 다른 운동 등 제자리 런지 반복이 아닌 움직임"
+    },
+    "rep_end": "앞뒤 발 위치를 유지한 채 처음의 높은 준비 자세로 돌아온 순간"
+  }
+}

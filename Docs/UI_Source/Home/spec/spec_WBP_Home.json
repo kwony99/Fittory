@@ -1,0 +1,1151 @@
+{
+"name": "WBP_Home",
+"src": "m1_home.png",
+"els": [
+{
+"type": "group",
+"name": "TopBar",
+"rect": [
+20,
+10,
+1650,
+84
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": true,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "TopBarBg",
+"rect": [
+20,
+10,
+1650,
+84
+],
+"fill": [
+19,
+34,
+54,
+0.94
+],
+"outline": [
+98,
+107,
+122,
+1.0
+],
+"ow": 1.5,
+"radii": [
+22,
+22,
+22,
+22
+],
+"parent": "TopBar",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Logo",
+"tex": "T_UI_Logo_Fittory",
+"rect": [
+86.0,
+12.0,
+301.9666666666667,
+75.57083333333333
+],
+"tint": null,
+"parent": "TopBar",
+"anchor": null,
+"tex_px": [
+248,
+73
+]
+},
+{
+"type": "button",
+"name": "Btn_TopPlay",
+"rect": [
+340,
+22,
+522,
+72
+],
+"style": "orange",
+"rad": 25,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "TopBar",
+"anchor": null
+},
+{
+"type": "img",
+"name": "TopPlayIcon",
+"tex": "T_UI_Icon_Play",
+"rect": [
+374.0,
+34.0,
+400.0,
+61.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Btn_TopPlay",
+"anchor": null,
+"tex_px": [
+49,
+56
+]
+},
+{
+"type": "text",
+"name": "TopPlayText",
+"s": "플레이",
+"weight": "Bold",
+"px": 24.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+422.0,
+28
+],
+"align": "L",
+"lh": 35,
+"adv": 66.234375,
+"parent": "Btn_TopPlay",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_Locker",
+"rect": [
+556,
+22,
+708,
+72
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "TopBar",
+"anchor": null
+},
+{
+"type": "img",
+"name": "LockerIcon",
+"tex": "T_UI_Icon_Locker",
+"rect": [
+565.0,
+25.0,
+606.8,
+67.67083333333333
+],
+"tint": null,
+"parent": "Btn_Locker",
+"anchor": null,
+"tex_px": [
+48,
+49
+]
+},
+{
+"type": "text",
+"name": "LockerText",
+"s": "라커룸",
+"weight": "Bold",
+"px": 24.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+626.0,
+28
+],
+"align": "L",
+"lh": 35,
+"adv": 66.234375,
+"parent": "Btn_Locker",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "CoinIcon",
+"tex": "T_UI_Icon_Coin",
+"rect": [
+1372.0,
+25.0,
+1419.8958333333333,
+70.28333333333333
+],
+"tint": null,
+"parent": "TopBar",
+"anchor": [
+1,
+0
+],
+"tex_px": [
+55,
+52
+]
+},
+{
+"type": "text",
+"name": "CoinText",
+"s": "1,250",
+"weight": "Medium",
+"px": 26.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1443.0,
+25
+],
+"align": "L",
+"lh": 39,
+"adv": 68.328125,
+"parent": "TopBar",
+"shadow": null,
+"anchor": [
+1,
+0
+],
+"var": true
+},
+{
+"type": "box",
+"name": "TopDivider",
+"rect": [
+1556,
+25,
+1558,
+68
+],
+"fill": [
+150,
+158,
+172,
+0.8
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "TopBar",
+"anchor": [
+1,
+0
+]
+},
+{
+"type": "button",
+"name": "Btn_Settings",
+"rect": [
+1578,
+22,
+1634,
+72
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "TopBar",
+"anchor": [
+1,
+0
+]
+},
+{
+"type": "img",
+"name": "SettingsIcon",
+"tex": "T_UI_Icon_Gear_W",
+"rect": [
+1586.0,
+27.0,
+1626.0583333333334,
+67.92916666666667
+],
+"tint": null,
+"parent": "Btn_Settings",
+"anchor": null,
+"tex_px": [
+46,
+47
+]
+},
+{
+"type": "group",
+"name": "PlayPanel",
+"rect": [
+940,
+123,
+1634,
+869
+],
+"anchor": [
+1,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "PlayPanelBg",
+"rect": [
+940,
+123,
+1634,
+869
+],
+"fill": [
+22,
+38,
+55,
+0.95
+],
+"outline": [
+129,
+133,
+150,
+1.0
+],
+"ow": 1.5,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "PlayPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "PlayHeaderIcon",
+"tex": "T_UI_Icon_Gear_O",
+"rect": [
+992.0,
+150.0,
+1045.1208333333334,
+204.8625
+],
+"tint": null,
+"parent": "PlayPanel",
+"anchor": null,
+"tex_px": [
+61,
+63
+]
+},
+{
+"type": "text",
+"name": "PlayHeaderText",
+"s": "플레이",
+"weight": "Black",
+"px": 51.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1073.0,
+135
+],
+"align": "L",
+"lh": 75,
+"adv": 140.765625,
+"parent": "PlayPanel",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_TabStory",
+"rect": [
+960,
+232,
+1183,
+296
+],
+"style": "orange",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "PlayPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "TabStoryIcon",
+"tex": "T_UI_Icon_Book",
+"rect": [
+1004.0,
+247.0,
+1045.8,
+279.2208333333333
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Btn_TabStory",
+"anchor": null,
+"tex_px": [
+48,
+37
+]
+},
+{
+"type": "text",
+"name": "TabStoryText",
+"s": "스토리",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1066.0,
+242
+],
+"align": "L",
+"lh": 38,
+"adv": 70.359375,
+"parent": "Btn_TabStory",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_TabBattle",
+"rect": [
+1185,
+232,
+1398,
+296
+],
+"style": "box",
+"rad": 12,
+"fill": [
+26,
+41,
+61,
+1.0
+],
+"outline": [
+77,
+86,
+103,
+1.0
+],
+"ow": 1.5,
+"parent": "PlayPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "TabBattleIcon",
+"tex": "T_UI_Icon_Swords",
+"rect": [
+1238.0,
+245.0,
+1274.575,
+281.575
+],
+"tint": null,
+"parent": "Btn_TabBattle",
+"anchor": null,
+"tex_px": [
+42,
+42
+]
+},
+{
+"type": "text",
+"name": "TabBattleText",
+"s": "배틀",
+"weight": "Bold",
+"px": 24.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1291.0,
+243
+],
+"align": "L",
+"lh": 35,
+"adv": 44.15625,
+"parent": "Btn_TabBattle",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_TabTraining",
+"rect": [
+1400,
+232,
+1615,
+296
+],
+"style": "box",
+"rad": 12,
+"fill": [
+26,
+41,
+61,
+1.0
+],
+"outline": [
+77,
+86,
+103,
+1.0
+],
+"ow": 1.5,
+"parent": "PlayPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "TabTrainingIcon",
+"tex": "T_UI_Icon_Dumbbell_W",
+"rect": [
+1445.0,
+248.0,
+1492.025,
+277.60833333333335
+],
+"tint": null,
+"parent": "Btn_TabTraining",
+"anchor": null,
+"tex_px": [
+54,
+34
+]
+},
+{
+"type": "text",
+"name": "TabTrainingText",
+"s": "훈련소",
+"weight": "Bold",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1510.0,
+243
+],
+"align": "L",
+"lh": 37,
+"adv": 69.0,
+"parent": "Btn_TabTraining",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "ChapterImage",
+"tex": "T_UI_Chapter1",
+"rect": [
+963.0,
+317.0,
+1612.6416666666667,
+595.6666666666667
+],
+"tint": null,
+"parent": "PlayPanel",
+"anchor": null,
+"tex_px": [
+746,
+320
+]
+},
+{
+"type": "box",
+"name": "ChapterFrame",
+"rect": [
+961,
+314,
+1615,
+598
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+121,
+129,
+140,
+1.0
+],
+"ow": 1.6,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "PlayPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "ChapterTitle",
+"s": "챕터 1",
+"weight": "Black",
+"px": 35.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+979.0,
+600
+],
+"align": "L",
+"lh": 53,
+"adv": 95.0625,
+"parent": "PlayPanel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "ChapterDesc",
+"s": "장애물 달리기 · 드론 피하기",
+"weight": "Medium",
+"px": 25.5,
+"color": [
+232,
+236,
+242,
+1.0
+],
+"pos": [
+979.0,
+649
+],
+"align": "L",
+"lh": 38,
+"adv": 295.5625,
+"parent": "PlayPanel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "button",
+"name": "Btn_Continue",
+"rect": [
+972,
+698,
+1603,
+786
+],
+"style": "orange",
+"rad": 14,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "PlayPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "ContinueIcon",
+"tex": "T_UI_Icon_Play",
+"rect": [
+1162.0,
+717.0,
+1204.6708333333333,
+765.7666666666667
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Btn_Continue",
+"anchor": null,
+"tex_px": [
+49,
+56
+]
+},
+{
+"type": "text",
+"name": "ContinueText",
+"s": "이어하기",
+"weight": "Black",
+"px": 41.5,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1244.0,
+708
+],
+"align": "L",
+"lh": 61,
+"adv": 152.75,
+"parent": "Btn_Continue",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_ChapterSelect",
+"rect": [
+972,
+802,
+1603,
+851
+],
+"style": "box",
+"rad": 24,
+"fill": [
+26,
+41,
+61,
+1.0
+],
+"outline": [
+77,
+86,
+103,
+1.0
+],
+"ow": 1.5,
+"parent": "PlayPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "ChapterSelectText",
+"s": "챕터 선택",
+"weight": "Bold",
+"px": 24.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1227.0,
+808
+],
+"align": "L",
+"lh": 35,
+"adv": 93.765625,
+"parent": "Btn_ChapterSelect",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "ChapterSelectArrow",
+"tex": "T_UI_Icon_ChevronR",
+"rect": [
+1337.0,
+816.0,
+1350.0,
+837.0
+],
+"tint": null,
+"parent": "Btn_ChapterSelect",
+"anchor": null,
+"tex_px": [
+30,
+45
+]
+},
+{
+"type": "group",
+"name": "NamePlate",
+"rect": [
+665,
+590,
+813,
+676
+],
+"anchor": [
+0.44198564593301437,
+0.6726886291179596
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "NamePlateBg",
+"rect": [
+665,
+590,
+813,
+676
+],
+"fill": [
+18,
+30,
+48,
+0.92
+],
+"outline": [
+132,
+140,
+156,
+1.0
+],
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "NamePlate",
+"anchor": null
+},
+{
+"type": "text",
+"name": "NameText",
+"s": "버니",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+731.421875,
+595
+],
+"align": "C",
+"lh": 39,
+"adv": 47.84375,
+"parent": "NamePlate",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "NameDivider",
+"rect": [
+680,
+635,
+798,
+636.5
+],
+"fill": [
+150,
+160,
+175,
+0.8
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "NamePlate",
+"anchor": null
+},
+{
+"type": "text",
+"name": "LevelText",
+"s": "Lv. 01",
+"weight": "Medium",
+"px": 23.0,
+"color": [
+246,
+176,
+66,
+1.0
+],
+"pos": [
+738.71875,
+634
+],
+"align": "C",
+"lh": 34,
+"adv": 61.4375,
+"parent": "NamePlate",
+"shadow": null,
+"anchor": null,
+"var": true
+}
+],
+"tex_sizes": {
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+]
+}
+}

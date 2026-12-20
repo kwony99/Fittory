@@ -1,0 +1,1762 @@
+{
+ "m2_training.png:sel": {
+  "text": "선택",
+  "weight": "Bold",
+  "ink": [
+   1377,
+   881,
+   1420,
+   906
+  ],
+  "px": 23.5,
+  "umg": 20.2,
+  "rendered_wh": [
+   43,
+   24
+  ],
+  "ink_wh": [
+   43,
+   25
+  ]
+ },
+ "m2_training.png:row2": {
+  "text": "플랭크",
+  "weight": "Bold",
+  "ink": [
+   229,
+   388,
+   324,
+   421
+  ],
+  "px": 34.5,
+  "umg": 29.7,
+  "rendered_wh": [
+   95,
+   34
+  ],
+  "ink_wh": [
+   95,
+   33
+  ]
+ },
+ "m2_training.png:row2c": {
+  "text": "1분",
+  "weight": "Bold",
+  "ink": [
+   514,
+   389,
+   564,
+   421
+  ],
+  "px": 33.0,
+  "umg": 28.4,
+  "rendered_wh": [
+   50,
+   31
+  ],
+  "ink_wh": [
+   50,
+   32
+  ]
+ },
+ "m2_training.png:row4": {
+  "text": "오블리크",
+  "weight": "Bold",
+  "ink": [
+   230,
+   561,
+   357,
+   594
+  ],
+  "px": 34.5,
+  "umg": 29.7,
+  "rendered_wh": [
+   127,
+   33
+  ],
+  "ink_wh": [
+   127,
+   33
+  ]
+ },
+ "m2_training.png:row4c": {
+  "text": "10회 × 2",
+  "weight": "Bold",
+  "ink": [
+   514,
+   561,
+   652,
+   594
+  ],
+  "px": 33.0,
+  "umg": 28.4,
+  "rendered_wh": [
+   137,
+   32
+  ],
+  "ink_wh": [
+   138,
+   33
+  ]
+ },
+ "m2_training.png:ex3": {
+  "text": "런지",
+  "weight": "Bold",
+  "ink": [
+   1064,
+   718,
+   1119,
+   749
+  ],
+  "px": 30.5,
+  "umg": 26.3,
+  "rendered_wh": [
+   56,
+   31
+  ],
+  "ink_wh": [
+   55,
+   31
+  ]
+ },
+ "m2_training.png:ex3c": {
+  "text": "15회",
+  "weight": "Bold",
+  "ink": [
+   1321,
+   718,
+   1384,
+   749
+  ],
+  "px": 30.5,
+  "umg": 26.3,
+  "rendered_wh": [
+   64,
+   31
+  ],
+  "ink_wh": [
+   63,
+   31
+  ]
+ },
+ "m1_home.png:play_hdr": {
+  "text": "플레이",
+  "weight": "Black",
+  "ink": [
+   1073,
+   151,
+   1214,
+   202
+  ],
+  "px": 51.0,
+  "umg": 43.9,
+  "rendered_wh": [
+   141,
+   50
+  ],
+  "ink_wh": [
+   141,
+   51
+  ]
+ },
+ "m1_home.png:tab_story": {
+  "text": "스토리",
+  "weight": "Bold",
+  "ink": [
+   1066,
+   250,
+   1136,
+   275
+  ],
+  "px": 25.5,
+  "umg": 22.0,
+  "rendered_wh": [
+   70,
+   25
+  ],
+  "ink_wh": [
+   70,
+   25
+  ]
+ },
+ "m1_home.png:tab_battle": {
+  "text": "배틀",
+  "weight": "Bold",
+  "ink": [
+   1291,
+   250,
+   1336,
+   274
+  ],
+  "px": 24.0,
+  "umg": 20.7,
+  "rendered_wh": [
+   44,
+   24
+  ],
+  "ink_wh": [
+   45,
+   24
+  ]
+ },
+ "m1_home.png:tab_train": {
+  "text": "훈련소",
+  "weight": "Bold",
+  "ink": [
+   1510,
+   250,
+   1579,
+   274
+  ],
+  "px": 25.0,
+  "umg": 21.5,
+  "rendered_wh": [
+   69,
+   24
+  ],
+  "ink_wh": [
+   69,
+   24
+  ]
+ },
+ "m1_home.png:chapter": {
+  "text": "챕터 1",
+  "weight": "Black",
+  "ink": [
+   979,
+   611,
+   1076,
+   646
+  ],
+  "px": 35.5,
+  "umg": 30.6,
+  "rendered_wh": [
+   95,
+   35
+  ],
+  "ink_wh": [
+   97,
+   35
+  ]
+ },
+ "m1_home.png:chapter_sub": {
+  "text": "장애물 달리기 · 드론 피하기",
+  "weight": "Medium",
+  "ink": [
+   979,
+   657,
+   1275,
+   680
+  ],
+  "px": 25.5,
+  "umg": 22.0,
+  "rendered_wh": [
+   296,
+   25
+  ],
+  "ink_wh": [
+   296,
+   23
+  ]
+ },
+ "m1_home.png:continue": {
+  "text": "이어하기",
+  "weight": "Black",
+  "ink": [
+   1244,
+   721,
+   1398,
+   762
+  ],
+  "px": 41.5,
+  "umg": 35.7,
+  "rendered_wh": [
+   153,
+   41
+  ],
+  "ink_wh": [
+   154,
+   41
+  ]
+ },
+ "m1_home.png:chsel": {
+  "text": "챕터 선택",
+  "weight": "Bold",
+  "ink": [
+   1227,
+   815,
+   1321,
+   838
+  ],
+  "px": 24.0,
+  "umg": 20.7,
+  "rendered_wh": [
+   94,
+   24
+  ],
+  "ink_wh": [
+   94,
+   23
+  ]
+ },
+ "m1_home.png:topbar_play": {
+  "text": "플레이",
+  "weight": "Bold",
+  "ink": [
+   422,
+   35,
+   488,
+   60
+  ],
+  "px": 24.0,
+  "umg": 20.7,
+  "rendered_wh": [
+   66,
+   24
+  ],
+  "ink_wh": [
+   66,
+   25
+  ]
+ },
+ "m1_home.png:topbar_locker": {
+  "text": "라커룸",
+  "weight": "Bold",
+  "ink": [
+   626,
+   35,
+   693,
+   59
+  ],
+  "px": 24.0,
+  "umg": 20.7,
+  "rendered_wh": [
+   66,
+   24
+  ],
+  "ink_wh": [
+   67,
+   24
+  ]
+ },
+ "m1_home.png:coins": {
+  "text": "1,250",
+  "weight": "Medium",
+  "ink": [
+   1443,
+   36,
+   1510,
+   62
+  ],
+  "px": 26.5,
+  "umg": 22.8,
+  "rendered_wh": [
+   68,
+   26
+  ],
+  "ink_wh": [
+   67,
+   26
+  ]
+ },
+ "m1_home.png:name": {
+  "text": "버니",
+  "weight": "Bold",
+  "ink": [
+   708,
+   603,
+   755,
+   630
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   48,
+   26
+  ],
+  "ink_wh": [
+   47,
+   27
+  ]
+ },
+ "m1_home.png:lv": {
+  "text": "Lv. 01",
+  "weight": "Medium",
+  "ink": [
+   708,
+   644,
+   769,
+   662
+  ],
+  "px": 23.0,
+  "umg": 19.8,
+  "rendered_wh": [
+   61,
+   17
+  ],
+  "ink_wh": [
+   61,
+   18
+  ]
+ },
+ "m2_training.png:title": {
+  "text": "훈련소",
+  "weight": "Black",
+  "ink": [
+   160,
+   98,
+   266,
+   135
+  ],
+  "px": 38.0,
+  "umg": 32.7,
+  "rendered_wh": [
+   105,
+   37
+  ],
+  "ink_wh": [
+   106,
+   37
+  ]
+ },
+ "m2_training.png:today": {
+  "text": "오늘의 훈련",
+  "weight": "Black",
+  "ink": [
+   202,
+   173,
+   414,
+   215
+  ],
+  "px": 43.5,
+  "umg": 37.5,
+  "rendered_wh": [
+   210,
+   42
+  ],
+  "ink_wh": [
+   212,
+   42
+  ]
+ },
+ "m2_training.png:recommend": {
+  "text": "추천 루틴",
+  "weight": "Medium",
+  "ink": [
+   202,
+   234,
+   292,
+   256
+  ],
+  "px": 23.0,
+  "umg": 19.8,
+  "rendered_wh": [
+   90,
+   23
+  ],
+  "ink_wh": [
+   90,
+   22
+  ]
+ },
+ "m2_training.png:beginner": {
+  "text": "초급",
+  "weight": "Bold",
+  "ink": [
+   334,
+   234,
+   390,
+   262
+  ],
+  "px": 30.5,
+  "umg": 26.3,
+  "rendered_wh": [
+   56,
+   29
+  ],
+  "ink_wh": [
+   56,
+   28
+  ]
+ },
+ "m2_training.png:row_name": {
+  "text": "스쿼트",
+  "weight": "Bold",
+  "ink": [
+   229,
+   302,
+   322,
+   335
+  ],
+  "px": 33.5,
+  "umg": 28.9,
+  "rendered_wh": [
+   92,
+   33
+  ],
+  "ink_wh": [
+   93,
+   33
+  ]
+ },
+ "m2_training.png:row_cnt": {
+  "text": "15회",
+  "weight": "Bold",
+  "ink": [
+   514,
+   302,
+   582,
+   335
+  ],
+  "px": 32.5,
+  "umg": 28.0,
+  "rendered_wh": [
+   68,
+   32
+  ],
+  "ink_wh": [
+   68,
+   33
+  ]
+ },
+ "m2_training.png:add_ex": {
+  "text": "운동 추가",
+  "weight": "Bold",
+  "ink": [
+   418,
+   653,
+   547,
+   685
+  ],
+  "px": 33.0,
+  "umg": 28.4,
+  "rendered_wh": [
+   129,
+   33
+  ],
+  "ink_wh": [
+   129,
+   32
+  ]
+ },
+ "m2_training.png:hint": {
+  "text": "순서 버튼을 선택해 운동 순서를 바꿔보세요",
+  "weight": "Medium",
+  "ink": [
+   270,
+   713,
+   635,
+   733
+  ],
+  "px": 20.5,
+  "umg": 17.7,
+  "rendered_wh": [
+   363,
+   20
+  ],
+  "ink_wh": [
+   365,
+   20
+  ]
+ },
+ "m2_training.png:start": {
+  "text": "훈련 시작",
+  "weight": "Black",
+  "ink": [
+   403,
+   774,
+   574,
+   816
+  ],
+  "px": 43.5,
+  "umg": 37.5,
+  "rendered_wh": [
+   170,
+   42
+  ],
+  "ink_wh": [
+   171,
+   42
+  ]
+ },
+ "m2_training.png:add_hdr": {
+  "text": "운동 추가",
+  "weight": "Black",
+  "ink": [
+   978,
+   175,
+   1152,
+   218
+  ],
+  "px": 44.5,
+  "umg": 38.3,
+  "rendered_wh": [
+   174,
+   43
+  ],
+  "ink_wh": [
+   174,
+   43
+  ]
+ },
+ "m2_training.png:bunny_tab": {
+  "text": "버니",
+  "weight": "Bold",
+  "ink": [
+   995,
+   287,
+   1039,
+   311
+  ],
+  "px": 24.0,
+  "umg": 20.7,
+  "rendered_wh": [
+   44,
+   24
+  ],
+  "ink_wh": [
+   44,
+   24
+  ]
+ },
+ "m2_training.png:with": {
+  "text": "버니와 함께하는 운동",
+  "weight": "Black",
+  "ink": [
+   1004,
+   403,
+   1311,
+   436
+  ],
+  "px": 35.0,
+  "umg": 30.1,
+  "rendered_wh": [
+   306,
+   35
+  ],
+  "ink_wh": [
+   307,
+   33
+  ]
+ },
+ "m2_training.png:hache": {
+  "text": "하체",
+  "weight": "Bold",
+  "ink": [
+   1362,
+   408,
+   1403,
+   430
+  ],
+  "px": 21.5,
+  "umg": 18.5,
+  "rendered_wh": [
+   40,
+   22
+  ],
+  "ink_wh": [
+   41,
+   22
+  ]
+ },
+ "m2_training.png:ex_name": {
+  "text": "스쿼트",
+  "weight": "Bold",
+  "ink": [
+   1060,
+   508,
+   1146,
+   539
+  ],
+  "px": 31.0,
+  "umg": 26.7,
+  "rendered_wh": [
+   86,
+   31
+  ],
+  "ink_wh": [
+   86,
+   31
+  ]
+ },
+ "m2_training.png:ex_name2": {
+  "text": "와이드 스쿼트",
+  "weight": "Bold",
+  "ink": [
+   1061,
+   614,
+   1246,
+   645
+  ],
+  "px": 32.0,
+  "umg": 27.6,
+  "rendered_wh": [
+   184,
+   32
+  ],
+  "ink_wh": [
+   185,
+   31
+  ]
+ },
+ "m2_training.png:ex_cnt": {
+  "text": "15회",
+  "weight": "Bold",
+  "ink": [
+   1321,
+   508,
+   1383,
+   539
+  ],
+  "px": 29.5,
+  "umg": 25.4,
+  "rendered_wh": [
+   62,
+   30
+  ],
+  "ink_wh": [
+   62,
+   31
+  ]
+ },
+ "m2_training.png:hint_move": {
+  "text": "이동",
+  "weight": "Bold",
+  "ink": [
+   1202,
+   882,
+   1246,
+   906
+  ],
+  "px": 24.0,
+  "umg": 20.7,
+  "rendered_wh": [
+   44,
+   24
+  ],
+  "ink_wh": [
+   44,
+   24
+  ]
+ },
+ "m2_training.png:hint_back": {
+  "text": "뒤로",
+  "weight": "Bold",
+  "ink": [
+   1561,
+   881,
+   1606,
+   906
+  ],
+  "px": 24.5,
+  "umg": 21.1,
+  "rendered_wh": [
+   45,
+   25
+  ],
+  "ink_wh": [
+   45,
+   25
+  ]
+ },
+ "m3_hud.png:hud_title": {
+  "text": "훈련소",
+  "weight": "Bold",
+  "ink": [
+   286,
+   22,
+   384,
+   56
+  ],
+  "px": 35.5,
+  "umg": 30.6,
+  "rendered_wh": [
+   98,
+   34
+  ],
+  "ink_wh": [
+   98,
+   34
+  ]
+ },
+ "m3_hud.png:prog": {
+  "text": "오늘의 훈련",
+  "weight": "Bold",
+  "ink": [
+   605,
+   24,
+   743,
+   52
+  ],
+  "px": 28.5,
+  "umg": 24.5,
+  "rendered_wh": [
+   138,
+   28
+  ],
+  "ink_wh": [
+   138,
+   28
+  ]
+ },
+ "m3_hud.png:prog_n": {
+  "text": "1 / 4",
+  "weight": "Bold",
+  "ink": [
+   791,
+   25,
+   841,
+   51
+  ],
+  "px": 24.5,
+  "umg": 21.1,
+  "rendered_wh": [
+   50,
+   25
+  ],
+  "ink_wh": [
+   50,
+   26
+  ]
+ },
+ "m3_hud.png:pause": {
+  "text": "일시정지",
+  "weight": "Bold",
+  "ink": [
+   1524,
+   27,
+   1615,
+   52
+  ],
+  "px": 24.5,
+  "umg": 21.1,
+  "rendered_wh": [
+   90,
+   25
+  ],
+  "ink_wh": [
+   91,
+   25
+  ]
+ },
+ "m3_hud.png:ex": {
+  "text": "스쿼트",
+  "weight": "Black",
+  "ink": [
+   591,
+   116,
+   725,
+   164
+  ],
+  "px": 48.5,
+  "umg": 41.8,
+  "rendered_wh": [
+   134,
+   48
+  ],
+  "ink_wh": [
+   134,
+   48
+  ]
+ },
+ "m3_hud.png:cnt3": {
+  "text": "3",
+  "weight": "Black",
+  "ink": [
+   1003,
+   108,
+   1047,
+   171
+  ],
+  "px": 81.5,
+  "umg": 70.2,
+  "rendered_wh": [
+   50,
+   63
+  ],
+  "ink_wh": [
+   44,
+   63
+  ]
+ },
+ "m3_hud.png:cnt15": {
+  "text": "/ 15회",
+  "weight": "Black",
+  "ink": [
+   1077,
+   117,
+   1227,
+   169
+  ],
+  "px": 54.5,
+  "umg": 46.9,
+  "rendered_wh": [
+   150,
+   57
+  ],
+  "ink_wh": [
+   150,
+   52
+  ]
+ },
+ "m3_hud.png:order": {
+  "text": "운동 순서",
+  "weight": "Black",
+  "ink": [
+   131,
+   294,
+   266,
+   326
+  ],
+  "px": 34.5,
+  "umg": 29.7,
+  "rendered_wh": [
+   135,
+   34
+  ],
+  "ink_wh": [
+   135,
+   32
+  ]
+ },
+ "m3_hud.png:row1": {
+  "text": "스쿼트",
+  "weight": "Bold",
+  "ink": [
+   165,
+   368,
+   242,
+   395
+  ],
+  "px": 27.5,
+  "umg": 23.7,
+  "rendered_wh": [
+   76,
+   27
+  ],
+  "ink_wh": [
+   77,
+   27
+  ]
+ },
+ "m3_hud.png:row1c": {
+  "text": "15회",
+  "weight": "Bold",
+  "ink": [
+   336,
+   369,
+   390,
+   395
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   55,
+   26
+  ],
+  "ink_wh": [
+   54,
+   26
+  ]
+ },
+ "m3_hud.png:next": {
+  "text": "다음 운동",
+  "weight": "Black",
+  "ink": [
+   1432,
+   320,
+   1560,
+   352
+  ],
+  "px": 32.0,
+  "umg": 27.6,
+  "rendered_wh": [
+   125,
+   32
+  ],
+  "ink_wh": [
+   128,
+   32
+  ]
+ },
+ "m3_hud.png:next_name": {
+  "text": "플랭크",
+  "weight": "Black",
+  "ink": [
+   1441,
+   463,
+   1545,
+   500
+  ],
+  "px": 37.0,
+  "umg": 31.9,
+  "rendered_wh": [
+   102,
+   37
+  ],
+  "ink_wh": [
+   104,
+   37
+  ]
+ },
+ "m3_hud.png:next_t": {
+  "text": "1분",
+  "weight": "Bold",
+  "ink": [
+   1475,
+   524,
+   1514,
+   549
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   39,
+   24
+  ],
+  "ink_wh": [
+   39,
+   25
+  ]
+ },
+ "m3_hud.png:toast": {
+  "text": "좋은 자세예요!",
+  "weight": "Black",
+  "ink": [
+   761,
+   777,
+   959,
+   808
+  ],
+  "px": 32.0,
+  "umg": 27.6,
+  "rendered_wh": [
+   197,
+   32
+  ],
+  "ink_wh": [
+   198,
+   31
+  ]
+ },
+ "m3_hud.png:sub_name": {
+  "text": "버니",
+  "weight": "Bold",
+  "ink": [
+   424,
+   862,
+   471,
+   887
+  ],
+  "px": 25.5,
+  "umg": 22.0,
+  "rendered_wh": [
+   47,
+   25
+  ],
+  "ink_wh": [
+   47,
+   25
+  ]
+ },
+ "m3_hud.png:sub": {
+  "text": "좋아! 천천히 앉았다가 일어나 보자!",
+  "weight": "Bold",
+  "ink": [
+   565,
+   855,
+   1067,
+   887
+  ],
+  "px": 34.5,
+  "umg": 29.7,
+  "rendered_wh": [
+   501,
+   34
+  ],
+  "ink_wh": [
+   502,
+   32
+  ]
+ },
+ "m3_hud.png:okp": {
+  "text": "일시정지",
+  "weight": "Bold",
+  "ink": [
+   1535,
+   864,
+   1629,
+   890
+  ],
+  "px": 25.5,
+  "umg": 22.0,
+  "rendered_wh": [
+   94,
+   25
+  ],
+  "ink_wh": [
+   94,
+   26
+  ]
+ },
+ "m4_reward.png:rw_title": {
+  "text": "훈련 보상",
+  "weight": "Black",
+  "ink": [
+   788,
+   226,
+   998,
+   276
+  ],
+  "px": 53.5,
+  "umg": 46.1,
+  "rendered_wh": [
+   209,
+   51
+  ],
+  "ink_wh": [
+   210,
+   50
+  ]
+ },
+ "m4_reward.png:day1": {
+  "text": "1일",
+  "weight": "Black",
+  "ink": [
+   304,
+   369,
+   353,
+   401
+  ],
+  "px": 32.0,
+  "umg": 27.6,
+  "rendered_wh": [
+   49,
+   31
+  ],
+  "ink_wh": [
+   49,
+   32
+  ]
+ },
+ "m4_reward.png:rw_hint": {
+  "text": "오늘의 훈련을 모두 마치면 도장이 찍혀요",
+  "weight": "Bold",
+  "ink": [
+   568,
+   693,
+   1101,
+   724
+  ],
+  "px": 31.5,
+  "umg": 27.1,
+  "rendered_wh": [
+   529,
+   32
+  ],
+  "ink_wh": [
+   533,
+   31
+  ]
+ },
+ "m4_reward.png:close": {
+  "text": "닫기",
+  "weight": "Black",
+  "ink": [
+   802,
+   763,
+   866,
+   798
+  ],
+  "px": 35.0,
+  "umg": 30.1,
+  "rendered_wh": [
+   64,
+   35
+  ],
+  "ink_wh": [
+   64,
+   35
+  ]
+ },
+ "m5_record.png:rc_title": {
+  "text": "훈련 기록",
+  "weight": "Black",
+  "ink": [
+   787,
+   215,
+   1001,
+   272
+  ],
+  "px": 54.5,
+  "umg": 46.9,
+  "rendered_wh": [
+   213,
+   54
+  ],
+  "ink_wh": [
+   214,
+   57
+  ]
+ },
+ "m5_record.png:month": {
+  "text": "2026년 11월",
+  "weight": "Black",
+  "ink": [
+   402,
+   337,
+   617,
+   373
+  ],
+  "px": 37.5,
+  "umg": 32.3,
+  "rendered_wh": [
+   215,
+   38
+  ],
+  "ink_wh": [
+   215,
+   36
+  ]
+ },
+ "m5_record.png:wday": {
+  "text": "일",
+  "weight": "Bold",
+  "ink": [
+   274,
+   402,
+   295,
+   426
+  ],
+  "px": 23.5,
+  "umg": 20.2,
+  "rendered_wh": [
+   22,
+   24
+  ],
+  "ink_wh": [
+   21,
+   24
+  ]
+ },
+ "m5_record.png:d1": {
+  "text": "1",
+  "weight": "Black",
+  "ink": [
+   277,
+   458,
+   290,
+   479
+  ],
+  "px": 27.5,
+  "umg": 23.7,
+  "rendered_wh": [
+   17,
+   21
+  ],
+  "ink_wh": [
+   13,
+   21
+  ]
+ },
+ "m5_record.png:date": {
+  "text": "11월 20일",
+  "weight": "Black",
+  "ink": [
+   1029,
+   332,
+   1210,
+   370
+  ],
+  "px": 40.0,
+  "umg": 34.4,
+  "rendered_wh": [
+   180,
+   39
+  ],
+  "ink_wh": [
+   181,
+   38
+  ]
+ },
+ "m5_record.png:tot_lbl": {
+  "text": "총 운동 시간",
+  "weight": "Bold",
+  "ink": [
+   897,
+   402,
+   1026,
+   426
+  ],
+  "px": 25.5,
+  "umg": 22.0,
+  "rendered_wh": [
+   129,
+   25
+  ],
+  "ink_wh": [
+   129,
+   24
+  ]
+ },
+ "m5_record.png:tot": {
+  "text": "14분",
+  "weight": "Black",
+  "ink": [
+   908,
+   439,
+   1019,
+   486
+  ],
+  "px": 52.0,
+  "umg": 44.8,
+  "rendered_wh": [
+   111,
+   48
+  ],
+  "ink_wh": [
+   111,
+   47
+  ]
+ },
+ "m5_record.png:kcal": {
+  "text": "85 kcal",
+  "weight": "Black",
+  "ink": [
+   1204,
+   443,
+   1373,
+   484
+  ],
+  "px": 48.5,
+  "umg": 41.8,
+  "rendered_wh": [
+   170,
+   41
+  ],
+  "ink_wh": [
+   169,
+   41
+  ]
+ },
+ "m5_record.png:sess_t": {
+  "text": "18:40 – 18:48",
+  "weight": "Bold",
+  "ink": [
+   886,
+   531,
+   1065,
+   553
+  ],
+  "px": 28.0,
+  "umg": 24.1,
+  "rendered_wh": [
+   178,
+   21
+  ],
+  "ink_wh": [
+   179,
+   22
+  ]
+ },
+ "m5_record.png:sess_m": {
+  "text": "8분",
+  "weight": "Bold",
+  "ink": [
+   1368,
+   530,
+   1406,
+   554
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   39,
+   24
+  ],
+  "ink_wh": [
+   38,
+   24
+  ]
+ },
+ "m5_record.png:sess_ex": {
+  "text": "스쿼트 20회 · 오블리크 20회",
+  "weight": "Bold",
+  "ink": [
+   834,
+   578,
+   1152,
+   602
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   316,
+   26
+  ],
+  "ink_wh": [
+   318,
+   24
+  ]
+ },
+ "m5_record.png:sess_k": {
+  "text": "45 kcal",
+  "weight": "Black",
+  "ink": [
+   1315,
+   578,
+   1415,
+   602
+  ],
+  "px": 28.5,
+  "umg": 24.5,
+  "rendered_wh": [
+   101,
+   24
+  ],
+  "ink_wh": [
+   100,
+   24
+  ]
+ },
+ "m5_record.png:note": {
+  "text": "화면 예시",
+  "weight": "Medium",
+  "ink": [
+   1324,
+   759,
+   1400,
+   778
+  ],
+  "px": 19.5,
+  "umg": 16.8,
+  "rendered_wh": [
+   76,
+   19
+  ],
+  "ink_wh": [
+   76,
+   19
+  ]
+ },
+ "m3_hud.png:hache_b": {
+  "text": "하체",
+  "weight": "Black",
+  "ink": [
+   789,
+   128,
+   860,
+   165
+  ],
+  "px": 37.0,
+  "umg": 31.9,
+  "rendered_wh": [
+   68,
+   37
+  ],
+  "ink_wh": [
+   71,
+   37
+  ]
+ },
+ "m3_hud.png:row2": {
+  "text": "플랭크",
+  "weight": "Bold",
+  "ink": [
+   166,
+   446,
+   244,
+   474
+  ],
+  "px": 28.0,
+  "umg": 24.1,
+  "rendered_wh": [
+   77,
+   28
+  ],
+  "ink_wh": [
+   78,
+   28
+  ]
+ },
+ "m3_hud.png:row2c": {
+  "text": "1분",
+  "weight": "Bold",
+  "ink": [
+   352,
+   448,
+   391,
+   473
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   39,
+   24
+  ],
+  "ink_wh": [
+   39,
+   25
+  ]
+ },
+ "m3_hud.png:row3": {
+  "text": "런지",
+  "weight": "Bold",
+  "ink": [
+   168,
+   525,
+   216,
+   552
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   48,
+   26
+  ],
+  "ink_wh": [
+   48,
+   27
+  ]
+ },
+ "m3_hud.png:row3c": {
+  "text": "15회",
+  "weight": "Bold",
+  "ink": [
+   335,
+   525,
+   389,
+   552
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   55,
+   26
+  ],
+  "ink_wh": [
+   54,
+   27
+  ]
+ },
+ "m3_hud.png:row4": {
+  "text": "오블리크",
+  "weight": "Bold",
+  "ink": [
+   164,
+   602,
+   263,
+   629
+  ],
+  "px": 27.0,
+  "umg": 23.3,
+  "rendered_wh": [
+   99,
+   27
+  ],
+  "ink_wh": [
+   99,
+   27
+  ]
+ },
+ "m3_hud.png:row4c": {
+  "text": "10회 × 2",
+  "weight": "Bold",
+  "ink": [
+   301,
+   603,
+   395,
+   629
+  ],
+  "px": 22.5,
+  "umg": 19.4,
+  "rendered_wh": [
+   93,
+   23
+  ],
+  "ink_wh": [
+   94,
+   26
+  ]
+ },
+ "m5_record.png:sel_day": {
+  "text": "20",
+  "weight": "Black",
+  "ink": [
+   637,
+   579,
+   668,
+   600
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   32,
+   20
+  ],
+  "ink_wh": [
+   31,
+   21
+  ]
+ },
+ "m5_record.png:kcal_lbl": {
+  "text": "예상 소모 칼로리",
+  "weight": "Bold",
+  "ink": [
+   1195,
+   402,
+   1369,
+   426
+  ],
+  "px": 25.0,
+  "umg": 21.5,
+  "rendered_wh": [
+   172,
+   25
+  ],
+  "ink_wh": [
+   174,
+   24
+  ]
+ },
+ "m5_record.png:sess2_t": {
+  "text": "14:20 – 14:26",
+  "weight": "Bold",
+  "ink": [
+   887,
+   646,
+   1068,
+   667
+  ],
+  "px": 28.5,
+  "umg": 24.5,
+  "rendered_wh": [
+   181,
+   21
+  ],
+  "ink_wh": [
+   181,
+   21
+  ]
+ },
+ "m5_record.png:sess2_m": {
+  "text": "6분",
+  "weight": "Bold",
+  "ink": [
+   1368,
+   645,
+   1406,
+   669
+  ],
+  "px": 26.0,
+  "umg": 22.4,
+  "rendered_wh": [
+   39,
+   24
+  ],
+  "ink_wh": [
+   38,
+   24
+  ]
+ },
+ "m5_record.png:sess2_ex": {
+  "text": "스쿼트 10회 · 버피 10회",
+  "weight": "Bold",
+  "ink": [
+   834,
+   692,
+   1110,
+   718
+  ],
+  "px": 26.5,
+  "umg": 22.8,
+  "rendered_wh": [
+   273,
+   26
+  ],
+  "ink_wh": [
+   276,
+   26
+  ]
+ },
+ "m5_record.png:sess2_k": {
+  "text": "40 kcal",
+  "weight": "Black",
+  "ink": [
+   1314,
+   693,
+   1415,
+   717
+  ],
+  "px": 28.5,
+  "umg": 24.5,
+  "rendered_wh": [
+   101,
+   24
+  ],
+  "ink_wh": [
+   101,
+   24
+  ]
+ },
+ "m5_record.png:wd_sat": {
+  "text": "토",
+  "weight": "Bold",
+  "ink": [
+   710,
+   404,
+   732,
+   423
+  ],
+  "px": 23.5,
+  "umg": 20.2,
+  "rendered_wh": [
+   22,
+   19
+  ],
+  "ink_wh": [
+   22,
+   19
+  ]
+ },
+ "m5_record.png:d21": {
+  "text": "21",
+  "weight": "Black",
+  "ink": [
+   705,
+   575,
+   745,
+   610
+  ],
+  "px": 45.5,
+  "umg": 39.2,
+  "rendered_wh": [
+   55,
+   35
+  ],
+  "ink_wh": [
+   40,
+   35
+  ]
+ },
+ "m4_reward.png:day7": {
+  "text": "7일",
+  "weight": "Black",
+  "ink": [
+   1317,
+   369,
+   1367,
+   401
+  ],
+  "px": 32.5,
+  "umg": 28.0,
+  "rendered_wh": [
+   50,
+   33
+  ],
+  "ink_wh": [
+   50,
+   32
+  ]
+ }
+}

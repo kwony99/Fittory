@@ -1,0 +1,7689 @@
+{
+"name": "WBP_RecordPopup",
+"src": "n09_record.png",
+"els": [
+{
+"type": "blur",
+"name": "Blur",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"strength": 12,
+"parent": null
+},
+{
+"type": "box",
+"name": "Dim",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"fill": [
+6,
+14,
+28,
+0.38
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": null,
+"anchor": null,
+"block": true
+},
+{
+"type": "group",
+"name": "Panel",
+"rect": [
+150,
+131,
+1522,
+804
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "nine",
+"name": "PanelBg",
+"tex": "T_UI_SetupPanel9",
+"rect": [
+150,
+131,
+1522,
+804
+],
+"rad": 27.87,
+"parent": "Panel",
+"tint": null,
+"anchor": null
+},
+{
+"type": "box",
+"name": "PanelRim",
+"rect": [
+150,
+131,
+1522,
+804
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+56,
+88,
+118,
+1.0
+],
+"ow": 2.2,
+"radii": [
+24,
+24,
+24,
+24
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "HeadIcon",
+"tex": "T_UI_Icon_Calendar_O",
+"rect": [
+210.0,
+168.0,
+256.0,
+216.0
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+63,
+68
+]
+},
+{
+"type": "text",
+"name": "HeadText",
+"s": "훈련 기록",
+"weight": "Black",
+"px": 50.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+295.0,
+154
+],
+"align": "L",
+"lh": 74,
+"adv": 197.375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_X",
+"rect": [
+1418,
+159,
+1486,
+227
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "XIcon",
+"tex": "T_UI_Rec_Close",
+"rect": [
+1436.0,
+177.0,
+1468.2208333333333,
+209.22083333333333
+],
+"tint": null,
+"parent": "Btn_X",
+"anchor": null,
+"tex_px": [
+37,
+37
+]
+},
+{
+"type": "box",
+"name": "CalBox",
+"rect": [
+182,
+247,
+820,
+770
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+22,
+22,
+22,
+22
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Btn_Prev",
+"rect": [
+276,
+256,
+348,
+322
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "PrevIcon",
+"tex": "T_UI_Icon_ChevronL",
+"rect": [
+303.72727272727275,
+276.0,
+320.27272727272725,
+302.0
+],
+"tint": [
+168,
+182,
+196,
+1.0
+],
+"parent": "Btn_Prev",
+"anchor": null,
+"tex_px": [
+28,
+44
+]
+},
+{
+"type": "button",
+"name": "Btn_Next",
+"rect": [
+653,
+256,
+725,
+322
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "NextIcon",
+"tex": "T_UI_Icon_ChevronR",
+"rect": [
+680.3333333333334,
+276.0,
+697.6666666666666,
+302.0
+],
+"tint": [
+168,
+182,
+196,
+1.0
+],
+"parent": "Btn_Next",
+"anchor": null,
+"var": true,
+"tex_px": [
+30,
+45
+]
+},
+{
+"type": "text",
+"name": "MonthText",
+"s": "2026년 11월",
+"weight": "Bold",
+"px": 38.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+500.03125,
+255.0
+],
+"align": "C",
+"lh": 56,
+"adv": 213.0625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Wd0",
+"s": "일",
+"weight": "Medium",
+"px": 24.5,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+249.48772321428572,
+336.0
+],
+"align": "C",
+"lh": 37,
+"adv": 22.546875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Wd1",
+"s": "월",
+"weight": "Medium",
+"px": 24.5,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+332.9162946428571,
+337.0
+],
+"align": "C",
+"lh": 37,
+"adv": 22.546875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Wd2",
+"s": "화",
+"weight": "Medium",
+"px": 24.5,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+416.34486607142856,
+336.0
+],
+"align": "C",
+"lh": 37,
+"adv": 22.546875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Wd3",
+"s": "수",
+"weight": "Medium",
+"px": 24.5,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+499.7734375,
+336.0
+],
+"align": "C",
+"lh": 37,
+"adv": 22.546875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Wd4",
+"s": "목",
+"weight": "Medium",
+"px": 24.5,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+583.2020089285714,
+335.5
+],
+"align": "C",
+"lh": 37,
+"adv": 22.546875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Wd5",
+"s": "금",
+"weight": "Medium",
+"px": 24.5,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+666.6305803571429,
+335.5
+],
+"align": "C",
+"lh": 37,
+"adv": 22.546875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Wd6",
+"s": "토",
+"weight": "Medium",
+"px": 24.5,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+750.0591517857143,
+337.0
+],
+"align": "C",
+"lh": 37,
+"adv": 22.546875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Line0",
+"rect": [
+208.0,
+390.0,
+792.0,
+392.0
+],
+"fill": [
+50,
+77,
+102,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Grid",
+"rect": [
+208.0,
+391.0,
+792.0,
+747.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "Panel",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Line1",
+"rect": [
+208.0,
+461.0,
+792.0,
+463.0
+],
+"fill": [
+50,
+77,
+102,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Grid",
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Line2",
+"rect": [
+208.0,
+532.0,
+792.0,
+534.0
+],
+"fill": [
+50,
+77,
+102,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Grid",
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Line3",
+"rect": [
+208.0,
+603.0,
+792.0,
+605.0
+],
+"fill": [
+50,
+77,
+102,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Grid",
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Line4",
+"rect": [
+208.0,
+674.0,
+792.0,
+676.0
+],
+"fill": [
+50,
+77,
+102,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Grid",
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Line5",
+"rect": [
+208.0,
+745.0,
+792.0,
+747.0
+],
+"fill": [
+50,
+77,
+102,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Grid",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "button",
+"name": "Day0",
+"rect": [
+208.0,
+391.0,
+291.42857142857144,
+462.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day0Sel",
+"rect": [
+221.21428571428572,
+391.0,
+278.2142857142857,
+448.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day0",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day0Dot",
+"rect": [
+244.71428571428572,
+440.0,
+254.71428571428572,
+450.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day0",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day0Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+249.90959821428572,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day0",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day0NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+249.71428571428572,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day0",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day1",
+"rect": [
+291.42857142857144,
+391.0,
+374.8571428571429,
+462.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day1Sel",
+"rect": [
+304.64285714285717,
+391.0,
+361.64285714285717,
+448.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day1",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day1Dot",
+"rect": [
+328.14285714285717,
+440.0,
+338.14285714285717,
+450.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day1",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day1Num",
+"s": "2",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+333.33816964285717,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day1",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day1NumSel",
+"s": "2",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+333.14285714285717,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day1",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day2",
+"rect": [
+374.8571428571429,
+391.0,
+458.28571428571433,
+462.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day2Sel",
+"rect": [
+388.0714285714286,
+391.0,
+445.0714285714286,
+448.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day2",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day2Dot",
+"rect": [
+411.5714285714286,
+440.0,
+421.5714285714286,
+450.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day2",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "text",
+"name": "Day2Num",
+"s": "3",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+416.7667410714286,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day2",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day2NumSel",
+"s": "3",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+416.5714285714286,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day2",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day3",
+"rect": [
+458.2857142857143,
+391.0,
+541.7142857142857,
+462.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day3Sel",
+"rect": [
+471.5,
+391.0,
+528.5,
+448.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day3",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day3Dot",
+"rect": [
+495.0,
+440.0,
+505.0,
+450.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day3",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day3Num",
+"s": "4",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+500.1953125,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day3",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day3NumSel",
+"s": "4",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+500.0,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day3",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day4",
+"rect": [
+541.7142857142858,
+391.0,
+625.1428571428572,
+462.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day4Sel",
+"rect": [
+554.9285714285714,
+391.0,
+611.9285714285714,
+448.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day4",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day4Dot",
+"rect": [
+578.4285714285714,
+440.0,
+588.4285714285714,
+450.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day4",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day4Num",
+"s": "5",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+583.6238839285714,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day4",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day4NumSel",
+"s": "5",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+583.4285714285714,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day4",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day5",
+"rect": [
+625.1428571428571,
+391.0,
+708.5714285714286,
+462.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day5Sel",
+"rect": [
+638.3571428571428,
+391.0,
+695.3571428571428,
+448.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day5",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day5Dot",
+"rect": [
+661.8571428571428,
+440.0,
+671.8571428571428,
+450.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day5",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "text",
+"name": "Day5Num",
+"s": "6",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+667.0524553571428,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day5",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day5NumSel",
+"s": "6",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+666.8571428571428,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day5",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day6",
+"rect": [
+708.5714285714286,
+391.0,
+792.0,
+462.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day6Sel",
+"rect": [
+721.7857142857142,
+391.0,
+778.7857142857142,
+448.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day6",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day6Dot",
+"rect": [
+745.2857142857142,
+440.0,
+755.2857142857142,
+450.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day6",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day6Num",
+"s": "7",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+750.4810267857142,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day6",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day6NumSel",
+"s": "7",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+750.2857142857142,
+395.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day6",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day7",
+"rect": [
+208.0,
+462.0,
+291.42857142857144,
+533.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day7Sel",
+"rect": [
+221.21428571428572,
+462.0,
+278.2142857142857,
+519.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day7",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day7Dot",
+"rect": [
+244.71428571428572,
+511.0,
+254.71428571428572,
+521.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day7",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day7Num",
+"s": "8",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+249.90959821428572,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day7",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day7NumSel",
+"s": "8",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+249.71428571428572,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day7",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day8",
+"rect": [
+291.42857142857144,
+462.0,
+374.8571428571429,
+533.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day8Sel",
+"rect": [
+304.64285714285717,
+462.0,
+361.64285714285717,
+519.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day8",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day8Dot",
+"rect": [
+328.14285714285717,
+511.0,
+338.14285714285717,
+521.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day8",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "text",
+"name": "Day8Num",
+"s": "9",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+333.33816964285717,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day8",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day8NumSel",
+"s": "9",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+333.14285714285717,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day8",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day9",
+"rect": [
+374.8571428571429,
+462.0,
+458.28571428571433,
+533.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day9Sel",
+"rect": [
+388.0714285714286,
+462.0,
+445.0714285714286,
+519.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day9",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day9Dot",
+"rect": [
+411.5714285714286,
+511.0,
+421.5714285714286,
+521.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day9",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day9Num",
+"s": "10",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+416.4620535714286,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day9",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day9NumSel",
+"s": "10",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+416.5714285714286,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day9",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day10",
+"rect": [
+458.2857142857143,
+462.0,
+541.7142857142857,
+533.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day10Sel",
+"rect": [
+471.5,
+462.0,
+528.5,
+519.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day10",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day10Dot",
+"rect": [
+495.0,
+511.0,
+505.0,
+521.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day10",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "text",
+"name": "Day10Num",
+"s": "11",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+499.890625,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day10",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day10NumSel",
+"s": "11",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+500.0,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day10",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day11",
+"rect": [
+541.7142857142858,
+462.0,
+625.1428571428572,
+533.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day11Sel",
+"rect": [
+554.9285714285714,
+462.0,
+611.9285714285714,
+519.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day11",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day11Dot",
+"rect": [
+578.4285714285714,
+511.0,
+588.4285714285714,
+521.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day11",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day11Num",
+"s": "12",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+583.3191964285714,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day11",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day11NumSel",
+"s": "12",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+583.4285714285714,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day11",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day12",
+"rect": [
+625.1428571428571,
+462.0,
+708.5714285714286,
+533.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day12Sel",
+"rect": [
+638.3571428571428,
+462.0,
+695.3571428571428,
+519.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day12",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day12Dot",
+"rect": [
+661.8571428571428,
+511.0,
+671.8571428571428,
+521.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day12",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day12Num",
+"s": "13",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+666.7477678571428,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day12",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day12NumSel",
+"s": "13",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+666.8571428571428,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day12",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day13",
+"rect": [
+708.5714285714286,
+462.0,
+792.0,
+533.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day13Sel",
+"rect": [
+721.7857142857142,
+462.0,
+778.7857142857142,
+519.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day13",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day13Dot",
+"rect": [
+745.2857142857142,
+511.0,
+755.2857142857142,
+521.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day13",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day13Num",
+"s": "14",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+750.1763392857142,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day13",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day13NumSel",
+"s": "14",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+750.2857142857142,
+466.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day13",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day14",
+"rect": [
+208.0,
+533.0,
+291.42857142857144,
+604.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day14Sel",
+"rect": [
+221.21428571428572,
+533.0,
+278.2142857142857,
+590.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day14",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day14Dot",
+"rect": [
+244.71428571428572,
+582.0,
+254.71428571428572,
+592.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day14",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "text",
+"name": "Day14Num",
+"s": "15",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+249.60491071428572,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day14",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day14NumSel",
+"s": "15",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+249.71428571428572,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day14",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day15",
+"rect": [
+291.42857142857144,
+533.0,
+374.8571428571429,
+604.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day15Sel",
+"rect": [
+304.64285714285717,
+533.0,
+361.64285714285717,
+590.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day15",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day15Dot",
+"rect": [
+328.14285714285717,
+582.0,
+338.14285714285717,
+592.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day15",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day15Num",
+"s": "16",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+333.03348214285717,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day15",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day15NumSel",
+"s": "16",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+333.14285714285717,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day15",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day16",
+"rect": [
+374.8571428571429,
+533.0,
+458.28571428571433,
+604.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day16Sel",
+"rect": [
+388.0714285714286,
+533.0,
+445.0714285714286,
+590.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day16",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day16Dot",
+"rect": [
+411.5714285714286,
+582.0,
+421.5714285714286,
+592.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day16",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day16Num",
+"s": "17",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+416.4620535714286,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day16",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day16NumSel",
+"s": "17",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+416.5714285714286,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day16",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day17",
+"rect": [
+458.2857142857143,
+533.0,
+541.7142857142857,
+604.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day17Sel",
+"rect": [
+471.5,
+533.0,
+528.5,
+590.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day17",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day17Dot",
+"rect": [
+495.0,
+582.0,
+505.0,
+592.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day17",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "text",
+"name": "Day17Num",
+"s": "18",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+499.890625,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day17",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day17NumSel",
+"s": "18",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+500.0,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day17",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day18",
+"rect": [
+541.7142857142858,
+533.0,
+625.1428571428572,
+604.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day18Sel",
+"rect": [
+554.9285714285714,
+533.0,
+611.9285714285714,
+590.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day18",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day18Dot",
+"rect": [
+578.4285714285714,
+582.0,
+588.4285714285714,
+592.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day18",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day18Num",
+"s": "19",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+583.3191964285714,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day18",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day18NumSel",
+"s": "19",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+583.4285714285714,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day18",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day19",
+"rect": [
+625.1428571428571,
+533.0,
+708.5714285714286,
+604.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day19Sel",
+"rect": [
+638.3571428571428,
+533.0,
+695.3571428571428,
+590.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day19",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Day19Dot",
+"rect": [
+661.8571428571428,
+582.0,
+671.8571428571428,
+592.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day19",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day19Num",
+"s": "20",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+666.7477678571428,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day19",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "text",
+"name": "Day19NumSel",
+"s": "20",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+666.8571428571428,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day19",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": true
+},
+{
+"type": "button",
+"name": "Day20",
+"rect": [
+708.5714285714286,
+533.0,
+792.0,
+604.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day20Sel",
+"rect": [
+721.7857142857142,
+533.0,
+778.7857142857142,
+590.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day20",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day20Dot",
+"rect": [
+745.2857142857142,
+582.0,
+755.2857142857142,
+592.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day20",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day20Num",
+"s": "21",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+750.1763392857142,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day20",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day20NumSel",
+"s": "21",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+750.2857142857142,
+537.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day20",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day21",
+"rect": [
+208.0,
+604.0,
+291.42857142857144,
+675.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day21Sel",
+"rect": [
+221.21428571428572,
+604.0,
+278.2142857142857,
+661.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day21",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day21Dot",
+"rect": [
+244.71428571428572,
+653.0,
+254.71428571428572,
+663.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day21",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day21Num",
+"s": "22",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+249.60491071428572,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day21",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day21NumSel",
+"s": "22",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+249.71428571428572,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day21",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day22",
+"rect": [
+291.42857142857144,
+604.0,
+374.8571428571429,
+675.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day22Sel",
+"rect": [
+304.64285714285717,
+604.0,
+361.64285714285717,
+661.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day22",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day22Dot",
+"rect": [
+328.14285714285717,
+653.0,
+338.14285714285717,
+663.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day22",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day22Num",
+"s": "23",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+333.03348214285717,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day22",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day22NumSel",
+"s": "23",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+333.14285714285717,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day22",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day23",
+"rect": [
+374.8571428571429,
+604.0,
+458.28571428571433,
+675.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day23Sel",
+"rect": [
+388.0714285714286,
+604.0,
+445.0714285714286,
+661.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day23",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day23Dot",
+"rect": [
+411.5714285714286,
+653.0,
+421.5714285714286,
+663.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day23",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day23Num",
+"s": "24",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+416.4620535714286,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day23",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day23NumSel",
+"s": "24",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+416.5714285714286,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day23",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day24",
+"rect": [
+458.2857142857143,
+604.0,
+541.7142857142857,
+675.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day24Sel",
+"rect": [
+471.5,
+604.0,
+528.5,
+661.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day24",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day24Dot",
+"rect": [
+495.0,
+653.0,
+505.0,
+663.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day24",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day24Num",
+"s": "25",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+499.890625,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day24",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day24NumSel",
+"s": "25",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+500.0,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day24",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day25",
+"rect": [
+541.7142857142858,
+604.0,
+625.1428571428572,
+675.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day25Sel",
+"rect": [
+554.9285714285714,
+604.0,
+611.9285714285714,
+661.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day25",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day25Dot",
+"rect": [
+578.4285714285714,
+653.0,
+588.4285714285714,
+663.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day25",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day25Num",
+"s": "26",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+583.3191964285714,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day25",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day25NumSel",
+"s": "26",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+583.4285714285714,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day25",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day26",
+"rect": [
+625.1428571428571,
+604.0,
+708.5714285714286,
+675.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day26Sel",
+"rect": [
+638.3571428571428,
+604.0,
+695.3571428571428,
+661.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day26",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day26Dot",
+"rect": [
+661.8571428571428,
+653.0,
+671.8571428571428,
+663.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day26",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day26Num",
+"s": "27",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+666.7477678571428,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day26",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day26NumSel",
+"s": "27",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+666.8571428571428,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day26",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day27",
+"rect": [
+708.5714285714286,
+604.0,
+792.0,
+675.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day27Sel",
+"rect": [
+721.7857142857142,
+604.0,
+778.7857142857142,
+661.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day27",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day27Dot",
+"rect": [
+745.2857142857142,
+653.0,
+755.2857142857142,
+663.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day27",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day27Num",
+"s": "28",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+750.1763392857142,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day27",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day27NumSel",
+"s": "28",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+750.2857142857142,
+608.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day27",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day28",
+"rect": [
+208.0,
+675.0,
+291.42857142857144,
+746.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day28Sel",
+"rect": [
+221.21428571428572,
+675.0,
+278.2142857142857,
+732.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day28",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day28Dot",
+"rect": [
+244.71428571428572,
+724.0,
+254.71428571428572,
+734.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day28",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day28Num",
+"s": "29",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+249.60491071428572,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day28",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day28NumSel",
+"s": "29",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+249.71428571428572,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day28",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day29",
+"rect": [
+291.42857142857144,
+675.0,
+374.8571428571429,
+746.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Day29Sel",
+"rect": [
+304.64285714285717,
+675.0,
+361.64285714285717,
+732.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day29",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day29Dot",
+"rect": [
+328.14285714285717,
+724.0,
+338.14285714285717,
+734.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day29",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day29Num",
+"s": "30",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+333.03348214285717,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 34.78125,
+"parent": "Day29",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day29NumSel",
+"s": "30",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+333.14285714285717,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 36.0,
+"parent": "Day29",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day30",
+"rect": [
+374.8571428571429,
+675.0,
+458.28571428571433,
+746.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day30Sel",
+"rect": [
+388.0714285714286,
+675.0,
+445.0714285714286,
+732.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day30",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day30Dot",
+"rect": [
+411.5714285714286,
+724.0,
+421.5714285714286,
+734.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day30",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day30Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+416.7667410714286,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day30",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day30NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+416.5714285714286,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day30",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day31",
+"rect": [
+458.2857142857143,
+675.0,
+541.7142857142857,
+746.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day31Sel",
+"rect": [
+471.5,
+675.0,
+528.5,
+732.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day31",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day31Dot",
+"rect": [
+495.0,
+724.0,
+505.0,
+734.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day31",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day31Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+500.1953125,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day31",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day31NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+500.0,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day31",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day32",
+"rect": [
+541.7142857142858,
+675.0,
+625.1428571428572,
+746.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day32Sel",
+"rect": [
+554.9285714285714,
+675.0,
+611.9285714285714,
+732.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day32",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day32Dot",
+"rect": [
+578.4285714285714,
+724.0,
+588.4285714285714,
+734.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day32",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day32Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+583.6238839285714,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day32",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day32NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+583.4285714285714,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day32",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day33",
+"rect": [
+625.1428571428571,
+675.0,
+708.5714285714286,
+746.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day33Sel",
+"rect": [
+638.3571428571428,
+675.0,
+695.3571428571428,
+732.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day33",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day33Dot",
+"rect": [
+661.8571428571428,
+724.0,
+671.8571428571428,
+734.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day33",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day33Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+667.0524553571428,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day33",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day33NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+666.8571428571428,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day33",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day34",
+"rect": [
+708.5714285714286,
+675.0,
+792.0,
+746.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day34Sel",
+"rect": [
+721.7857142857142,
+675.0,
+778.7857142857142,
+732.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day34",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day34Dot",
+"rect": [
+745.2857142857142,
+724.0,
+755.2857142857142,
+734.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day34",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day34Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+750.4810267857142,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day34",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day34NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+750.2857142857142,
+679.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day34",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day35",
+"rect": [
+208.0,
+746.0,
+291.42857142857144,
+817.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day35Sel",
+"rect": [
+221.21428571428572,
+746.0,
+278.2142857142857,
+803.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day35",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day35Dot",
+"rect": [
+244.71428571428572,
+795.0,
+254.71428571428572,
+805.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day35",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day35Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+249.90959821428572,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day35",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day35NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+249.71428571428572,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day35",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day36",
+"rect": [
+291.42857142857144,
+746.0,
+374.8571428571429,
+817.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day36Sel",
+"rect": [
+304.64285714285717,
+746.0,
+361.64285714285717,
+803.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day36",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day36Dot",
+"rect": [
+328.14285714285717,
+795.0,
+338.14285714285717,
+805.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day36",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day36Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+333.33816964285717,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day36",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day36NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+333.14285714285717,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day36",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day37",
+"rect": [
+374.8571428571429,
+746.0,
+458.28571428571433,
+817.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day37Sel",
+"rect": [
+388.0714285714286,
+746.0,
+445.0714285714286,
+803.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day37",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day37Dot",
+"rect": [
+411.5714285714286,
+795.0,
+421.5714285714286,
+805.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day37",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day37Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+416.7667410714286,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day37",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day37NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+416.5714285714286,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day37",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day38",
+"rect": [
+458.2857142857143,
+746.0,
+541.7142857142857,
+817.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day38Sel",
+"rect": [
+471.5,
+746.0,
+528.5,
+803.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day38",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day38Dot",
+"rect": [
+495.0,
+795.0,
+505.0,
+805.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day38",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day38Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+500.1953125,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day38",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day38NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+500.0,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day38",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day39",
+"rect": [
+541.7142857142858,
+746.0,
+625.1428571428572,
+817.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day39Sel",
+"rect": [
+554.9285714285714,
+746.0,
+611.9285714285714,
+803.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day39",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day39Dot",
+"rect": [
+578.4285714285714,
+795.0,
+588.4285714285714,
+805.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day39",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day39Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+583.6238839285714,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day39",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day39NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+583.4285714285714,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day39",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day40",
+"rect": [
+625.1428571428571,
+746.0,
+708.5714285714286,
+817.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day40Sel",
+"rect": [
+638.3571428571428,
+746.0,
+695.3571428571428,
+803.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day40",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day40Dot",
+"rect": [
+661.8571428571428,
+795.0,
+671.8571428571428,
+805.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day40",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day40Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+667.0524553571428,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day40",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day40NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+666.8571428571428,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day40",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Day41",
+"rect": [
+708.5714285714286,
+746.0,
+792.0,
+817.0
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Grid",
+"anchor": null,
+"vis": false
+},
+{
+"type": "box",
+"name": "Day41Sel",
+"rect": [
+721.7857142857142,
+746.0,
+778.7857142857142,
+803.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+28.5,
+28.5,
+28.5,
+28.5
+],
+"parent": "Day41",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Day41Dot",
+"rect": [
+745.2857142857142,
+795.0,
+755.2857142857142,
+805.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+5,
+5,
+5,
+5
+],
+"parent": "Day41",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Day41Num",
+"s": "1",
+"weight": "Medium",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+750.4810267857142,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 17.390625,
+"parent": "Day41",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Day41NumSel",
+"s": "1",
+"weight": "Bold",
+"px": 30.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+750.2857142857142,
+750.0
+],
+"align": "C",
+"lh": 45,
+"adv": 18.0,
+"parent": "Day41",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "box",
+"name": "VDiv",
+"rect": [
+835,
+252,
+837,
+755
+],
+"fill": [
+28,
+54,
+78,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "DayTitle",
+"s": "11월 20일 하루 합계",
+"weight": "Bold",
+"px": 38.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+869.0,
+233
+],
+"align": "L",
+"lh": 57,
+"adv": 329.609375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "SumBox",
+"rect": [
+852,
+301,
+1491,
+423
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "SumTimeLabel",
+"s": "총 운동 시간",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+1012.125,
+313.0
+],
+"align": "C",
+"lh": 37,
+"adv": 126.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "SumKcalLabel",
+"s": "예상 소모 칼로리",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+1331.625,
+312.5
+],
+"align": "C",
+"lh": 37,
+"adv": 172.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "SumTime",
+"s": "14분",
+"weight": "Black",
+"px": 47.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1012.2734375,
+344.5
+],
+"align": "C",
+"lh": 70,
+"adv": 101.546875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "SumKcal",
+"s": "85 kcal",
+"weight": "Black",
+"px": 47.5,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1331.8515625,
+344.5
+],
+"align": "C",
+"lh": 70,
+"adv": 166.703125,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "SumDiv",
+"rect": [
+1170,
+330,
+1172,
+397
+],
+"fill": [
+48,
+78,
+104,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "CountText",
+"s": "운동 내역 2건",
+"weight": "Bold",
+"px": 33.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+868.0,
+431
+],
+"align": "L",
+"lh": 49,
+"adv": 189.046875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "EmptyText",
+"s": "이날은 훈련 기록이 없어",
+"weight": "Medium",
+"px": 27.0,
+"color": [
+168,
+182,
+196,
+1.0
+],
+"pos": [
+1156.8359375,
+578.5
+],
+"align": "C",
+"lh": 40,
+"adv": 266.671875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "scroll",
+"name": "SessScroll",
+"rect": [
+854.0,
+490.0,
+1492,
+757
+],
+"content": [
+638.0,
+318.0
+],
+"parent": "Panel",
+"anchor": null,
+"horizontal": false,
+"bar_pad": [
+0,
+2,
+4,
+2
+],
+"bar_w": 7,
+"track": [
+28,
+52,
+76,
+1.0
+],
+"thumb": [
+104,
+140,
+172,
+1.0
+],
+"bar_rad": 3.5,
+"offset": 0,
+"always": false,
+"size_var": true,
+"var": true
+},
+{
+"type": "group",
+"name": "Sess0",
+"rect": [
+854.0,
+493.0,
+1460.0,
+643.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "SessScroll",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess0Bar",
+"rect": [
+854.0,
+493.0,
+1460.0,
+548.0
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Sess0",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess0Clock",
+"tex": "T_UI_Done_Clock",
+"rect": [
+864.0,
+506.0,
+892.0,
+534.0
+],
+"tint": null,
+"parent": "Sess0",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "Sess0Time",
+"s": "18:40 – 18:48",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+907.0,
+497.0
+],
+"align": "L",
+"lh": 43,
+"adv": 184.65625,
+"parent": "Sess0",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess0Dur",
+"s": "8분",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1438.796875,
+497.5
+],
+"align": "R",
+"lh": 43,
+"adv": 43.796875,
+"parent": "Sess0",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess0Text",
+"s": "스쿼트 20회 · 오블리크 20회",
+"weight": "Medium",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+870.0,
+566.5
+],
+"align": "L",
+"lh": 40,
+"adv": 330.890625,
+"parent": "Sess0",
+"shadow": null,
+"anchor": null,
+"var": true,
+"wrap": 440.0
+},
+{
+"type": "text",
+"name": "Sess0Kcal",
+"s": "45 kcal",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1442.296875,
+560.5
+],
+"align": "R",
+"lh": 49,
+"adv": 112.296875,
+"parent": "Sess0",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Sess1",
+"rect": [
+854.0,
+661.0,
+1460.0,
+811.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "SessScroll",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess1Bar",
+"rect": [
+854.0,
+661.0,
+1460.0,
+716.0
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Sess1",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess1Clock",
+"tex": "T_UI_Done_Clock",
+"rect": [
+864.0,
+674.0,
+892.0,
+702.0
+],
+"tint": null,
+"parent": "Sess1",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "Sess1Time",
+"s": "14:20 – 14:26",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+907.0,
+665.0
+],
+"align": "L",
+"lh": 43,
+"adv": 184.65625,
+"parent": "Sess1",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess1Dur",
+"s": "6분",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1438.796875,
+665.5
+],
+"align": "R",
+"lh": 43,
+"adv": 43.796875,
+"parent": "Sess1",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess1Text",
+"s": "스쿼트 10회 · 버피 10회",
+"weight": "Medium",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+870.0,
+734.5
+],
+"align": "L",
+"lh": 40,
+"adv": 280.296875,
+"parent": "Sess1",
+"shadow": null,
+"anchor": null,
+"var": true,
+"wrap": 440.0
+},
+{
+"type": "text",
+"name": "Sess1Kcal",
+"s": "40 kcal",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1442.296875,
+728.5
+],
+"align": "R",
+"lh": 49,
+"adv": 112.296875,
+"parent": "Sess1",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Sess2",
+"rect": [
+854.0,
+829.0,
+1460.0,
+979.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "SessScroll",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess2Bar",
+"rect": [
+854.0,
+829.0,
+1460.0,
+884.0
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Sess2",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess2Clock",
+"tex": "T_UI_Done_Clock",
+"rect": [
+864.0,
+842.0,
+892.0,
+870.0
+],
+"tint": null,
+"parent": "Sess2",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "Sess2Time",
+"s": "18:40 – 18:48",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+907.0,
+833.0
+],
+"align": "L",
+"lh": 43,
+"adv": 184.65625,
+"parent": "Sess2",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess2Dur",
+"s": "8분",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1438.796875,
+833.5
+],
+"align": "R",
+"lh": 43,
+"adv": 43.796875,
+"parent": "Sess2",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess2Text",
+"s": "스쿼트 20회 · 오블리크 20회",
+"weight": "Medium",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+870.0,
+902.5
+],
+"align": "L",
+"lh": 40,
+"adv": 330.890625,
+"parent": "Sess2",
+"shadow": null,
+"anchor": null,
+"var": true,
+"wrap": 440.0
+},
+{
+"type": "text",
+"name": "Sess2Kcal",
+"s": "45 kcal",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1442.296875,
+896.5
+],
+"align": "R",
+"lh": 49,
+"adv": 112.296875,
+"parent": "Sess2",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Sess3",
+"rect": [
+854.0,
+997.0,
+1460.0,
+1147.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "SessScroll",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess3Bar",
+"rect": [
+854.0,
+997.0,
+1460.0,
+1052.0
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Sess3",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess3Clock",
+"tex": "T_UI_Done_Clock",
+"rect": [
+864.0,
+1010.0,
+892.0,
+1038.0
+],
+"tint": null,
+"parent": "Sess3",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "Sess3Time",
+"s": "18:40 – 18:48",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+907.0,
+1001.0
+],
+"align": "L",
+"lh": 43,
+"adv": 184.65625,
+"parent": "Sess3",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess3Dur",
+"s": "8분",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1438.796875,
+1001.5
+],
+"align": "R",
+"lh": 43,
+"adv": 43.796875,
+"parent": "Sess3",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess3Text",
+"s": "스쿼트 20회 · 오블리크 20회",
+"weight": "Medium",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+870.0,
+1070.5
+],
+"align": "L",
+"lh": 40,
+"adv": 330.890625,
+"parent": "Sess3",
+"shadow": null,
+"anchor": null,
+"var": true,
+"wrap": 440.0
+},
+{
+"type": "text",
+"name": "Sess3Kcal",
+"s": "45 kcal",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1442.296875,
+1064.5
+],
+"align": "R",
+"lh": 49,
+"adv": 112.296875,
+"parent": "Sess3",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Sess4",
+"rect": [
+854.0,
+1165.0,
+1460.0,
+1315.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "SessScroll",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess4Bar",
+"rect": [
+854.0,
+1165.0,
+1460.0,
+1220.0
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Sess4",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess4Clock",
+"tex": "T_UI_Done_Clock",
+"rect": [
+864.0,
+1178.0,
+892.0,
+1206.0
+],
+"tint": null,
+"parent": "Sess4",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "Sess4Time",
+"s": "18:40 – 18:48",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+907.0,
+1169.0
+],
+"align": "L",
+"lh": 43,
+"adv": 184.65625,
+"parent": "Sess4",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess4Dur",
+"s": "8분",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1438.796875,
+1169.5
+],
+"align": "R",
+"lh": 43,
+"adv": 43.796875,
+"parent": "Sess4",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess4Text",
+"s": "스쿼트 20회 · 오블리크 20회",
+"weight": "Medium",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+870.0,
+1238.5
+],
+"align": "L",
+"lh": 40,
+"adv": 330.890625,
+"parent": "Sess4",
+"shadow": null,
+"anchor": null,
+"var": true,
+"wrap": 440.0
+},
+{
+"type": "text",
+"name": "Sess4Kcal",
+"s": "45 kcal",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1442.296875,
+1232.5
+],
+"align": "R",
+"lh": 49,
+"adv": 112.296875,
+"parent": "Sess4",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Sess5",
+"rect": [
+854.0,
+1333.0,
+1460.0,
+1483.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "SessScroll",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess5Bar",
+"rect": [
+854.0,
+1333.0,
+1460.0,
+1388.0
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Sess5",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess5Clock",
+"tex": "T_UI_Done_Clock",
+"rect": [
+864.0,
+1346.0,
+892.0,
+1374.0
+],
+"tint": null,
+"parent": "Sess5",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "Sess5Time",
+"s": "18:40 – 18:48",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+907.0,
+1337.0
+],
+"align": "L",
+"lh": 43,
+"adv": 184.65625,
+"parent": "Sess5",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess5Dur",
+"s": "8분",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1438.796875,
+1337.5
+],
+"align": "R",
+"lh": 43,
+"adv": 43.796875,
+"parent": "Sess5",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess5Text",
+"s": "스쿼트 20회 · 오블리크 20회",
+"weight": "Medium",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+870.0,
+1406.5
+],
+"align": "L",
+"lh": 40,
+"adv": 330.890625,
+"parent": "Sess5",
+"shadow": null,
+"anchor": null,
+"var": true,
+"wrap": 440.0
+},
+{
+"type": "text",
+"name": "Sess5Kcal",
+"s": "45 kcal",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1442.296875,
+1400.5
+],
+"align": "R",
+"lh": 49,
+"adv": 112.296875,
+"parent": "Sess5",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Sess6",
+"rect": [
+854.0,
+1501.0,
+1460.0,
+1651.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "SessScroll",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess6Bar",
+"rect": [
+854.0,
+1501.0,
+1460.0,
+1556.0
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Sess6",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess6Clock",
+"tex": "T_UI_Done_Clock",
+"rect": [
+864.0,
+1514.0,
+892.0,
+1542.0
+],
+"tint": null,
+"parent": "Sess6",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "Sess6Time",
+"s": "18:40 – 18:48",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+907.0,
+1505.0
+],
+"align": "L",
+"lh": 43,
+"adv": 184.65625,
+"parent": "Sess6",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess6Dur",
+"s": "8분",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1438.796875,
+1505.5
+],
+"align": "R",
+"lh": 43,
+"adv": 43.796875,
+"parent": "Sess6",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess6Text",
+"s": "스쿼트 20회 · 오블리크 20회",
+"weight": "Medium",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+870.0,
+1574.5
+],
+"align": "L",
+"lh": 40,
+"adv": 330.890625,
+"parent": "Sess6",
+"shadow": null,
+"anchor": null,
+"var": true,
+"wrap": 440.0
+},
+{
+"type": "text",
+"name": "Sess6Kcal",
+"s": "45 kcal",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1442.296875,
+1568.5
+],
+"align": "R",
+"lh": 49,
+"adv": 112.296875,
+"parent": "Sess6",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Sess7",
+"rect": [
+854.0,
+1669.0,
+1460.0,
+1819.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "SessScroll",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess7Bar",
+"rect": [
+854.0,
+1669.0,
+1460.0,
+1724.0
+],
+"fill": [
+30,
+60,
+84,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Sess7",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess7Clock",
+"tex": "T_UI_Done_Clock",
+"rect": [
+864.0,
+1682.0,
+892.0,
+1710.0
+],
+"tint": null,
+"parent": "Sess7",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "Sess7Time",
+"s": "18:40 – 18:48",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+907.0,
+1673.0
+],
+"align": "L",
+"lh": 43,
+"adv": 184.65625,
+"parent": "Sess7",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess7Dur",
+"s": "8분",
+"weight": "Bold",
+"px": 29.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1438.796875,
+1673.5
+],
+"align": "R",
+"lh": 43,
+"adv": 43.796875,
+"parent": "Sess7",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess7Text",
+"s": "스쿼트 20회 · 오블리크 20회",
+"weight": "Medium",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+870.0,
+1742.5
+],
+"align": "L",
+"lh": 40,
+"adv": 330.890625,
+"parent": "Sess7",
+"shadow": null,
+"anchor": null,
+"var": true,
+"wrap": 440.0
+},
+{
+"type": "text",
+"name": "Sess7Kcal",
+"s": "45 kcal",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1442.296875,
+1736.5
+],
+"align": "R",
+"lh": 49,
+"adv": 112.296875,
+"parent": "Sess7",
+"shadow": null,
+"anchor": null,
+"var": true
+}
+],
+"tex_sizes": {
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Done_Check": [
+106,
+103
+],
+"T_UI_Done_Clock": [
+92,
+92
+],
+"T_UI_Done_Flame": [
+87,
+109
+],
+"T_UI_Done_HomeDark": [
+77,
+70
+],
+"T_UI_ExSq_JumpSquat": [
+128,
+128
+],
+"T_UI_ExSq_Lunge": [
+128,
+128
+],
+"T_UI_ExSq_Oblique": [
+128,
+128
+],
+"T_UI_ExSq_Squat": [
+128,
+128
+],
+"T_UI_ExSq_WideSquat": [
+128,
+128
+],
+"T_UI_Ex_JumpSquat": [
+92,
+99
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Camera_O": [
+88,
+70
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_CheckG": [
+53,
+42
+],
+"T_UI_Icon_ChevDown": [
+44,
+26
+],
+"T_UI_Icon_ChevUp": [
+44,
+26
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Home_O": [
+116,
+105
+],
+"T_UI_Icon_Lock2": [
+102,
+123
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Icon_Warn": [
+80,
+80
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_PanelShadow": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Rec_Close": [
+37,
+37
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_RwdBlur_Cook": [
+384,
+384
+],
+"T_UI_RwdBlur_Explorer": [
+384,
+384
+],
+"T_UI_RwdBlur_Police": [
+384,
+384
+],
+"T_UI_RwdBlur_Sailor": [
+384,
+384
+],
+"T_UI_RwdBlur_Winter": [
+384,
+384
+],
+"T_UI_RwdCard_Cook": [
+384,
+384
+],
+"T_UI_RwdCard_Explorer": [
+384,
+384
+],
+"T_UI_RwdCard_Police": [
+384,
+384
+],
+"T_UI_RwdCard_Sailor": [
+384,
+384
+],
+"T_UI_RwdCard_Winter": [
+384,
+384
+],
+"T_UI_Rwd_GiftW": [
+119,
+115
+],
+"T_UI_Rwd_Stamp": [
+110,
+110
+],
+"T_UI_SetupPanel9": [
+128,
+128
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+]
+}
+}

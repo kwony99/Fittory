@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "exercise": "squat",
+  "labels": [
+    "ready",
+    "raising",
+    "holding",
+    "lowering",
+    "other"
+  ],
+  "preprocess": {
+    "version": "causal-shoulder-v1",
+    "joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "required_joints": [
+      11,
+      12,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "fps": 20,
+    "window_seconds": 1.2,
+    "visibility_threshold": 0.5,
+    "presence_threshold": 0.5,
+    "min_shoulder_width": 0.05,
+    "max_fill_seconds": 0.15,
+    "max_gap_seconds": 0.3,
+    "min_valid_fraction": 0.8
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 50,
+    "patience": 8,
+    "stride_seconds": 0.1,
+    "seed": 42,
+    "class_weighting": true
+  },
+  "model": {
+    "hidden": 48,
+    "dropout": 0.15
+  },
+  "inference": {
+    "min_score": 0.6,
+    "min_margin": 0.15,
+    "stable_seconds": 0.12,
+    "recovery_seconds": 0.3,
+    "min_hold_seconds": 0
+  },
+  "counter": {
+    "cycle": [
+      "ready",
+      "lowering",
+      "holding",
+      "raising",
+      "ready"
+    ],
+    "hold_label": "holding",
+    "optional_phases": [
+      "holding"
+    ]
+  },
+  "baseline": {
+    "lookback_seconds": 0.2,
+    "ready_knee_degrees": 160,
+    "holding_knee_degrees": 115,
+    "speed_degrees_per_s": 20,
+    "max_asymmetry_degrees": 35
+  },
+  "collection": {
+    "name": "스쿼트",
+    "preview_hint": "Fit full body: shoulders, hips, knees and ankles.",
+    "guide": "전신이 보이는 사선 시점에서 양쪽 어깨·엉덩이·무릎·발목이 가려지지 않게 촬영하세요. 서서 준비 → 내려가기 → 다시 올라오기 → 준비. 아래에서 잠깐 멈추는 반복도 함께 촬영하세요. 시점은 파일럿에서 검증할 제안이며, 통증 없는 편한 범위에서 진행합니다.",
+    "boundaries": {
+      "ready": "몸을 세운 준비 자세로 멈춘 구간",
+      "lowering": "무릎·엉덩이가 굽혀지며 내려가기 시작한 때부터 하강이 끝날 때까지",
+      "holding": "낮은 자세에서 실제로 멈춘 구간. 바로 올라왔다면 이 구간은 만들지 않습니다",
+      "raising": "낮은 자세에서 올라가기 시작한 때부터 준비 자세에 도달할 때까지",
+      "other": "관절이 보이지만 목표 운동과 다른 움직임"
+    },
+    "rep_end": "내려갔다가 올라와 서 있는 준비 자세에 다시 도달한 순간"
+  }
+}

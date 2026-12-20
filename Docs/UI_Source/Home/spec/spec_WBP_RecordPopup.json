@@ -1,0 +1,3522 @@
+{
+"name": "WBP_RecordPopup",
+"src": "m5_record.png",
+"els": [
+{
+"type": "group",
+"name": "Dim",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": true
+},
+{
+"type": "blur",
+"name": "DimBlur",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"strength": 6,
+"parent": "Dim"
+},
+{
+"type": "box",
+"name": "DimTint",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"fill": [
+8,
+14,
+26,
+0.35
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Dim",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Popup",
+"rect": [
+190,
+100,
+1482,
+855
+],
+"anchor": [
+0.5,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "FrameOuter",
+"rect": [
+198,
+172,
+1473,
+810
+],
+"fill": [
+27,
+46,
+77,
+1.0
+],
+"outline": [
+186,
+176,
+168,
+1.0
+],
+"ow": 1.6,
+"radii": [
+30,
+30,
+30,
+30
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Header",
+"rect": [
+208,
+184,
+1462,
+309
+],
+"fill": [
+19,
+36,
+63,
+1.0
+],
+"outline": [
+112,
+132,
+162,
+1.0
+],
+"ow": 1.5,
+"radii": [
+22,
+22,
+22,
+22
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Paper",
+"rect": [
+212,
+314,
+1459,
+796
+],
+"fill": [
+252,
+227,
+197,
+1.0
+],
+"outline": [
+70,
+58,
+50,
+1.0
+],
+"ow": 1.4,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Ring1",
+"tex": "T_UI_Ring",
+"rect": [
+378.0,
+107.0,
+445.0,
+229.8
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+77,
+141
+]
+},
+{
+"type": "img",
+"name": "Ring2",
+"tex": "T_UI_Ring",
+"rect": [
+800.0,
+107.0,
+867.0,
+229.8
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+77,
+141
+]
+},
+{
+"type": "img",
+"name": "Ring3",
+"tex": "T_UI_Ring",
+"rect": [
+1224.0,
+107.0,
+1291.0,
+229.8
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+77,
+141
+]
+},
+{
+"type": "button",
+"name": "Btn_X",
+"rect": [
+1344,
+214,
+1419,
+288
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "XIcon",
+"tex": "T_UI_Btn_Close",
+"rect": [
+1344.0,
+214.0,
+1418.8916666666667,
+288.0208333333333
+],
+"tint": null,
+"parent": "Btn_X",
+"anchor": null,
+"tex_px": [
+86,
+85
+]
+},
+{
+"type": "button",
+"name": "Btn_Close",
+"rect": [
+686,
+778,
+982,
+848
+],
+"style": "box",
+"rad": 35,
+"fill": [
+21,
+39,
+66,
+1.0
+],
+"outline": [
+222,
+226,
+232,
+1.0
+],
+"ow": 2.0,
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "TitleIcon",
+"tex": "T_UI_Icon_Calendar_W",
+"rect": [
+636.0,
+200.0,
+724.825,
+285.3416666666667
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+102,
+98
+]
+},
+{
+"type": "box",
+"name": "TitleDivider",
+"rect": [
+754,
+213,
+756,
+276
+],
+"fill": [
+200,
+208,
+220,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "TitleText",
+"s": "훈련 기록",
+"weight": "Black",
+"px": 54.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+787.0,
+198
+],
+"align": "L",
+"lh": 80,
+"adv": 213.046875,
+"parent": "Popup",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "CloseText",
+"s": "닫기",
+"weight": "Black",
+"px": 35.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+834.203125,
+785.5
+],
+"align": "C",
+"lh": 52,
+"adv": 64.40625,
+"parent": "Btn_Close",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_PrevMonth",
+"rect": [
+340,
+334,
+380,
+382
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "PrevMonthIcon",
+"tex": "T_UI_Icon_ChevronL",
+"rect": [
+346.0,
+336.0,
+370.3833333333333,
+374.31666666666666
+],
+"tint": [
+24,
+38,
+66,
+1.0
+],
+"parent": "Btn_PrevMonth",
+"anchor": null,
+"tex_px": [
+28,
+44
+]
+},
+{
+"type": "text",
+"name": "MonthText",
+"s": "2026년 11월",
+"weight": "Black",
+"px": 37.5,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+509.328125,
+326
+],
+"align": "C",
+"lh": 55,
+"adv": 214.65625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "button",
+"name": "Btn_NextMonth",
+"rect": [
+643,
+334,
+685,
+382
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "NextMonthIcon",
+"tex": "T_UI_Icon_ChevronR",
+"rect": [
+649.0,
+336.0,
+675.125,
+375.1875
+],
+"tint": [
+24,
+38,
+66,
+1.0
+],
+"parent": "Btn_NextMonth",
+"anchor": null,
+"tex_px": [
+30,
+45
+]
+},
+{
+"type": "box",
+"name": "WeekBar",
+"rect": [
+246,
+392,
+761,
+436
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Week0",
+"s": "일",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+282.5982142857143,
+395.0
+],
+"align": "C",
+"lh": 35,
+"adv": 21.625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Week1",
+"s": "월",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+356.1696428571429,
+395.0
+],
+"align": "C",
+"lh": 35,
+"adv": 21.625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Week2",
+"s": "화",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+429.74107142857144,
+395.0
+],
+"align": "C",
+"lh": 35,
+"adv": 21.625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Week3",
+"s": "수",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+503.3125,
+394.5
+],
+"align": "C",
+"lh": 35,
+"adv": 21.625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Week4",
+"s": "목",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+576.8839285714286,
+394.5
+],
+"align": "C",
+"lh": 35,
+"adv": 21.625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Week5",
+"s": "금",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+650.4553571428571,
+394.5
+],
+"align": "C",
+"lh": 35,
+"adv": 21.625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Week6",
+"s": "토",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+724.0267857142858,
+395.5
+],
+"align": "C",
+"lh": 35,
+"adv": 21.625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell01",
+"rect": [
+247.5,
+443,
+315.57142857142856,
+499
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell01Text",
+"s": "1",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+281.7544642857143,
+446.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell02",
+"rect": [
+321.07142857142856,
+443,
+389.1428571428571,
+499
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell02Text",
+"s": "2",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+355.32589285714283,
+446.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell03",
+"rect": [
+394.6428571428571,
+443,
+462.71428571428567,
+499
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell03Text",
+"s": "3",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+428.8973214285714,
+446.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell03Dot",
+"rect": [
+424.4785714285714,
+486,
+432.8785714285714,
+494.4
+],
+"fill": [
+238,
+92,
+18,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+4.2,
+4.2,
+4.2,
+4.2
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell04",
+"rect": [
+468.2142857142857,
+443,
+536.2857142857143,
+499
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell04Text",
+"s": "4",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+502.46875,
+446.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell05",
+"rect": [
+541.7857142857142,
+443,
+609.8571428571428,
+499
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell05Text",
+"s": "5",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+576.0401785714284,
+446.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell06",
+"rect": [
+615.3571428571429,
+443,
+683.4285714285714,
+499
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell06Text",
+"s": "6",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+649.6116071428571,
+446.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell06Dot",
+"rect": [
+645.1928571428571,
+486,
+653.5928571428572,
+494.4
+],
+"fill": [
+238,
+92,
+18,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+4.2,
+4.2,
+4.2,
+4.2
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell07",
+"rect": [
+688.9285714285714,
+443,
+757.0,
+499
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell07Text",
+"s": "7",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+723.1830357142858,
+446.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell08",
+"rect": [
+247.5,
+505,
+315.57142857142856,
+561
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell08Text",
+"s": "8",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+281.7544642857143,
+508.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell09",
+"rect": [
+321.07142857142856,
+505,
+389.1428571428571,
+561
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell09Text",
+"s": "9",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+355.32589285714283,
+508.5
+],
+"align": "C",
+"lh": 40,
+"adv": 16.4375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell09Dot",
+"rect": [
+350.90714285714284,
+548,
+359.3071428571428,
+556.4
+],
+"fill": [
+238,
+92,
+18,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+4.2,
+4.2,
+4.2,
+4.2
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell10",
+"rect": [
+394.6428571428571,
+505,
+462.71428571428567,
+561
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell10Text",
+"s": "10",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+428.6160714285714,
+508.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell11",
+"rect": [
+468.2142857142857,
+505,
+536.2857142857143,
+561
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell11Text",
+"s": "11",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+502.1875,
+508.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell11Dot",
+"rect": [
+498.05,
+548,
+506.45,
+556.4
+],
+"fill": [
+238,
+92,
+18,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+4.2,
+4.2,
+4.2,
+4.2
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell12",
+"rect": [
+541.7857142857142,
+505,
+609.8571428571428,
+561
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell12Text",
+"s": "12",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+575.7589285714284,
+508.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell13",
+"rect": [
+615.3571428571429,
+505,
+683.4285714285714,
+561
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell13Text",
+"s": "13",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+649.3303571428571,
+508.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell14",
+"rect": [
+688.9285714285714,
+505,
+757.0,
+561
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell14Text",
+"s": "14",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+722.9017857142858,
+508.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell15",
+"rect": [
+247.5,
+567,
+315.57142857142856,
+623
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell15Text",
+"s": "15",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+281.4732142857143,
+570.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell15Dot",
+"rect": [
+277.3357142857143,
+610,
+285.73571428571427,
+618.4
+],
+"fill": [
+238,
+92,
+18,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+4.2,
+4.2,
+4.2,
+4.2
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell16",
+"rect": [
+321.07142857142856,
+567,
+389.1428571428571,
+623
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell16Text",
+"s": "16",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+355.04464285714283,
+570.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell17",
+"rect": [
+394.6428571428571,
+567,
+462.71428571428567,
+623
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell17Text",
+"s": "17",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+428.6160714285714,
+570.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell18",
+"rect": [
+468.2142857142857,
+567,
+536.2857142857143,
+623
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell18Text",
+"s": "18",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+502.1875,
+570.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell18Dot",
+"rect": [
+498.05,
+610,
+506.45,
+618.4
+],
+"fill": [
+238,
+92,
+18,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+4.2,
+4.2,
+4.2,
+4.2
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell19",
+"rect": [
+541.7857142857142,
+567,
+609.8571428571428,
+623
+],
+"fill": [
+250,
+234,
+212,
+1.0
+],
+"outline": [
+196,
+172,
+146,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell19Text",
+"s": "19",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+575.7589285714284,
+570.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell20",
+"rect": [
+615.3571428571429,
+567,
+683.4285714285714,
+623
+],
+"fill": [
+253,
+178,
+42,
+1.0
+],
+"outline": [
+214,
+140,
+30,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell20Text",
+"s": "20",
+"weight": "Black",
+"px": 27.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+649.3303571428571,
+570.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell20Dot",
+"rect": [
+645.1928571428571,
+610,
+653.5928571428572,
+618.4
+],
+"fill": [
+238,
+92,
+18,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+4.2,
+4.2,
+4.2,
+4.2
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell21",
+"rect": [
+688.9285714285714,
+567,
+757.0,
+623
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell21Text",
+"s": "21",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+722.9017857142858,
+570.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell22",
+"rect": [
+247.5,
+629,
+315.57142857142856,
+685
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell22Text",
+"s": "22",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+281.4732142857143,
+632.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell23",
+"rect": [
+321.07142857142856,
+629,
+389.1428571428571,
+685
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell23Text",
+"s": "23",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+355.04464285714283,
+632.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell24",
+"rect": [
+394.6428571428571,
+629,
+462.71428571428567,
+685
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell24Text",
+"s": "24",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+428.6160714285714,
+632.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell25",
+"rect": [
+468.2142857142857,
+629,
+536.2857142857143,
+685
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell25Text",
+"s": "25",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+502.1875,
+632.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell26",
+"rect": [
+541.7857142857142,
+629,
+609.8571428571428,
+685
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell26Text",
+"s": "26",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+575.7589285714284,
+632.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell27",
+"rect": [
+615.3571428571429,
+629,
+683.4285714285714,
+685
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell27Text",
+"s": "27",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+649.3303571428571,
+632.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell28",
+"rect": [
+688.9285714285714,
+629,
+757.0,
+685
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell28Text",
+"s": "28",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+722.9017857142858,
+632.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell29",
+"rect": [
+247.5,
+691,
+315.57142857142856,
+747
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell29Text",
+"s": "29",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+281.4732142857143,
+694.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell30",
+"rect": [
+321.07142857142856,
+691,
+389.1428571428571,
+747
+],
+"fill": [
+236,
+222,
+203,
+1.0
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Cell30Text",
+"s": "30",
+"weight": "Black",
+"px": 27.0,
+"color": [
+150,
+140,
+128,
+1.0
+],
+"pos": [
+355.04464285714283,
+694.5
+],
+"align": "C",
+"lh": 40,
+"adv": 32.875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Cell31",
+"rect": [
+394.6428571428571,
+691,
+462.71428571428567,
+747
+],
+"fill": [
+250,
+232,
+208,
+0.6
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell32",
+"rect": [
+468.2142857142857,
+691,
+536.2857142857143,
+747
+],
+"fill": [
+250,
+232,
+208,
+0.6
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell33",
+"rect": [
+541.7857142857142,
+691,
+609.8571428571428,
+747
+],
+"fill": [
+250,
+232,
+208,
+0.6
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell34",
+"rect": [
+615.3571428571429,
+691,
+683.4285714285714,
+747
+],
+"fill": [
+250,
+232,
+208,
+0.6
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Cell35",
+"rect": [
+688.9285714285714,
+691,
+757.0,
+747
+],
+"fill": [
+250,
+232,
+208,
+0.6
+],
+"outline": [
+205,
+190,
+172,
+1.0
+],
+"ow": 1.4,
+"radii": [
+8,
+8,
+8,
+8
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "MidDivider",
+"rect": [
+782,
+340,
+784,
+745
+],
+"fill": [
+40,
+56,
+86,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "DateText",
+"s": "11월 20일",
+"weight": "Black",
+"px": 40.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+1119.59375,
+319
+],
+"align": "C",
+"lh": 59,
+"adv": 180.1875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "DateLineL",
+"rect": [
+822,
+352,
+986,
+354
+],
+"fill": [
+40,
+56,
+86,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "DateLineR",
+"rect": [
+1257,
+352,
+1421,
+354
+],
+"fill": [
+40,
+56,
+86,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "StatTimeBg",
+"rect": [
+808,
+390,
+1107,
+501
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": [
+70,
+92,
+126,
+1.0
+],
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "StatTimeLabel",
+"s": "총 운동 시간",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+961.4140625,
+394
+],
+"align": "C",
+"lh": 38,
+"adv": 128.828125,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "StatTimeValue",
+"s": "14분",
+"weight": "Black",
+"px": 52.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+963.59375,
+421
+],
+"align": "C",
+"lh": 76,
+"adv": 111.1875,
+"parent": "Popup",
+"shadow": [
+0,
+2,
+0.35
+],
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "StatKcalBg",
+"rect": [
+1125,
+390,
+1432,
+501
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": [
+70,
+92,
+126,
+1.0
+],
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "StatKcalLabel",
+"s": "예상 소모 칼로리",
+"weight": "Bold",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1282.171875,
+395
+],
+"align": "C",
+"lh": 37,
+"adv": 172.34375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "StatKcalValue",
+"s": "85 kcal",
+"weight": "Black",
+"px": 48.5,
+"color": [
+250,
+182,
+46,
+1.0
+],
+"pos": [
+1288.6171875,
+426
+],
+"align": "C",
+"lh": 71,
+"adv": 170.234375,
+"parent": "Popup",
+"shadow": [
+0,
+2,
+0.35
+],
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess1Body",
+"rect": [
+808,
+522,
+1432,
+620
+],
+"fill": [
+251,
+233,
+210,
+1.0
+],
+"outline": [
+150,
+140,
+135,
+1.0
+],
+"ow": 1.4,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Sess1Head",
+"rect": [
+808,
+522,
+1432,
+563
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess1Clock",
+"tex": "T_UI_Icon_Clock",
+"rect": [
+831.6842105263158,
+527.0,
+864.3157894736842,
+558.0
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+40,
+38
+]
+},
+{
+"type": "text",
+"name": "Sess1Time",
+"s": "18:40 – 18:48",
+"weight": "Bold",
+"px": 28.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+886.0,
+519
+],
+"align": "L",
+"lh": 42,
+"adv": 178.265625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess1Div",
+"rect": [
+1322,
+532,
+1323.5,
+554
+],
+"fill": [
+220,
+226,
+234,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Sess1Min",
+"s": "8분",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1406.265625,
+521
+],
+"align": "R",
+"lh": 39,
+"adv": 39.265625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess1Ex",
+"s": "스쿼트 20회 · 오블리크 20회",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+834.0,
+570
+],
+"align": "L",
+"lh": 39,
+"adv": 315.6875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess1Kcal",
+"s": "45 kcal",
+"weight": "Black",
+"px": 28.5,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+1414.03125,
+568
+],
+"align": "R",
+"lh": 43,
+"adv": 100.03125,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess2Body",
+"rect": [
+808,
+637,
+1432,
+735
+],
+"fill": [
+251,
+233,
+210,
+1.0
+],
+"outline": [
+150,
+140,
+135,
+1.0
+],
+"ow": 1.4,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Sess2Head",
+"rect": [
+808,
+637,
+1432,
+678
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Sess2Clock",
+"tex": "T_UI_Icon_Clock",
+"rect": [
+831.6842105263158,
+642.0,
+864.3157894736842,
+673.0
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+40,
+38
+]
+},
+{
+"type": "text",
+"name": "Sess2Time",
+"s": "14:20 – 14:26",
+"weight": "Bold",
+"px": 28.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+887.0,
+633
+],
+"align": "L",
+"lh": 43,
+"adv": 181.46875,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Sess2Div",
+"rect": [
+1322,
+647,
+1323.5,
+669
+],
+"fill": [
+220,
+226,
+234,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Sess2Min",
+"s": "6분",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1406.265625,
+636
+],
+"align": "R",
+"lh": 39,
+"adv": 39.265625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess2Ex",
+"s": "스쿼트 10회 · 버피 10회",
+"weight": "Bold",
+"px": 26.5,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+834.0,
+684
+],
+"align": "L",
+"lh": 39,
+"adv": 272.9375,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Sess2Kcal",
+"s": "40 kcal",
+"weight": "Black",
+"px": 28.5,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+1414.03125,
+683
+],
+"align": "R",
+"lh": 43,
+"adv": 100.03125,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": true
+}
+],
+"tex_sizes": {
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+]
+}
+}

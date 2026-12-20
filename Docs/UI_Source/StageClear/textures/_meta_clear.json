@@ -1,0 +1,57 @@
+{
+ "T_UI_Clear_Title": {
+  "box": [
+   828,
+   148,
+   1546,
+   284
+  ],
+  "offset": [
+   828,
+   148
+  ],
+  "size_px": [
+   824,
+   156
+  ],
+  "note": "STAGE CLEAR lettering off the panel colour"
+ },
+ "T_UI_Clear_Flame": {
+  "box": [
+   872,
+   535,
+   940,
+   596
+  ],
+  "offset": [
+   872,
+   535
+  ],
+  "size_px": [
+   78,
+   70
+  ],
+  "note": "fire icon off the calorie bar colour"
+ },
+ "T_UI_Clear_BtnO": {
+  "size_px": [
+   67,
+   99
+  ],
+  "cap": 0.4482758620689655,
+  "rect": [
+   832,
+   631,
+   1186,
+   717
+  ],
+  "note": "3-slice: caps 26 of 58 px keep their size, the middle stretches"
+ },
+ "T_UI_Clear_SubShade": {
+  "size_px": [
+   512,
+   64
+  ],
+  "note": "dark band behind the bunny line, stretched"
+ }
+}

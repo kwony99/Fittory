@@ -1,0 +1,19 @@
+{
+ "len": {
+  "VO_BUNNY_S2_03": 4.25,
+  "VO_BUNNY_S2_04": 7.16,
+  "VO_BUNNY_S3_01": 3.63,
+  "VO_BUNNY_S3_02": 4.39,
+  "VO_BUNNY_S3_02_1": 1.34,
+  "VO_BUNNY_S3_02_2": 0.82,
+  "VO_BUNNY_S3_02_3": 1.89,
+  "VO_BUNNY_S4_01": 3.75,
+  "VO_BUNNY_S4_05": 4.52,
+  "VO_BUNNY_S4_06": 2.36
+ },
+ "next": {
+  "VO_BUNNY_S2_03": 1.66,
+  "VO_BUNNY_S2_04": 4.47,
+  "VO_BUNNY_S4_05": 3.24
+ }
+}

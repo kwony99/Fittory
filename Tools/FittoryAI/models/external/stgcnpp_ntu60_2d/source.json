@@ -1,0 +1,48 @@
+{
+  "repository": "https://github.com/open-mmlab/mmaction2",
+  "commit": "a5a167dff2399e2d182a60332325f9c0d4663517",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "path": "upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/open-mmlab/mmaction2/a5a167dff2399e2d182a60332325f9c0d4663517/LICENSE",
+      "sha256": "02c5c55e19772184872c6c455553b15e4acac4b3a757550e7374f47723868ce1"
+    },
+    {
+      "path": "upstream/mmaction/models/backbones/stgcn.py",
+      "url": "https://raw.githubusercontent.com/open-mmlab/mmaction2/a5a167dff2399e2d182a60332325f9c0d4663517/mmaction/models/backbones/stgcn.py",
+      "sha256": "ba41dadfe46e49438491d5591a00bc37b2574b6be2d2865b49436b1125ea1167"
+    },
+    {
+      "path": "upstream/mmaction/models/utils/gcn_utils.py",
+      "url": "https://raw.githubusercontent.com/open-mmlab/mmaction2/a5a167dff2399e2d182a60332325f9c0d4663517/mmaction/models/utils/gcn_utils.py",
+      "sha256": "7cad526f9cf1e96bbb00210263c985f189ad3d096880ad49f420f91cf4543e2a"
+    },
+    {
+      "path": "upstream/mmaction/models/utils/graph.py",
+      "url": "https://raw.githubusercontent.com/open-mmlab/mmaction2/a5a167dff2399e2d182a60332325f9c0d4663517/mmaction/models/utils/graph.py",
+      "sha256": "e85731bc50480570c1ffa2473a3221eec4ac040f03e1ed7bec8acda221333d93"
+    },
+    {
+      "path": "upstream/mmaction/models/heads/gcn_head.py",
+      "url": "https://raw.githubusercontent.com/open-mmlab/mmaction2/a5a167dff2399e2d182a60332325f9c0d4663517/mmaction/models/heads/gcn_head.py",
+      "sha256": "a077c9ab4ece0b51deb5c8b456a9c4d184e092b36f2bfd6be9bee63cba9ca815"
+    },
+    {
+      "path": "upstream/mmaction/datasets/transforms/pose_transforms.py",
+      "url": "https://raw.githubusercontent.com/open-mmlab/mmaction2/a5a167dff2399e2d182a60332325f9c0d4663517/mmaction/datasets/transforms/pose_transforms.py",
+      "sha256": "0fcaeb0a3a199216b2ea8a14a4f50e092ddffcaa346712724d678546d3c6c344"
+    },
+    {
+      "path": "upstream/configs/skeleton/stgcnpp/stgcnpp_8xb16-joint-u100-80e_ntu60-xsub-keypoint-2d.py",
+      "url": "https://raw.githubusercontent.com/open-mmlab/mmaction2/a5a167dff2399e2d182a60332325f9c0d4663517/configs/skeleton/stgcnpp/stgcnpp_8xb16-joint-u100-80e_ntu60-xsub-keypoint-2d.py",
+      "sha256": "31bd05179ebe52ccb9ecb194f2e9e8a804b4765d2172a124b646bdc169fd1c82"
+    },
+    {
+      "path": "pretrained.pth",
+      "url": "https://download.openmmlab.com/mmaction/v1.0/skeleton/stgcnpp/stgcnpp_8xb16-joint-u100-80e_ntu60-xsub-keypoint-2d/stgcnpp_8xb16-joint-u100-80e_ntu60-xsub-keypoint-2d_20221228-86e1e77a.pth",
+      "sha256": "86e1e77a7b27dd53c6ccc1600a4cc3c321ec8e04d17f25a41fbbb7896026945a",
+      "bytes": 5859545
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "exercise": "bilateral_arm_raise",
+  "labels": [
+    "ready",
+    "raising",
+    "holding",
+    "lowering",
+    "other"
+  ],
+  "preprocess": {
+    "version": "causal-shoulder-v1",
+    "joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24
+    ],
+    "required_joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "fps": 20,
+    "window_seconds": 1.2,
+    "visibility_threshold": 0.5,
+    "presence_threshold": 0.5,
+    "min_shoulder_width": 0.05,
+    "max_fill_seconds": 0.15,
+    "max_gap_seconds": 0.3,
+    "min_valid_fraction": 0.8
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 50,
+    "patience": 8,
+    "stride_seconds": 0.1,
+    "seed": 42,
+    "class_weighting": true
+  },
+  "model": {
+    "hidden": 48,
+    "dropout": 0.15
+  },
+  "inference": {
+    "min_score": 0.6,
+    "min_margin": 0.15,
+    "stable_seconds": 0.12,
+    "recovery_seconds": 0.3,
+    "min_hold_seconds": 0.3
+  },
+  "counter": {
+    "cycle": [
+      "ready",
+      "raising",
+      "holding",
+      "lowering",
+      "ready"
+    ],
+    "hold_label": "holding"
+  },
+  "baseline": {
+    "ready_wrist_y": 0.6,
+    "holding_wrist_y": -0.7,
+    "speed_threshold": 0.35,
+    "lookback_seconds": 0.2,
+    "max_asymmetry": 0.8
+  },
+  "collection": {
+    "name": "양팔 올리기",
+    "preview_hint": "Fit shoulders, elbows and wrists, including overhead.",
+    "guide": "정면에서 양팔을 내리고 준비 → 양팔 올리기 → 위에서 잠깐 유지 → 내리기 → 준비. 한 클립에 여러 번 반복해도 됩니다. 팔을 내렸을 때와 올렸을 때 손목까지 화면 안에 들어오게 하세요.",
+    "boundaries": {
+      "ready": "양팔을 내리고 준비 자세로 멈춘 구간",
+      "raising": "양팔이 위로 움직이기 시작한 때부터 상승이 멈출 때까지",
+      "holding": "팔을 올린 자세에서 움직임을 멈춘 구간",
+      "lowering": "양팔이 아래로 움직이기 시작한 때부터 준비 자세에 도달할 때까지",
+      "other": "관절이 보이지만 목표 운동과 다른 움직임"
+    },
+    "rep_end": "양팔을 내리고 준비 자세에 다시 도달한 순간"
+  }
+}

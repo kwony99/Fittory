@@ -1,0 +1,608 @@
+{
+ "srcdir": "",
+ "outdir": "x/out/",
+ "sheet": "x/sheet_all.png",
+ "zoom": 1,
+ "cols": 7,
+ "items": [
+  {
+   "name": "T_UI_Logo_Fittory",
+   "src": "m1_home.png",
+   "box": [
+    86,
+    12,
+    302,
+    80
+   ],
+   "kw": {
+    "lo": 22,
+    "hi": 70
+   }
+  },
+  {
+   "name": "T_UI_Icon_Locker",
+   "src": "m1_home.png",
+   "box": [
+    565,
+    25,
+    607,
+    68
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Coin",
+   "src": "m1_home.png",
+   "box": [
+    1372,
+    25,
+    1420,
+    70
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Gear_W",
+   "src": "m1_home.png",
+   "box": [
+    1585,
+    27,
+    1627,
+    68
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Gear_O",
+   "src": "m1_home.png",
+   "box": [
+    992,
+    150,
+    1045,
+    205
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Book",
+   "src": "m1_home.png",
+   "box": [
+    1003,
+    247,
+    1046,
+    279
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 170,
+    "bgcol": [
+     254,
+     162,
+     44
+    ]
+   }
+  },
+  {
+   "name": "T_UI_Icon_Swords",
+   "src": "m1_home.png",
+   "box": [
+    1238,
+    245,
+    1275,
+    282
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Dumbbell_W",
+   "src": "m1_home.png",
+   "box": [
+    1445,
+    248,
+    1492,
+    278
+   ]
+  },
+  {
+   "name": "T_UI_Chapter1",
+   "src": "m1_home.png",
+   "box": [
+    963,
+    317,
+    1613,
+    596
+   ],
+   "mode": "rect",
+   "kw": {
+    "rr": 9
+   }
+  },
+  {
+   "name": "T_UI_Icon_ChevronL",
+   "src": "m5_record.png",
+   "box": [
+    340,
+    335,
+    378,
+    375
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 180
+   }
+  },
+  {
+   "name": "T_UI_Icon_ChevronR",
+   "src": "m5_record.png",
+   "box": [
+    645,
+    335,
+    683,
+    375
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 180
+   }
+  },
+  {
+   "name": "T_UI_Icon_ArrowLeft",
+   "src": "m2_training.png",
+   "box": [
+    80,
+    103,
+    124,
+    131
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 170
+   }
+  },
+  {
+   "name": "T_UI_Icon_Clipboard",
+   "src": "m2_training.png",
+   "box": [
+    128,
+    168,
+    182,
+    224
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Handle",
+   "src": "m2_training.png",
+   "box": [
+    145,
+    305,
+    182,
+    334
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 170
+   }
+  },
+  {
+   "name": "T_UI_Icon_MinusCircle",
+   "src": "m2_training.png",
+   "box": [
+    706,
+    295,
+    760,
+    345
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 170
+   }
+  },
+  {
+   "name": "T_UI_Icon_Dumbbell_O",
+   "src": "m2_training.png",
+   "box": [
+    892,
+    172,
+    965,
+    224
+   ]
+  },
+  {
+   "name": "T_UI_Portrait_Bunny",
+   "src": "m2_training.png",
+   "box": [
+    890,
+    355,
+    995,
+    472
+   ],
+   "kw": {
+    "bgpred": "navy",
+    "lo": 18,
+    "hi": 60,
+    "min_comp": 60
+   }
+  },
+  {
+   "name": "T_UI_Icon_Bear",
+   "src": "m2_training.png",
+   "box": [
+    1112,
+    258,
+    1205,
+    336
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Girl",
+   "src": "m2_training.png",
+   "box": [
+    1278,
+    258,
+    1380,
+    338
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Robot",
+   "src": "m2_training.png",
+   "box": [
+    1452,
+    256,
+    1550,
+    336
+   ]
+  },
+  {
+   "name": "T_UI_Ex_Squat",
+   "src": "m3_hud.png",
+   "box": [
+    448,
+    98,
+    530,
+    188
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 190
+   }
+  },
+  {
+   "name": "T_UI_Ex_WideSquat",
+   "src": "m2_training.png",
+   "box": [
+    915,
+    592,
+    1005,
+    670
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 190
+   }
+  },
+  {
+   "name": "T_UI_Ex_Lunge",
+   "src": "m2_training.png",
+   "box": [
+    915,
+    697,
+    1005,
+    775
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 190
+   }
+  },
+  {
+   "name": "T_UI_Ex_Plank",
+   "src": "m3_hud.png",
+   "box": [
+    1412,
+    380,
+    1556,
+    455
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 190
+   }
+  },
+  {
+   "name": "T_UI_Ex_Oblique",
+   "src": "m3_hud.png",
+   "box": [
+    78,
+    592,
+    155,
+    645
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 190
+   }
+  },
+  {
+   "name": "T_UI_Icon_PlusCircle_Gold",
+   "src": "m2_training.png",
+   "box": [
+    1458,
+    490,
+    1534,
+    562
+   ]
+  },
+  {
+   "name": "T_UI_Icon_PlusCircle",
+   "src": "m2_training.png",
+   "box": [
+    1462,
+    597,
+    1532,
+    664
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 170
+   }
+  },
+  {
+   "name": "T_UI_Hint_DPad",
+   "src": "m2_training.png",
+   "box": [
+    1138,
+    868,
+    1188,
+    918
+   ]
+  },
+  {
+   "name": "T_UI_Hint_OK",
+   "src": "m2_training.png",
+   "box": [
+    1310,
+    870,
+    1362,
+    918
+   ]
+  },
+  {
+   "name": "T_UI_Hint_BackKey",
+   "src": "m2_training.png",
+   "box": [
+    1488,
+    872,
+    1546,
+    915
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Plus",
+   "src": "m2_training.png",
+   "box": [
+    356,
+    648,
+    398,
+    690
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 170
+   }
+  },
+  {
+   "name": "T_UI_Icon_Pause",
+   "src": "m3_hud.png",
+   "box": [
+    1465,
+    22,
+    1505,
+    58
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 170
+   }
+  },
+  {
+   "name": "T_UI_Icon_Gift_O",
+   "src": "m3_hud.png",
+   "box": [
+    1455,
+    103,
+    1508,
+    160
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Calendar_O",
+   "src": "m3_hud.png",
+   "box": [
+    1564,
+    101,
+    1622,
+    160
+   ]
+  },
+  {
+   "name": "T_UI_Icon_FastForward",
+   "src": "m3_hud.png",
+   "box": [
+    1376,
+    318,
+    1424,
+    352
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Check",
+   "src": "m3_hud.png",
+   "box": [
+    698,
+    775,
+    746,
+    812
+   ]
+  },
+  {
+   "name": "T_UI_Ring",
+   "src": "m4_reward.png",
+   "box": [
+    372,
+    100,
+    452,
+    232
+   ],
+   "kw": {
+    "bgpred": "notgold",
+    "lo": 20,
+    "hi": 70
+   }
+  },
+  {
+   "name": "T_UI_Icon_Gift_W",
+   "src": "m4_reward.png",
+   "box": [
+    672,
+    203,
+    756,
+    290
+   ]
+  },
+  {
+   "name": "T_UI_Btn_Close",
+   "src": "m4_reward.png",
+   "box": [
+    1344,
+    214,
+    1420,
+    288
+   ]
+  },
+  {
+   "name": "T_UI_Stamp_On",
+   "src": "m4_reward.png",
+   "box": [
+    244,
+    445,
+    408,
+    620
+   ],
+   "kw": {
+    "lo": 28,
+    "hi": 90
+   },
+   "clear": [
+    [
+     182,
+     0,
+     186,
+     201
+    ]
+   ]
+  },
+  {
+   "name": "T_UI_Stamp_Off",
+   "src": "m4_reward.png",
+   "box": [
+    762,
+    445,
+    912,
+    620
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 8,
+    "hi": 45,
+    "mono_color": [
+     176,
+     160,
+     140
+    ]
+   }
+  },
+  {
+   "name": "T_UI_Costume_Ranger",
+   "src": "m4_reward.png",
+   "box": [
+    592,
+    414,
+    748,
+    662
+   ],
+   "mode": "rect",
+   "kw": {
+    "rr": 10
+   }
+  },
+  {
+   "name": "T_UI_Costume_Sailor",
+   "src": "m4_reward.png",
+   "box": [
+    1262,
+    414,
+    1428,
+    662
+   ],
+   "mode": "rect",
+   "kw": {
+    "rr": 10
+   }
+  },
+  {
+   "name": "T_UI_Icon_Calendar_W",
+   "src": "m5_record.png",
+   "box": [
+    636,
+    200,
+    725,
+    285
+   ]
+  },
+  {
+   "name": "T_UI_Icon_Clock",
+   "src": "m5_record.png",
+   "box": [
+    830,
+    526,
+    866,
+    560
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 170
+   }
+  },
+  {
+   "name": "T_UI_Icon_Play",
+   "src": "m1_home.png",
+   "box": [
+    1158,
+    712,
+    1212,
+    770
+   ],
+   "mode": "mono",
+   "kw": {
+    "lo": 40,
+    "hi": 190,
+    "bgcol": [
+     253,
+     158,
+     36
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "screen": [
+  1920,
+  1080
+ ],
+ "k": 1.5,
+ "items": {
+  "BG": {
+   "tex": "T_Title_BG",
+   "fill": true,
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  "Logo": {
+   "tex": "T_Title_Logo",
+   "size": [
+    895.2,
+    308.5
+   ],
+   "x": -0.4,
+   "y": 136,
+   "px": [
+    1343,
+    463
+   ],
+   "match_err": 367.6
+  },
+  "Banner": {
+   "tex": "T_Title_Banner",
+   "size": [
+    641.3,
+    62.8
+   ],
+   "x": -0.3,
+   "y": 442,
+   "px": [
+    962,
+    94
+   ],
+   "match_err": 774.9
+  },
+  "StartButton": {
+   "normal": "T_Title_Start_Normal",
+   "pressed": "T_Title_Start_Pressed",
+   "size": [
+    411.0,
+    149.0
+   ],
+   "x": -0.9,
+   "y": 615.2,
+   "px": [
+    617,
+    223
+   ],
+   "match_err": 352.2
+  },
+  "ExitButton": {
+   "normal": "T_Title_Exit_Normal",
+   "pressed": "T_Title_Exit_Pressed",
+   "size": [
+    411.0,
+    149.0
+   ],
+   "x": 0.1,
+   "y": 795.2,
+   "px": [
+    617,
+    223
+   ],
+   "match_err": 354.4
+  },
+  "CornerTL": {
+   "tex": "T_Title_Corner_TL",
+   "size": [
+    182.5,
+    160.0
+   ],
+   "corner": "TL",
+   "mx": 25,
+   "my": 25,
+   "px": [
+    274,
+    240
+   ],
+   "match_err": 1.1
+  },
+  "CornerTR": {
+   "tex": "T_Title_Corner_TR",
+   "size": [
+    179.8,
+    160.3
+   ],
+   "corner": "TR",
+   "mx": 26.2,
+   "my": 25,
+   "px": [
+    270,
+    241
+   ],
+   "match_err": 2.6
+  },
+  "CornerBL": {
+   "tex": "T_Title_Corner_BL",
+   "size": [
+    184.3,
+    163.0
+   ],
+   "corner": "BL",
+   "mx": 24,
+   "my": 19.0,
+   "px": [
+    276,
+    244
+   ],
+   "match_err": 8.0
+  },
+  "CornerBR": {
+   "tex": "T_Title_Corner_BR",
+   "size": [
+    183.2,
+    162.6
+   ],
+   "corner": "BR",
+   "mx": 23.8,
+   "my": 18.4,
+   "px": [
+    275,
+    244
+   ],
+   "match_err": 8.0
+  }
+ }
+}

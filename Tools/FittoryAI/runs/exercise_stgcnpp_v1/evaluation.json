@@ -1,0 +1,244 @@
+{
+  "format": "fittory-stgcnpp-v1",
+  "adapter": "common8-torso-centered-scale0.35-linear100-coco17-mask-v1",
+  "selected_epoch": 13,
+  "epochs_completed": 23,
+  "head_warmup_epochs": 20,
+  "seed": 42,
+  "device": "mps",
+  "bitwise_reproducibility_guaranteed": false,
+  "training_samples": 1040,
+  "training_people": 11,
+  "checkpoint_sha256": "f38362247f483fbc1502de4f610348b70e612c57ca419d13ed2e1fe08682c27b",
+  "data_sha256": "e66892497401af31e967fa19b34f3b2e4f1139bdd4a375e8aa8c5d943fe84944",
+  "pretrained": {
+    "sha256": "86e1e77a7b27dd53c6ccc1600a4cc3c321ec8e04d17f25a41fbbb7896026945a",
+    "loaded_backbone_entries": 690,
+    "discarded_head": [
+      "cls_head.fc.weight",
+      "cls_head.fc.bias"
+    ],
+    "original_classes": 60,
+    "backbone_strict_load": true,
+    "trainable_backbone_blocks": [
+      8,
+      9
+    ],
+    "frozen_backbone_blocks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "changed_backbone_entries": 82,
+    "largest_backbone_weight_change": 0.01802852191030979
+  },
+  "webcam_accuracy_validated": false,
+  "commercial_use_allowed": false,
+  "policy": {
+    "action_min": 0.7,
+    "action_margin": 0.2,
+    "quality_accept": 0.65,
+    "quality_reject": 0.35
+  },
+  "selection": "validation-only mean(action macro recall, each domain/exercise quality balanced accuracy); action CE tie-break",
+  "test_reused_people": true,
+  "elapsed_seconds": 64.98209529201267,
+  "limitations": [
+    "Common 8 of COCO 17 joints; arms/face masked, not reconstructed",
+    "Torso-centered 0.35 scaling differs from upstream image-coordinate normalization",
+    "One person, 100 interpolated frames; no new temporal information from resampling",
+    "NTU action pretraining does not supply exercise quality labels",
+    "Same public participant holdout reused; no webcam deployment validation"
+  ],
+  "val": {
+    "samples": 246,
+    "action_accuracy": 0.8699186991869918,
+    "action_macro_recall": 0.7835237835237835,
+    "confusion": [
+      [
+        67,
+        1,
+        6
+      ],
+      [
+        0,
+        10,
+        8
+      ],
+      [
+        17,
+        0,
+        137
+      ]
+    ],
+    "quality": {
+      "rehab24/squat": {
+        "n": 40,
+        "threshold": 0.5,
+        "accuracy": 0.825,
+        "precision_correct": 0.8846153846153846,
+        "recall_correct": 0.8518518518518519,
+        "f1_correct": 0.8679245283018868,
+        "specificity_incorrect": 0.7692307692307693,
+        "balanced_accuracy": 0.8105413105413106,
+        "confusion": {
+          "tn_incorrect": 10,
+          "fp_incorrect_predicted_correct": 3,
+          "fn_correct_predicted_incorrect": 4,
+          "tp_correct": 23
+        },
+        "gated": {
+          "accepted": 24,
+          "rejected": 13,
+          "abstained": 3,
+          "incorrect_accepted": 3,
+          "correct_rejected": 3
+        }
+      },
+      "ui_prmd/squat": {
+        "n": 34,
+        "threshold": 0.5,
+        "accuracy": 0.6764705882352942,
+        "precision_correct": 0.6666666666666666,
+        "recall_correct": 0.7058823529411765,
+        "f1_correct": 0.6857142857142857,
+        "specificity_incorrect": 0.6470588235294118,
+        "balanced_accuracy": 0.6764705882352942,
+        "confusion": {
+          "tn_incorrect": 11,
+          "fp_incorrect_predicted_correct": 6,
+          "fn_correct_predicted_incorrect": 5,
+          "tp_correct": 12
+        },
+        "gated": {
+          "accepted": 16,
+          "rejected": 11,
+          "abstained": 7,
+          "incorrect_accepted": 4,
+          "correct_rejected": 4
+        }
+      },
+      "ui_prmd/lunge": {
+        "n": 18,
+        "threshold": 0.5,
+        "accuracy": 0.6666666666666666,
+        "precision_correct": 0.6,
+        "recall_correct": 1.0,
+        "f1_correct": 0.7499999999999999,
+        "specificity_incorrect": 0.3333333333333333,
+        "balanced_accuracy": 0.6666666666666666,
+        "confusion": {
+          "tn_incorrect": 3,
+          "fp_incorrect_predicted_correct": 6,
+          "fn_correct_predicted_incorrect": 0,
+          "tp_correct": 9
+        },
+        "gated": {
+          "accepted": 6,
+          "rejected": 2,
+          "abstained": 10,
+          "incorrect_accepted": 4,
+          "correct_rejected": 0
+        }
+      }
+    }
+  },
+  "test": {
+    "samples": 231,
+    "action_accuracy": 0.9307359307359307,
+    "action_macro_recall": 0.9086424417994415,
+    "confusion": [
+      [
+        77,
+        1,
+        1
+      ],
+      [
+        0,
+        15,
+        3
+      ],
+      [
+        9,
+        2,
+        123
+      ]
+    ],
+    "quality": {
+      "rehab24/squat": {
+        "n": 43,
+        "threshold": 0.5,
+        "accuracy": 0.813953488372093,
+        "precision_correct": 0.9545454545454546,
+        "recall_correct": 0.75,
+        "f1_correct": 0.84,
+        "specificity_incorrect": 0.9333333333333333,
+        "balanced_accuracy": 0.8416666666666667,
+        "confusion": {
+          "tn_incorrect": 14,
+          "fp_incorrect_predicted_correct": 1,
+          "fn_correct_predicted_incorrect": 7,
+          "tp_correct": 21
+        },
+        "gated": {
+          "accepted": 21,
+          "rejected": 20,
+          "abstained": 2,
+          "incorrect_accepted": 1,
+          "correct_rejected": 7
+        }
+      },
+      "ui_prmd/squat": {
+        "n": 36,
+        "threshold": 0.5,
+        "accuracy": 0.8055555555555556,
+        "precision_correct": 0.72,
+        "recall_correct": 1.0,
+        "f1_correct": 0.8372093023255813,
+        "specificity_incorrect": 0.6111111111111112,
+        "balanced_accuracy": 0.8055555555555556,
+        "confusion": {
+          "tn_incorrect": 11,
+          "fp_incorrect_predicted_correct": 7,
+          "fn_correct_predicted_incorrect": 0,
+          "tp_correct": 18
+        },
+        "gated": {
+          "accepted": 24,
+          "rejected": 10,
+          "abstained": 2,
+          "incorrect_accepted": 6,
+          "correct_rejected": 0
+        }
+      },
+      "ui_prmd/lunge": {
+        "n": 18,
+        "threshold": 0.5,
+        "accuracy": 0.7222222222222222,
+        "precision_correct": 0.6428571428571429,
+        "recall_correct": 1.0,
+        "f1_correct": 0.782608695652174,
+        "specificity_incorrect": 0.4444444444444444,
+        "balanced_accuracy": 0.7222222222222222,
+        "confusion": {
+          "tn_incorrect": 4,
+          "fp_incorrect_predicted_correct": 5,
+          "fn_correct_predicted_incorrect": 0,
+          "tp_correct": 9
+        },
+        "gated": {
+          "accepted": 13,
+          "rejected": 2,
+          "abstained": 3,
+          "incorrect_accepted": 4,
+          "correct_rejected": 0
+        }
+      }
+    }
+  }
+}

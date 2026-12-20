@@ -1,0 +1,1553 @@
+{
+"name": "WBP_TrainComplete",
+"src": "n08_complete.png",
+"els": [
+{
+"type": "group",
+"name": "TitleBar",
+"rect": [
+40,
+14,
+262,
+72
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "img",
+"name": "TitleIcon",
+"tex": "T_UI_Icon_Dumbbell_O",
+"rect": [
+50.383,
+21.0,
+115.4,
+68.0
+],
+"tint": null,
+"parent": "TitleBar",
+"anchor": null,
+"tex_px": [
+83,
+60
+]
+},
+{
+"type": "text",
+"name": "TitleText",
+"s": "훈련소",
+"weight": "Black",
+"px": 41.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+135.0,
+9
+],
+"align": "L",
+"lh": 60,
+"adv": 113.15625,
+"parent": "TitleBar",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Panel",
+"rect": [
+769,
+35,
+1636,
+893
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "nine",
+"name": "PanelBg",
+"tex": "T_UI_SetupPanel9",
+"rect": [
+769,
+35,
+1636,
+893
+],
+"rad": 27.87,
+"parent": "Panel",
+"tint": null,
+"anchor": null
+},
+{
+"type": "box",
+"name": "PanelEdge",
+"rect": [
+769,
+35,
+1636,
+893
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+78,
+120,
+157,
+1.0
+],
+"ow": 3.2,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "DoneCheck",
+"tex": "T_UI_Done_Check",
+"rect": [
+972.0,
+69.0,
+1064.3083333333334,
+158.69583333333333
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+106,
+103
+]
+},
+{
+"type": "text",
+"name": "DoneTitle",
+"s": "훈련 완료!",
+"weight": "Black",
+"px": 78.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1095.0,
+52
+],
+"align": "L",
+"lh": 115,
+"adv": 338.015625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "KcalIcon",
+"tex": "T_UI_Done_Flame",
+"rect": [
+832.0,
+196.0,
+907.7625,
+290.92083333333335
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+87,
+109
+]
+},
+{
+"type": "text",
+"name": "KcalLabel",
+"s": "예상 소모 칼로리",
+"weight": "Bold",
+"px": 29.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+927.0,
+180
+],
+"align": "L",
+"lh": 44,
+"adv": 203.390625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "KcalText",
+"s": "32",
+"weight": "Black",
+"px": 80.0,
+"color": [
+247,
+165,
+60,
+1.0
+],
+"pos": [
+1034.4375,
+203
+],
+"align": "R",
+"lh": 117,
+"adv": 97.4375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "KcalUnit",
+"s": "kcal",
+"weight": "Bold",
+"px": 39.5,
+"color": [
+247,
+165,
+60,
+1.0
+],
+"pos": [
+1052.0,
+244
+],
+"align": "L",
+"lh": 58,
+"adv": 78.84375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "StatDiv",
+"rect": [
+1198,
+188,
+1200,
+297
+],
+"fill": [
+73,
+107,
+137,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "TimeIcon",
+"tex": "T_UI_Done_Clock",
+"rect": [
+1243.0,
+203.0,
+1323.1166666666666,
+283.1166666666667
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+92,
+92
+]
+},
+{
+"type": "text",
+"name": "TimeLabel",
+"s": "총 운동 시간",
+"weight": "Bold",
+"px": 30.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1348.0,
+180
+],
+"align": "L",
+"lh": 44,
+"adv": 151.59375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "TimeText",
+"s": "06분 20초",
+"weight": "Black",
+"px": 54.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1346.0,
+219
+],
+"align": "L",
+"lh": 80,
+"adv": 245.515625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "RecDiv",
+"rect": [
+812,
+330,
+1595,
+333
+],
+"fill": [
+73,
+107,
+137,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "RecLabel",
+"s": "운동 기록",
+"weight": "Bold",
+"px": 39.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+822.0,
+338
+],
+"align": "L",
+"lh": 58,
+"adv": 152.359375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "NewSkinBand",
+"rect": [
+1277.0,
+347.5,
+1595.0,
+391.5
+],
+"anchor": [
+0,
+0
+],
+"parent": "Panel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "nine",
+"name": "NewSkinBg",
+"tex": "T_UI_Orange9",
+"rect": [
+1277.0,
+347.5,
+1595.0,
+391.5
+],
+"rad": 22.0,
+"parent": "NewSkinBand",
+"tint": null,
+"anchor": null
+},
+{
+"type": "img",
+"name": "NewSkinIcon",
+"tex": "T_UI_Icon_Gift_W",
+"rect": [
+1294.188775510204,
+356.0,
+1319.811224489796,
+383.0
+],
+"tint": [
+40,
+24,
+6,
+1.0
+],
+"parent": "NewSkinBand",
+"anchor": null,
+"tex_px": [
+93,
+98
+]
+},
+{
+"type": "text",
+"name": "NewSkinText",
+"s": "새 의상 획득! 요리사 스킨",
+"weight": "Bold",
+"px": 21.0,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+1451.9765625,
+352.0
+],
+"align": "C",
+"lh": 32,
+"adv": 219.953125,
+"parent": "NewSkinBand",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "scroll",
+"name": "RowScroll",
+"rect": [
+813.0,
+405.0,
+1613.0,
+713.01
+],
+"content": [
+800.0,
+305.01
+],
+"parent": "Panel",
+"anchor": null,
+"horizontal": false,
+"bar_pad": [
+0,
+4,
+0,
+4
+],
+"bar_w": 8,
+"track": [
+28,
+52,
+76,
+1.0
+],
+"thumb": [
+110,
+150,
+185,
+1.0
+],
+"bar_rad": 4,
+"offset": 0,
+"always": false,
+"size_var": true,
+"var": true
+},
+{
+"type": "group",
+"name": "Row0",
+"rect": [
+813.0,
+407.0,
+1595.0,
+478.0
+],
+"anchor": [
+0,
+0
+],
+"parent": "RowScroll",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Row0Bg",
+"rect": [
+813.0,
+407.0,
+1595.0,
+478.0
+],
+"fill": [
+8,
+39,
+65,
+1.0
+],
+"outline": [
+42,
+79,
+110,
+1.0
+],
+"ow": 1.6,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Row0",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Row0Icon",
+"tex": "T_UI_ExSq_Squat",
+"rect": [
+856.0,
+407.0,
+927.0,
+478.0
+],
+"tint": null,
+"parent": "Row0",
+"anchor": null,
+"var": true,
+"tex_px": [
+128,
+128
+]
+},
+{
+"type": "text",
+"name": "Row0Name",
+"s": "스쿼트",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+955.0,
+415.5
+],
+"align": "L",
+"lh": 49,
+"adv": 91.078125,
+"parent": "Row0",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Row0Count",
+"s": "15회",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1562.296875,
+415.5
+],
+"align": "R",
+"lh": 49,
+"adv": 69.296875,
+"parent": "Row0",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Row1",
+"rect": [
+813.0,
+484.67,
+1595.0,
+555.6700000000001
+],
+"anchor": [
+0,
+0
+],
+"parent": "RowScroll",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Row1Bg",
+"rect": [
+813.0,
+484.67,
+1595.0,
+555.6700000000001
+],
+"fill": [
+8,
+39,
+65,
+1.0
+],
+"outline": [
+42,
+79,
+110,
+1.0
+],
+"ow": 1.6,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Row1",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Row1Icon",
+"tex": "T_UI_ExSq_JumpSquat",
+"rect": [
+856.0,
+484.6700000000001,
+927.0,
+555.6700000000001
+],
+"tint": null,
+"parent": "Row1",
+"anchor": null,
+"var": true,
+"tex_px": [
+128,
+128
+]
+},
+{
+"type": "text",
+"name": "Row1Name",
+"s": "점프 스쿼트",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+955.0,
+493.6700000000001
+],
+"align": "L",
+"lh": 49,
+"adv": 159.28125,
+"parent": "Row1",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Row1Count",
+"s": "10회",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1562.296875,
+493.1700000000001
+],
+"align": "R",
+"lh": 49,
+"adv": 69.296875,
+"parent": "Row1",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Row2",
+"rect": [
+813.0,
+562.34,
+1595.0,
+633.34
+],
+"anchor": [
+0,
+0
+],
+"parent": "RowScroll",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Row2Bg",
+"rect": [
+813.0,
+562.34,
+1595.0,
+633.34
+],
+"fill": [
+8,
+39,
+65,
+1.0
+],
+"outline": [
+42,
+79,
+110,
+1.0
+],
+"ow": 1.6,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Row2",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Row2Icon",
+"tex": "T_UI_ExSq_Lunge",
+"rect": [
+856.0,
+562.34,
+927.0,
+633.34
+],
+"tint": null,
+"parent": "Row2",
+"anchor": null,
+"var": true,
+"tex_px": [
+128,
+128
+]
+},
+{
+"type": "text",
+"name": "Row2Name",
+"s": "런지",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+955.0,
+571.34
+],
+"align": "L",
+"lh": 49,
+"adv": 60.71875,
+"parent": "Row2",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Row2Count",
+"s": "15회",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1562.296875,
+570.84
+],
+"align": "R",
+"lh": 49,
+"adv": 69.296875,
+"parent": "Row2",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Row3",
+"rect": [
+813.0,
+640.01,
+1595.0,
+711.01
+],
+"anchor": [
+0,
+0
+],
+"parent": "RowScroll",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Row3Bg",
+"rect": [
+813.0,
+640.01,
+1595.0,
+711.01
+],
+"fill": [
+8,
+39,
+65,
+1.0
+],
+"outline": [
+42,
+79,
+110,
+1.0
+],
+"ow": 1.6,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Row3",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Row3Icon",
+"tex": "T_UI_ExSq_Oblique",
+"rect": [
+856.0,
+640.01,
+927.0,
+711.01
+],
+"tint": null,
+"parent": "Row3",
+"anchor": null,
+"var": true,
+"tex_px": [
+128,
+128
+]
+},
+{
+"type": "text",
+"name": "Row3Name",
+"s": "오블리크",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+955.0,
+649.01
+],
+"align": "L",
+"lh": 49,
+"adv": 121.4375,
+"parent": "Row3",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Row3Count",
+"s": "좌 10회 · 우 10회",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1561.78125,
+649.01
+],
+"align": "R",
+"lh": 49,
+"adv": 248.78125,
+"parent": "Row3",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Row4",
+"rect": [
+813.0,
+717.6800000000001,
+1595.0,
+788.6800000000001
+],
+"anchor": [
+0,
+0
+],
+"parent": "RowScroll",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Row4Bg",
+"rect": [
+813.0,
+717.6800000000001,
+1595.0,
+788.6800000000001
+],
+"fill": [
+8,
+39,
+65,
+1.0
+],
+"outline": [
+42,
+79,
+110,
+1.0
+],
+"ow": 1.6,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Row4",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Row4Icon",
+"tex": "T_UI_ExSq_Squat",
+"rect": [
+856.0,
+717.6800000000001,
+927.0,
+788.6800000000001
+],
+"tint": null,
+"parent": "Row4",
+"anchor": null,
+"var": true,
+"tex_px": [
+128,
+128
+]
+},
+{
+"type": "text",
+"name": "Row4Name",
+"s": "스쿼트",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+955.0,
+726.1800000000001
+],
+"align": "L",
+"lh": 49,
+"adv": 91.078125,
+"parent": "Row4",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Row4Count",
+"s": "15회",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1562.296875,
+726.1800000000001
+],
+"align": "R",
+"lh": 49,
+"adv": 69.296875,
+"parent": "Row4",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Row5",
+"rect": [
+813.0,
+795.35,
+1595.0,
+866.35
+],
+"anchor": [
+0,
+0
+],
+"parent": "RowScroll",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Row5Bg",
+"rect": [
+813.0,
+795.35,
+1595.0,
+866.35
+],
+"fill": [
+8,
+39,
+65,
+1.0
+],
+"outline": [
+42,
+79,
+110,
+1.0
+],
+"ow": 1.6,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Row5",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Row5Icon",
+"tex": "T_UI_ExSq_Squat",
+"rect": [
+856.0,
+795.35,
+927.0,
+866.35
+],
+"tint": null,
+"parent": "Row5",
+"anchor": null,
+"var": true,
+"tex_px": [
+128,
+128
+]
+},
+{
+"type": "text",
+"name": "Row5Name",
+"s": "스쿼트",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+955.0,
+803.85
+],
+"align": "L",
+"lh": 49,
+"adv": 91.078125,
+"parent": "Row5",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Row5Count",
+"s": "15회",
+"weight": "Bold",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1562.296875,
+803.85
+],
+"align": "R",
+"lh": 49,
+"adv": 69.296875,
+"parent": "Row5",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "button",
+"name": "Btn_Home",
+"rect": [
+877,
+753,
+1528,
+854
+],
+"style": "orange",
+"rad": 22,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "HomeIcon",
+"tex": "T_UI_Done_HomeDark",
+"rect": [
+1039.0,
+771.0,
+1106.0541666666666,
+831.9583333333334
+],
+"tint": null,
+"parent": "Btn_Home",
+"anchor": null,
+"tex_px": [
+77,
+70
+]
+},
+{
+"type": "text",
+"name": "HomeText",
+"s": "홈 화면으로",
+"weight": "Bold",
+"px": 47.5,
+"color": [
+40,
+24,
+6,
+1.0
+],
+"pos": [
+1132.0,
+765
+],
+"align": "L",
+"lh": 70,
+"adv": 229.296875,
+"parent": "Btn_Home",
+"shadow": null,
+"anchor": null,
+"var": false
+}
+],
+"tex_sizes": {
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Done_Check": [
+106,
+103
+],
+"T_UI_Done_Clock": [
+92,
+92
+],
+"T_UI_Done_Flame": [
+87,
+109
+],
+"T_UI_Done_HomeDark": [
+77,
+70
+],
+"T_UI_ExSq_JumpSquat": [
+128,
+128
+],
+"T_UI_ExSq_Lunge": [
+128,
+128
+],
+"T_UI_ExSq_Oblique": [
+128,
+128
+],
+"T_UI_ExSq_Squat": [
+128,
+128
+],
+"T_UI_ExSq_WideSquat": [
+128,
+128
+],
+"T_UI_Ex_JumpSquat": [
+92,
+99
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Camera_O": [
+88,
+70
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_CheckG": [
+53,
+42
+],
+"T_UI_Icon_ChevDown": [
+44,
+26
+],
+"T_UI_Icon_ChevUp": [
+44,
+26
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Home_O": [
+116,
+105
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Icon_Warn": [
+80,
+80
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_PanelShadow": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_SetupPanel9": [
+128,
+128
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+]
+}
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jellygym-ai"
+version = "0.1.0"
+description = "Local causal exercise phase recognition"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "torch>=2.2,<3", "opencv-contrib-python>=4.8,<5", "mediapipe>=0.10.20,<0.11", "av>=14,<17", "websockets>=14,<16", "Pillow>=10,<13"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+jellygym = "jellygym.cli:main"
+
+[tool.setuptools.package-data]
+jellygym = ["label.html", "collect.html", "playback.js"]
+
+[tool.setuptools.packages.find]
+include = ["jellygym*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,3684 @@
+{
+"name": "WBP_Locker",
+"src": "n12_locker_open.png",
+"els": [
+{
+"type": "group",
+"name": "TitleBar",
+"rect": [
+40,
+10,
+300,
+80
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "img",
+"name": "TitleIcon",
+"tex": "T_UI_Icon_Toolbox",
+"rect": [
+45.54545454545455,
+16.363636363636363,
+113.45454545454545,
+73.63636363636364
+],
+"tint": null,
+"parent": "TitleBar",
+"anchor": null,
+"tex_px": [
+83,
+70
+]
+},
+{
+"type": "text",
+"name": "TitleText",
+"s": "라커룸",
+"weight": "Black",
+"px": 43.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+138.0,
+7
+],
+"align": "L",
+"lh": 64,
+"adv": 120.046875,
+"parent": "TitleBar",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_Exit",
+"rect": [
+1445.5,
+9.5,
+1644,
+71
+],
+"style": "box",
+"rad": 30.75,
+"fill": [
+1,
+45,
+72,
+1.0
+],
+"outline": [
+58,
+110,
+140,
+1.0
+],
+"ow": 2.0,
+"parent": null,
+"anchor": [
+1,
+0
+]
+},
+{
+"type": "img",
+"name": "ExitIcon",
+"tex": "T_UI_Icon_Exit",
+"rect": [
+1477.439024390244,
+20.29268292682927,
+1527.8048780487804,
+61.26829268292683
+],
+"tint": null,
+"parent": "Btn_Exit",
+"anchor": null,
+"tex_px": [
+59,
+48
+]
+},
+{
+"type": "text",
+"name": "ExitText",
+"s": "나가기",
+"weight": "Bold",
+"px": 26.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1542.0,
+19
+],
+"align": "L",
+"lh": 39,
+"adv": 73.125,
+"parent": "Btn_Exit",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "CharPanel",
+"rect": [
+27.5,
+120.5,
+275.5,
+882.5
+],
+"anchor": [
+0,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "CharPanelBg",
+"rect": [
+27.5,
+120.5,
+275.5,
+882.5
+],
+"fill": [
+1,
+34,
+57,
+0.96
+],
+"outline": [
+60,
+104,
+130,
+1.0
+],
+"ow": 2.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "CharTitle",
+"s": "캐릭터",
+"weight": "Black",
+"px": 42.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+58.0,
+132
+],
+"align": "L",
+"lh": 62,
+"adv": 115.921875,
+"parent": "CharPanel",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "BunnyCardBg",
+"rect": [
+46.5,
+214.5,
+215.5,
+427.5
+],
+"fill": [
+69,
+39,
+13,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "BunnyCardHead",
+"tex": "T_UI_CharHead_Bunny",
+"rect": [
+46.5,
+214.5,
+215.5,
+426.7559523809524
+],
+"tint": null,
+"parent": "CharPanel",
+"anchor": null,
+"tex_px": [
+289,
+363
+]
+},
+{
+"type": "box",
+"name": "BunnyCardStrip",
+"rect": [
+46.5,
+380,
+215.5,
+427.5
+],
+"fill": [
+60,
+49,
+29,
+0.94
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+12,
+12
+],
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "BunnyCardName",
+"s": "버니",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+132.625,
+382
+],
+"align": "C",
+"lh": 35,
+"adv": 43.25,
+"parent": "CharPanel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "BunnyCardFrame",
+"rect": [
+46.5,
+214.5,
+215.5,
+427.5
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "CharPanel",
+"anchor": null,
+"var": true
+},
+{
+"type": "img",
+"name": "BunnyCardCheck",
+"tex": "T_UI_Badge_Check",
+"rect": [
+171.0,
+222.0,
+211.0,
+262.0
+],
+"tint": null,
+"parent": "CharPanel",
+"anchor": null,
+"tex_px": [
+88,
+88
+]
+},
+{
+"type": "box",
+"name": "CatCardBg",
+"rect": [
+46.5,
+438.5,
+217.5,
+627.5
+],
+"fill": [
+17,
+51,
+69,
+1.0
+],
+"outline": [
+66,
+104,
+124,
+1.0
+],
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "CatSil",
+"tex": "T_UI_CharSil_Cat",
+"rect": [
+50.0,
+443.0,
+214.0,
+624.0
+],
+"tint": null,
+"parent": "CharPanel",
+"anchor": null,
+"tex_px": [
+282,
+312
+],
+"vis": false
+},
+{
+"type": "img",
+"name": "CatLock",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+115.4245283018868,
+524.688679245283,
+152.95283018867923,
+569.9433962264151
+],
+"tint": null,
+"parent": "CharPanel",
+"anchor": null,
+"tex_px": [
+102,
+123
+],
+"vis": false
+},
+{
+"type": "box",
+"name": "RobotCardBg",
+"rect": [
+46.5,
+639.5,
+217.5,
+851.5
+],
+"fill": [
+17,
+51,
+69,
+1.0
+],
+"outline": [
+66,
+104,
+124,
+1.0
+],
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "RobotSil",
+"tex": "T_UI_CharSil_Robot",
+"rect": [
+50.0,
+643.0,
+214.0,
+848.0
+],
+"tint": null,
+"parent": "CharPanel",
+"anchor": null,
+"tex_px": [
+282,
+353
+]
+},
+{
+"type": "img",
+"name": "RobotLock",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+115.4245283018868,
+723.688679245283,
+152.95283018867923,
+768.9433962264151
+],
+"tint": null,
+"parent": "CharPanel",
+"anchor": null,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "box",
+"name": "CharBarTrack",
+"rect": [
+244.5,
+231,
+256.5,
+824
+],
+"fill": [
+88,
+107,
+124,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+6,
+6,
+6,
+6
+],
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "box",
+"name": "CharBarThumb",
+"rect": [
+244.5,
+245,
+256.5,
+323
+],
+"fill": [
+195,
+221,
+239,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+6,
+6,
+6,
+6
+],
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "group",
+"name": "SkinPanel",
+"rect": [
+1042.5,
+120.5,
+1644.5,
+885.5
+],
+"anchor": [
+1,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "SkinPanelBg",
+"rect": [
+1042.5,
+120.5,
+1644.5,
+885.5
+],
+"fill": [
+1,
+34,
+57,
+0.96
+],
+"outline": [
+60,
+104,
+130,
+1.0
+],
+"ow": 2.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "SkinPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "SkinTitle",
+"s": "스킨 선택",
+"weight": "Black",
+"px": 41.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1074.0,
+128
+],
+"align": "L",
+"lh": 60,
+"adv": 160.265625,
+"parent": "SkinPanel",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "scroll",
+"name": "SkinScroll",
+"rect": [
+1056,
+198,
+1632,
+712
+],
+"content": [
+864,
+472
+],
+"parent": "SkinPanel",
+"anchor": null,
+"horizontal": true,
+"bar_pad": [
+44,
+18,
+31,
+6
+],
+"bar_w": 18,
+"track": [
+75,
+101,
+122,
+1.0
+],
+"thumb": [
+169,
+206,
+230,
+1.0
+],
+"bar_rad": 9,
+"offset": 0,
+"var": true
+},
+{
+"type": "button",
+"name": "Btn_Card0",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "SkinScroll",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card0Bg",
+"tex": "T_UI_SkinCard_Navy",
+"rect": [
+1062.0,
+204.0,
+1338.0,
+427.0
+],
+"tint": null,
+"parent": "Btn_Card0",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card0SelBg",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card0",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card0SelFill",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"fill": [
+82,
+43,
+5,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card0SelBg",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card0Head",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card0",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card0Pic",
+"tex": "T_UI_SkinHead_Default",
+"rect": [
+1062.0,
+204.0,
+1338.0,
+427.0
+],
+"tint": null,
+"parent": "Card0Head",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card0Lock",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card0",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card0Strip",
+"rect": [
+1063.6,
+381,
+1336.4,
+425.4
+],
+"fill": [
+23,
+59,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+10.5,
+10.5
+],
+"parent": "Btn_Card0",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Card0StripLine",
+"rect": [
+1063.6,
+380.5,
+1336.4,
+382
+],
+"fill": [
+63,
+102,
+118,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Btn_Card0",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card0Name",
+"s": "기본",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1199.953125,
+382.5
+],
+"align": "C",
+"lh": 38,
+"adv": 46.90625,
+"parent": "Btn_Card0",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card0SelFrame",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card0",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card0Frame",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card0SelFrame",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card0Check",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card0",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card0Badge",
+"tex": "T_UI_Badge_Check",
+"rect": [
+1283.0,
+215.5,
+1327.0,
+259.5
+],
+"tint": null,
+"parent": "Card0Check",
+"anchor": null,
+"tex_px": [
+88,
+88
+]
+},
+{
+"type": "button",
+"name": "Btn_Card1",
+"rect": [
+1350,
+204,
+1626,
+427
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "SkinScroll",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card1Bg",
+"tex": "T_UI_SkinCard_Navy",
+"rect": [
+1350.0,
+204.0,
+1626.0,
+427.0
+],
+"tint": null,
+"parent": "Btn_Card1",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card1SelBg",
+"rect": [
+1350,
+204,
+1626,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card1",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card1SelFill",
+"rect": [
+1350,
+204,
+1626,
+427
+],
+"fill": [
+82,
+43,
+5,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card1SelBg",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card1Head",
+"rect": [
+1350,
+204,
+1626,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card1",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card1Pic",
+"tex": "T_UI_SkinHead_Cook",
+"rect": [
+1350.0,
+204.0,
+1626.0,
+427.0
+],
+"tint": null,
+"parent": "Card1Head",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card1Lock",
+"rect": [
+1350,
+204,
+1626,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card1",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card1Gray",
+"tex": "T_UI_SkinGray_Cook",
+"rect": [
+1350.0,
+204.0,
+1626.0,
+427.0
+],
+"tint": null,
+"parent": "Card1Lock",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "img",
+"name": "Card1LockIcon",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+1470.4245283018868,
+317.188679245283,
+1507.9528301886792,
+362.4433962264151
+],
+"tint": null,
+"parent": "Card1Lock",
+"anchor": null,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "box",
+"name": "Card1Strip",
+"rect": [
+1351.6,
+381,
+1624.4,
+425.4
+],
+"fill": [
+23,
+59,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+10.5,
+10.5
+],
+"parent": "Btn_Card1",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Card1StripLine",
+"rect": [
+1351.6,
+380.5,
+1624.4,
+382
+],
+"fill": [
+63,
+102,
+118,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Btn_Card1",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card1Name",
+"s": "요리사",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1488.1796875,
+382.5
+],
+"align": "C",
+"lh": 38,
+"adv": 70.359375,
+"parent": "Btn_Card1",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card1SelFrame",
+"rect": [
+1350,
+204,
+1626,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card1",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card1Frame",
+"rect": [
+1350,
+204,
+1626,
+427
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card1SelFrame",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card1Check",
+"rect": [
+1350,
+204,
+1626,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card1",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card1Badge",
+"tex": "T_UI_Badge_Check",
+"rect": [
+1571.0,
+215.5,
+1615.0,
+259.5
+],
+"tint": null,
+"parent": "Card1Check",
+"anchor": null,
+"tex_px": [
+88,
+88
+]
+},
+{
+"type": "button",
+"name": "Btn_Card2",
+"rect": [
+1062,
+441,
+1338,
+664
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "SkinScroll",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card2Bg",
+"tex": "T_UI_SkinCard_Navy",
+"rect": [
+1062.0,
+441.0,
+1338.0,
+664.0
+],
+"tint": null,
+"parent": "Btn_Card2",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card2SelBg",
+"rect": [
+1062,
+441,
+1338,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card2",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card2SelFill",
+"rect": [
+1062,
+441,
+1338,
+664
+],
+"fill": [
+82,
+43,
+5,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card2SelBg",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card2Head",
+"rect": [
+1062,
+441,
+1338,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card2",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card2Pic",
+"tex": "T_UI_SkinHead_Explorer",
+"rect": [
+1062.0,
+441.0,
+1338.0,
+664.0
+],
+"tint": null,
+"parent": "Card2Head",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card2Lock",
+"rect": [
+1062,
+441,
+1338,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card2",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card2Gray",
+"tex": "T_UI_SkinGray_Explorer",
+"rect": [
+1062.0,
+441.0,
+1338.0,
+664.0
+],
+"tint": null,
+"parent": "Card2Lock",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "img",
+"name": "Card2LockIcon",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+1182.4245283018868,
+554.188679245283,
+1219.9528301886792,
+599.4433962264151
+],
+"tint": null,
+"parent": "Card2Lock",
+"anchor": null,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "box",
+"name": "Card2Strip",
+"rect": [
+1063.6,
+618,
+1336.4,
+662.4
+],
+"fill": [
+23,
+59,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+10.5,
+10.5
+],
+"parent": "Btn_Card2",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Card2StripLine",
+"rect": [
+1063.6,
+617.5,
+1336.4,
+619
+],
+"fill": [
+63,
+102,
+118,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Btn_Card2",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card2Name",
+"s": "탐험가",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1200.1796875,
+619.5
+],
+"align": "C",
+"lh": 38,
+"adv": 70.359375,
+"parent": "Btn_Card2",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card2SelFrame",
+"rect": [
+1062,
+441,
+1338,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card2",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card2Frame",
+"rect": [
+1062,
+441,
+1338,
+664
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card2SelFrame",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card2Check",
+"rect": [
+1062,
+441,
+1338,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card2",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card2Badge",
+"tex": "T_UI_Badge_Check",
+"rect": [
+1283.0,
+452.5,
+1327.0,
+496.5
+],
+"tint": null,
+"parent": "Card2Check",
+"anchor": null,
+"tex_px": [
+88,
+88
+]
+},
+{
+"type": "button",
+"name": "Btn_Card3",
+"rect": [
+1350,
+441,
+1626,
+664
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "SkinScroll",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card3Bg",
+"tex": "T_UI_SkinCard_Navy",
+"rect": [
+1350.0,
+441.0,
+1626.0,
+664.0
+],
+"tint": null,
+"parent": "Btn_Card3",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card3SelBg",
+"rect": [
+1350,
+441,
+1626,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card3",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card3SelFill",
+"rect": [
+1350,
+441,
+1626,
+664
+],
+"fill": [
+82,
+43,
+5,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card3SelBg",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card3Head",
+"rect": [
+1350,
+441,
+1626,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card3",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card3Pic",
+"tex": "T_UI_SkinHead_Police",
+"rect": [
+1350.0,
+441.0,
+1626.0,
+664.0
+],
+"tint": null,
+"parent": "Card3Head",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card3Lock",
+"rect": [
+1350,
+441,
+1626,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card3",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card3Gray",
+"tex": "T_UI_SkinGray_Police",
+"rect": [
+1350.0,
+441.0,
+1626.0,
+664.0
+],
+"tint": null,
+"parent": "Card3Lock",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "img",
+"name": "Card3LockIcon",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+1470.4245283018868,
+554.188679245283,
+1507.9528301886792,
+599.4433962264151
+],
+"tint": null,
+"parent": "Card3Lock",
+"anchor": null,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "box",
+"name": "Card3Strip",
+"rect": [
+1351.6,
+618,
+1624.4,
+662.4
+],
+"fill": [
+23,
+59,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+10.5,
+10.5
+],
+"parent": "Btn_Card3",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Card3StripLine",
+"rect": [
+1351.6,
+617.5,
+1624.4,
+619
+],
+"fill": [
+63,
+102,
+118,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Btn_Card3",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card3Name",
+"s": "경찰",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1487.953125,
+619.5
+],
+"align": "C",
+"lh": 38,
+"adv": 46.90625,
+"parent": "Btn_Card3",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card3SelFrame",
+"rect": [
+1350,
+441,
+1626,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card3",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card3Frame",
+"rect": [
+1350,
+441,
+1626,
+664
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card3SelFrame",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card3Check",
+"rect": [
+1350,
+441,
+1626,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card3",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card3Badge",
+"tex": "T_UI_Badge_Check",
+"rect": [
+1571.0,
+452.5,
+1615.0,
+496.5
+],
+"tint": null,
+"parent": "Card3Check",
+"anchor": null,
+"tex_px": [
+88,
+88
+]
+},
+{
+"type": "button",
+"name": "Btn_Card4",
+"rect": [
+1638,
+204,
+1914,
+427
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "SkinScroll",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card4Bg",
+"tex": "T_UI_SkinCard_Navy",
+"rect": [
+1638.0,
+204.0,
+1914.0,
+427.0
+],
+"tint": null,
+"parent": "Btn_Card4",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card4SelBg",
+"rect": [
+1638,
+204,
+1914,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card4",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card4SelFill",
+"rect": [
+1638,
+204,
+1914,
+427
+],
+"fill": [
+82,
+43,
+5,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card4SelBg",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card4Head",
+"rect": [
+1638,
+204,
+1914,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card4",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card4Pic",
+"tex": "T_UI_SkinHead_Sailor",
+"rect": [
+1638.0,
+204.0,
+1914.0,
+427.0
+],
+"tint": null,
+"parent": "Card4Head",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card4Lock",
+"rect": [
+1638,
+204,
+1914,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card4",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card4Gray",
+"tex": "T_UI_SkinGray_Sailor",
+"rect": [
+1638.0,
+204.0,
+1914.0,
+427.0
+],
+"tint": null,
+"parent": "Card4Lock",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "img",
+"name": "Card4LockIcon",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+1758.4245283018868,
+317.188679245283,
+1795.9528301886792,
+362.4433962264151
+],
+"tint": null,
+"parent": "Card4Lock",
+"anchor": null,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "box",
+"name": "Card4Strip",
+"rect": [
+1639.6,
+381,
+1912.4,
+425.4
+],
+"fill": [
+23,
+59,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+10.5,
+10.5
+],
+"parent": "Btn_Card4",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Card4StripLine",
+"rect": [
+1639.6,
+380.5,
+1912.4,
+382
+],
+"fill": [
+63,
+102,
+118,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Btn_Card4",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card4Name",
+"s": "세일러",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1776.1796875,
+382.5
+],
+"align": "C",
+"lh": 38,
+"adv": 70.359375,
+"parent": "Btn_Card4",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card4SelFrame",
+"rect": [
+1638,
+204,
+1914,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card4",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card4Frame",
+"rect": [
+1638,
+204,
+1914,
+427
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card4SelFrame",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card4Check",
+"rect": [
+1638,
+204,
+1914,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card4",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card4Badge",
+"tex": "T_UI_Badge_Check",
+"rect": [
+1859.0,
+215.5,
+1903.0,
+259.5
+],
+"tint": null,
+"parent": "Card4Check",
+"anchor": null,
+"tex_px": [
+88,
+88
+]
+},
+{
+"type": "button",
+"name": "Btn_Card5",
+"rect": [
+1638,
+441,
+1914,
+664
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "SkinScroll",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card5Bg",
+"tex": "T_UI_SkinCard_Navy",
+"rect": [
+1638.0,
+441.0,
+1914.0,
+664.0
+],
+"tint": null,
+"parent": "Btn_Card5",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card5SelBg",
+"rect": [
+1638,
+441,
+1914,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card5",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card5SelFill",
+"rect": [
+1638,
+441,
+1914,
+664
+],
+"fill": [
+82,
+43,
+5,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card5SelBg",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card5Head",
+"rect": [
+1638,
+441,
+1914,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card5",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card5Pic",
+"tex": "T_UI_SkinHead_Winter",
+"rect": [
+1638.0,
+441.0,
+1914.0,
+664.0
+],
+"tint": null,
+"parent": "Card5Head",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "group",
+"name": "Card5Lock",
+"rect": [
+1638,
+441,
+1914,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card5",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card5Gray",
+"tex": "T_UI_SkinGray_Winter",
+"rect": [
+1638.0,
+441.0,
+1914.0,
+664.0
+],
+"tint": null,
+"parent": "Card5Lock",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "img",
+"name": "Card5LockIcon",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+1758.4245283018868,
+554.188679245283,
+1795.9528301886792,
+599.4433962264151
+],
+"tint": null,
+"parent": "Card5Lock",
+"anchor": null,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "box",
+"name": "Card5Strip",
+"rect": [
+1639.6,
+618,
+1912.4,
+662.4
+],
+"fill": [
+23,
+59,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+10.5,
+10.5
+],
+"parent": "Btn_Card5",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Card5StripLine",
+"rect": [
+1639.6,
+617.5,
+1912.4,
+619
+],
+"fill": [
+63,
+102,
+118,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Btn_Card5",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card5Name",
+"s": "겨울",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1775.953125,
+619.5
+],
+"align": "C",
+"lh": 38,
+"adv": 46.90625,
+"parent": "Btn_Card5",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card5SelFrame",
+"rect": [
+1638,
+441,
+1914,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card5",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card5Frame",
+"rect": [
+1638,
+441,
+1914,
+664
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "Card5SelFrame",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Card5Check",
+"rect": [
+1638,
+441,
+1914,
+664
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card5",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "Card5Badge",
+"tex": "T_UI_Badge_Check",
+"rect": [
+1859.0,
+452.5,
+1903.0,
+496.5
+],
+"tint": null,
+"parent": "Card5Check",
+"anchor": null,
+"tex_px": [
+88,
+88
+]
+},
+{
+"type": "box",
+"name": "SkinDivider",
+"rect": [
+1072,
+728.75,
+1618,
+730.25
+],
+"fill": [
+95,
+130,
+155,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "SkinPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "SkinLabel",
+"s": "기본 스킨",
+"weight": "Bold",
+"px": 28.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1077.0,
+735
+],
+"align": "L",
+"lh": 43,
+"adv": 111.34375,
+"parent": "SkinPanel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "button",
+"name": "Btn_Equip",
+"rect": [
+1065,
+791,
+1622,
+863
+],
+"style": "orange",
+"rad": 16,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "SkinPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "EquipText",
+"s": "장착하기",
+"weight": "Black",
+"px": 40.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1343.59375,
+795.5
+],
+"align": "C",
+"lh": 59,
+"adv": 147.1875,
+"parent": "Btn_Equip",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "EquipOn",
+"rect": [
+1065,
+791,
+1622,
+863
+],
+"anchor": [
+0,
+0
+],
+"parent": "SkinPanel",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "nine",
+"name": "EquipOnBg",
+"tex": "T_UI_Orange9",
+"rect": [
+1065,
+791,
+1622,
+863
+],
+"rad": 16,
+"parent": "EquipOn",
+"tint": null,
+"anchor": null
+},
+{
+"type": "text",
+"name": "EquipOnText",
+"s": "장착 중",
+"weight": "Black",
+"px": 40.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1286.0,
+796
+],
+"align": "L",
+"lh": 59,
+"adv": 119.546875,
+"parent": "EquipOn",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "EquipLocked",
+"rect": [
+1065,
+791,
+1622,
+863
+],
+"anchor": [
+0,
+0
+],
+"parent": "SkinPanel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "EquipLockedBg",
+"rect": [
+1065,
+791,
+1622,
+863
+],
+"fill": [
+52,
+62,
+80,
+0.97
+],
+"outline": [
+104,
+116,
+136,
+1.0
+],
+"ow": 1.5,
+"radii": [
+16,
+16,
+16,
+16
+],
+"parent": "EquipLocked",
+"anchor": null
+},
+{
+"type": "img",
+"name": "EquipLockedIcon",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+1175.122641509434,
+806.9433962264151,
+1209.7641509433963,
+848.7169811320755
+],
+"tint": null,
+"parent": "EquipLocked",
+"anchor": null,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "text",
+"name": "LockedText",
+"s": "훈련 보상",
+"weight": "Black",
+"px": 36.0,
+"color": [
+206,
+212,
+224,
+1.0
+],
+"pos": [
+1357.375,
+800.0
+],
+"align": "C",
+"lh": 53,
+"adv": 140.75,
+"parent": "EquipLocked",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "NamePlate",
+"rect": [
+750.5,
+607.5,
+886.5,
+696.5
+],
+"anchor": [
+0.4895334928229665,
+0.6928799149840595
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "NamePlateBg",
+"rect": [
+750.5,
+607.5,
+886.5,
+696.5
+],
+"fill": [
+12,
+51,
+74,
+0.95
+],
+"outline": [
+72,
+106,
+130,
+1.0
+],
+"ow": 1.5,
+"radii": [
+10,
+10,
+10,
+10
+],
+"parent": "NamePlate",
+"anchor": null
+},
+{
+"type": "text",
+"name": "NameText",
+"s": "버니",
+"weight": "Bold",
+"px": 27.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+816.34375,
+616
+],
+"align": "C",
+"lh": 40,
+"adv": 49.6875,
+"parent": "NamePlate",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "NameDivider",
+"rect": [
+764,
+655,
+873,
+656.5
+],
+"fill": [
+52,
+88,
+108,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "NamePlate",
+"anchor": null
+},
+{
+"type": "text",
+"name": "LevelText",
+"s": "Lv. 01",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+253,
+219,
+63,
+1.0
+],
+"pos": [
+818.3984375,
+653
+],
+"align": "C",
+"lh": 37,
+"adv": 66.796875,
+"parent": "NamePlate",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "img",
+"name": "ShadowCardHead",
+"tex": "T_UI_CharHead_Shadow",
+"rect": [
+46.5,
+438.5,
+217.5,
+627.5
+],
+"tint": null,
+"parent": "CharPanel",
+"anchor": null,
+"tex_px": [
+295,
+326
+]
+},
+{
+"type": "box",
+"name": "ShadowCardStrip",
+"rect": [
+46.5,
+580.0,
+217.5,
+627.5
+],
+"fill": [
+23,
+59,
+76,
+0.96
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+12,
+12
+],
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "ShadowCardName",
+"s": "섀도우",
+"weight": "Bold",
+"px": 23.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+132.0,
+582.0
+],
+"align": "C",
+"lh": 35,
+"adv": 64.9,
+"parent": "CharPanel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "ShadowCardLock",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+184.0,
+446.0,
+208.0,
+475.0
+],
+"tint": null,
+"parent": "CharPanel",
+"anchor": null,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "box",
+"name": "ShadowCardFrame",
+"rect": [
+46.5,
+438.5,
+217.5,
+627.5
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "CharPanel",
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "button",
+"name": "Btn_CharBunny",
+"rect": [
+46.5,
+214.5,
+215.5,
+427.5
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Btn_CharShadow",
+"rect": [
+46.5,
+438.5,
+217.5,
+627.5
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "CharPanel",
+"anchor": null
+},
+{
+"type": "group",
+"name": "ShadowSkin",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"anchor": [
+0,
+0
+],
+"parent": "SkinPanel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "ShadowSkinBg",
+"tex": "T_UI_SkinCard_Navy",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"tint": null,
+"parent": "ShadowSkin",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "box",
+"name": "ShadowSkinSel",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"fill": [
+82,
+43,
+5,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "ShadowSkin",
+"anchor": null
+},
+{
+"type": "img",
+"name": "ShadowSkinPic",
+"tex": "T_UI_SkinHead_Shadow",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"tint": null,
+"parent": "ShadowSkin",
+"anchor": null,
+"tex_px": [
+475,
+384
+]
+},
+{
+"type": "box",
+"name": "ShadowSkinStrip",
+"rect": [
+1063.6,
+381,
+1336.4,
+425.4
+],
+"fill": [
+23,
+59,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+10.5,
+10.5
+],
+"parent": "ShadowSkin",
+"anchor": null
+},
+{
+"type": "box",
+"name": "ShadowSkinStripLine",
+"rect": [
+1063.6,
+380.5,
+1336.4,
+382
+],
+"fill": [
+63,
+102,
+118,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "ShadowSkin",
+"anchor": null
+},
+{
+"type": "text",
+"name": "ShadowSkinName",
+"s": "기본",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1199.953125,
+382.5
+],
+"align": "C",
+"lh": 38,
+"adv": 46.90625,
+"parent": "ShadowSkin",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "ShadowSkinFrame",
+"rect": [
+1062,
+204,
+1338,
+427
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+247,
+160,
+30,
+1.0
+],
+"ow": 3.5,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "ShadowSkin",
+"anchor": null
+}
+],
+"tex_sizes": {
+"T_UI_Badge_Check": [
+88,
+88
+],
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_CardFrame_Gold": [
+921,
+549
+],
+"T_UI_CardFrame_White": [
+811,
+483
+],
+"T_UI_CardShade": [
+906,
+533
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Chapter1_v2": [
+752,
+328
+],
+"T_UI_ChapterCard1": [
+906,
+533
+],
+"T_UI_ChapterCard2": [
+906,
+533
+],
+"T_UI_ChapterCard3": [
+906,
+533
+],
+"T_UI_ChapterSelect_Bg": [
+1920,
+1080
+],
+"T_UI_CharHead_Bunny": [
+289,
+363
+],
+"T_UI_CharSil_Cat": [
+282,
+312
+],
+"T_UI_CharSil_Robot": [
+282,
+353
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_CheckW": [
+104,
+88
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_D": [
+54,
+34
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_Exit": [
+59,
+48
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Lock": [
+112,
+132
+],
+"T_UI_Icon_Lock2": [
+102,
+123
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_Locker_M": [
+128,
+128
+],
+"T_UI_Icon_Locker_O": [
+128,
+128
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Icon_Toolbox": [
+83,
+70
+],
+"T_UI_Icon_TurnL": [
+96,
+96
+],
+"T_UI_Icon_TurnR": [
+96,
+96
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_SkinCard_Navy": [
+475,
+384
+],
+"T_UI_SkinGray_Cook": [
+475,
+384
+],
+"T_UI_SkinGray_Explorer": [
+475,
+384
+],
+"T_UI_SkinGray_Police": [
+475,
+384
+],
+"T_UI_SkinGray_Sailor": [
+475,
+384
+],
+"T_UI_SkinGray_Winter": [
+475,
+384
+],
+"T_UI_SkinHead_Cook": [
+475,
+384
+],
+"T_UI_SkinHead_Default": [
+475,
+384
+],
+"T_UI_SkinHead_Explorer": [
+475,
+384
+],
+"T_UI_SkinHead_Police": [
+475,
+384
+],
+"T_UI_SkinHead_Sailor": [
+475,
+384
+],
+"T_UI_SkinHead_Winter": [
+475,
+384
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+],
+"T_UI_TrainCard": [
+752,
+328
+],
+"T_UI_CharHead_Shadow": [
+295,
+326
+],
+"T_UI_SkinHead_Shadow": [
+475,
+384
+]
+}
+}

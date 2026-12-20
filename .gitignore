@@ -1,0 +1,20 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+*.sln
+*.suo
+*.VC.db
+# Keep plugin sources and the pose model (*.task) in Git; skip only build output.
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+__pycache__/
+*.pyc
+Tools/FittoryAI/_preview_debug/
+# Local backups made by update scripts / editors - do not commit
+FittoryAutoStartBackups/
+UpgradeLog.htm
+*~
+*.slnx

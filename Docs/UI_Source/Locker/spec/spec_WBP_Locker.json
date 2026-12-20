@@ -1,0 +1,3770 @@
+{
+"name": "WBP_Locker",
+"src": "m1_home.png",
+"els": [
+{
+"type": "group",
+"name": "TopBar",
+"rect": [
+20,
+10,
+1650,
+84
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": true,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "TopBarBg",
+"rect": [
+20,
+10,
+1650,
+84
+],
+"fill": [
+19,
+34,
+54,
+0.94
+],
+"outline": [
+98,
+107,
+122,
+1.0
+],
+"ow": 1.5,
+"radii": [
+22,
+22,
+22,
+22
+],
+"parent": "TopBar",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Logo",
+"tex": "T_UI_Logo_Fittory",
+"rect": [
+86.0,
+12.0,
+301.9666666666667,
+75.57083333333333
+],
+"tint": null,
+"parent": "TopBar",
+"anchor": null,
+"tex_px": [
+248,
+73
+]
+},
+{
+"type": "button",
+"name": "Btn_TopPlay",
+"rect": [
+340,
+22,
+522,
+72
+],
+"style": "none",
+"rad": 25,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "TopBar",
+"anchor": null
+},
+{
+"type": "img",
+"name": "TopPlayIcon",
+"tex": "T_UI_Icon_Play",
+"rect": [
+374.0,
+34.0,
+400.0,
+61.0
+],
+"tint": null,
+"parent": "Btn_TopPlay",
+"anchor": null,
+"tex_px": [
+49,
+56
+]
+},
+{
+"type": "text",
+"name": "TopPlayText",
+"s": "플레이",
+"weight": "Bold",
+"px": 24.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+422.0,
+28
+],
+"align": "L",
+"lh": 35,
+"adv": 66.234375,
+"parent": "Btn_TopPlay",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_Locker",
+"rect": [
+541,
+22,
+723,
+72
+],
+"style": "orange",
+"rad": 25,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "TopBar",
+"anchor": null
+},
+{
+"type": "img",
+"name": "LockerIcon",
+"tex": "T_UI_Icon_Locker_M",
+"rect": [
+574.0,
+29.0,
+610.0,
+65.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Btn_Locker",
+"anchor": null,
+"tex_px": [
+128,
+128
+]
+},
+{
+"type": "text",
+"name": "LockerText",
+"s": "라커룸",
+"weight": "Bold",
+"px": 24.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+623.0,
+28.0
+],
+"align": "L",
+"lh": 35,
+"adv": 66.234375,
+"parent": "Btn_Locker",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "CoinIcon",
+"tex": "T_UI_Icon_Coin",
+"rect": [
+1372.0,
+25.0,
+1419.8958333333333,
+70.28333333333333
+],
+"tint": null,
+"parent": "TopBar",
+"anchor": [
+1,
+0
+],
+"tex_px": [
+55,
+52
+]
+},
+{
+"type": "text",
+"name": "CoinText",
+"s": "1,250",
+"weight": "Medium",
+"px": 26.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1443.0,
+25
+],
+"align": "L",
+"lh": 39,
+"adv": 68.328125,
+"parent": "TopBar",
+"shadow": null,
+"anchor": [
+1,
+0
+],
+"var": true
+},
+{
+"type": "box",
+"name": "TopDivider",
+"rect": [
+1556,
+25,
+1558,
+68
+],
+"fill": [
+150,
+158,
+172,
+0.8
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "TopBar",
+"anchor": [
+1,
+0
+]
+},
+{
+"type": "button",
+"name": "Btn_Settings",
+"rect": [
+1578,
+22,
+1634,
+72
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "TopBar",
+"anchor": [
+1,
+0
+]
+},
+{
+"type": "img",
+"name": "SettingsIcon",
+"tex": "T_UI_Icon_Gear_W",
+"rect": [
+1586.0,
+27.0,
+1626.0583333333334,
+67.92916666666667
+],
+"tint": null,
+"parent": "Btn_Settings",
+"anchor": null,
+"tex_px": [
+46,
+47
+]
+},
+{
+"type": "group",
+"name": "TitleBar",
+"rect": [
+60,
+92,
+330,
+140
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "button",
+"name": "Btn_Back",
+"rect": [
+60,
+94,
+142,
+139
+],
+"style": "box",
+"rad": 10,
+"fill": [
+22,
+38,
+58,
+1.0
+],
+"outline": [
+118,
+128,
+145,
+1.0
+],
+"ow": 1.5,
+"parent": "TitleBar",
+"anchor": null
+},
+{
+"type": "img",
+"name": "BackIcon",
+"tex": "T_UI_Icon_ArrowLeft",
+"rect": [
+82.0,
+103.0,
+121.1875,
+130.86666666666667
+],
+"tint": null,
+"parent": "Btn_Back",
+"anchor": null,
+"tex_px": [
+45,
+32
+]
+},
+{
+"type": "text",
+"name": "TitleText",
+"s": "라커룸",
+"weight": "Black",
+"px": 38.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+160.0,
+86
+],
+"align": "L",
+"lh": 56,
+"adv": 104.859375,
+"parent": "TitleBar",
+"shadow": [
+0,
+2,
+0.4
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "InfoPanel",
+"rect": [
+60,
+160,
+412,
+398
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "InfoPanelBg",
+"rect": [
+60,
+160,
+412,
+398
+],
+"fill": [
+15,
+30,
+48,
+0.9
+],
+"outline": [
+129,
+133,
+150,
+1.0
+],
+"ow": 1.5,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "InfoPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "InfoLabel",
+"s": "선택한 의상",
+"weight": "Medium",
+"px": 20.0,
+"color": [
+160,
+175,
+195,
+1.0
+],
+"pos": [
+86.0,
+175.0
+],
+"align": "L",
+"lh": 30,
+"adv": 96.53125,
+"parent": "InfoPanel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "InfoDivider",
+"rect": [
+86,
+210,
+386,
+211.5
+],
+"fill": [
+95,
+110,
+132,
+0.9
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "InfoPanel",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Detail0",
+"rect": [
+60,
+160,
+412,
+398
+],
+"anchor": [
+0,
+0
+],
+"parent": "InfoPanel",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Detail0Name",
+"s": "기본 버니",
+"weight": "Black",
+"px": 40.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+86.0,
+211.0
+],
+"align": "L",
+"lh": 59,
+"adv": 156.34375,
+"parent": "Detail0",
+"shadow": [
+0,
+2,
+0.4
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Detail0PillBg",
+"rect": [
+86,
+271,
+186.34375,
+301
+],
+"fill": [
+255,
+170,
+40,
+0.14
+],
+"outline": [
+255,
+176,
+60,
+1.0
+],
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Detail0",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Detail0Source",
+"s": "기본 의상",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+255,
+196,
+102,
+1.0
+],
+"pos": [
+135.84375,
+272.0
+],
+"align": "C",
+"lh": 27,
+"adv": 70.34375,
+"parent": "Detail0",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail0DescA",
+"s": "왕관 헬멧과 빨간 반다나.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+312.5
+],
+"align": "L",
+"lh": 32,
+"adv": 213.546875,
+"parent": "Detail0",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail0DescB",
+"s": "버니의 첫 작업복이에요.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+344.5
+],
+"align": "L",
+"lh": 32,
+"adv": 208.828125,
+"parent": "Detail0",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Detail1",
+"rect": [
+60,
+160,
+412,
+398
+],
+"anchor": [
+0,
+0
+],
+"parent": "InfoPanel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Detail1Name",
+"s": "요리사 버니",
+"weight": "Black",
+"px": 40.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+86.0,
+211.0
+],
+"align": "L",
+"lh": 59,
+"adv": 193.140625,
+"parent": "Detail1",
+"shadow": [
+0,
+2,
+0.4
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Detail1PillBg",
+"rect": [
+86,
+271,
+256.6875,
+301
+],
+"fill": [
+255,
+170,
+40,
+0.14
+],
+"outline": [
+255,
+176,
+60,
+1.0
+],
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Detail1",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Detail1Source",
+"s": "훈련소 퀘스트 보상",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+255,
+196,
+102,
+1.0
+],
+"pos": [
+171.1875,
+272.0
+],
+"align": "C",
+"lh": 27,
+"adv": 140.6875,
+"parent": "Detail1",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail1DescA",
+"s": "딸기 장식 셰프 모자와 앞치마.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+312.5
+],
+"align": "L",
+"lh": 32,
+"adv": 256.890625,
+"parent": "Detail1",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail1DescB",
+"s": "땀 흘린 뒤엔 맛있는 간식!",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+344.5
+],
+"align": "L",
+"lh": 32,
+"adv": 219.203125,
+"parent": "Detail1",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Detail2",
+"rect": [
+60,
+160,
+412,
+398
+],
+"anchor": [
+0,
+0
+],
+"parent": "InfoPanel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Detail2Name",
+"s": "탐험가 버니",
+"weight": "Black",
+"px": 40.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+86.0,
+211.0
+],
+"align": "L",
+"lh": 59,
+"adv": 193.140625,
+"parent": "Detail2",
+"shadow": [
+0,
+2,
+0.4
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Detail2PillBg",
+"rect": [
+86,
+271,
+273.25,
+301
+],
+"fill": [
+255,
+170,
+40,
+0.14
+],
+"outline": [
+255,
+176,
+60,
+1.0
+],
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Detail2",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Detail2Source",
+"s": "스테이지 클리어 보상",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+255,
+196,
+102,
+1.0
+],
+"pos": [
+179.25,
+272.0
+],
+"align": "C",
+"lh": 27,
+"adv": 157.25,
+"parent": "Detail2",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail2DescA",
+"s": "단풍잎 모자와 튼튼한 조끼.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+312.5
+],
+"align": "L",
+"lh": 32,
+"adv": 232.859375,
+"parent": "Detail2",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail2DescB",
+"s": "공장 구석구석을 탐험해요.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+344.5
+],
+"align": "L",
+"lh": 32,
+"adv": 228.140625,
+"parent": "Detail2",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Detail3",
+"rect": [
+60,
+160,
+412,
+398
+],
+"anchor": [
+0,
+0
+],
+"parent": "InfoPanel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Detail3Name",
+"s": "경찰 버니",
+"weight": "Black",
+"px": 40.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+86.0,
+211.0
+],
+"align": "L",
+"lh": 59,
+"adv": 156.34375,
+"parent": "Detail3",
+"shadow": [
+0,
+2,
+0.4
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Detail3PillBg",
+"rect": [
+86,
+271,
+256.6875,
+301
+],
+"fill": [
+255,
+170,
+40,
+0.14
+],
+"outline": [
+255,
+176,
+60,
+1.0
+],
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Detail3",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Detail3Source",
+"s": "훈련소 퀘스트 보상",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+255,
+196,
+102,
+1.0
+],
+"pos": [
+171.1875,
+272.0
+],
+"align": "C",
+"lh": 27,
+"adv": 140.6875,
+"parent": "Detail3",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail3DescA",
+"s": "금빛 배지의 경찰 모자와 조끼.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+312.5
+],
+"align": "L",
+"lh": 32,
+"adv": 256.890625,
+"parent": "Detail3",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail3DescB",
+"s": "공장의 질서는 내가 지킨다!",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+344.5
+],
+"align": "L",
+"lh": 32,
+"adv": 233.796875,
+"parent": "Detail3",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Detail4",
+"rect": [
+60,
+160,
+412,
+398
+],
+"anchor": [
+0,
+0
+],
+"parent": "InfoPanel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Detail4Name",
+"s": "세일러 버니",
+"weight": "Black",
+"px": 40.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+86.0,
+211.0
+],
+"align": "L",
+"lh": 59,
+"adv": 193.140625,
+"parent": "Detail4",
+"shadow": [
+0,
+2,
+0.4
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Detail4PillBg",
+"rect": [
+86,
+271,
+273.25,
+301
+],
+"fill": [
+255,
+170,
+40,
+0.14
+],
+"outline": [
+255,
+176,
+60,
+1.0
+],
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Detail4",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Detail4Source",
+"s": "스테이지 클리어 보상",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+255,
+196,
+102,
+1.0
+],
+"pos": [
+179.25,
+272.0
+],
+"align": "C",
+"lh": 27,
+"adv": 157.25,
+"parent": "Detail4",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail4DescA",
+"s": "닻 모자와 세일러 칼라.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+312.5
+],
+"align": "L",
+"lh": 32,
+"adv": 194.234375,
+"parent": "Detail4",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail4DescB",
+"s": "파도처럼 시원하게 달려요.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+344.5
+],
+"align": "L",
+"lh": 32,
+"adv": 228.140625,
+"parent": "Detail4",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Detail5",
+"rect": [
+60,
+160,
+412,
+398
+],
+"anchor": [
+0,
+0
+],
+"parent": "InfoPanel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "text",
+"name": "Detail5Name",
+"s": "겨울 버니",
+"weight": "Black",
+"px": 40.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+86.0,
+211.0
+],
+"align": "L",
+"lh": 59,
+"adv": 156.34375,
+"parent": "Detail5",
+"shadow": [
+0,
+2,
+0.4
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Detail5PillBg",
+"rect": [
+86,
+271,
+256.6875,
+301
+],
+"fill": [
+255,
+170,
+40,
+0.14
+],
+"outline": [
+255,
+176,
+60,
+1.0
+],
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Detail5",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Detail5Source",
+"s": "훈련소 퀘스트 보상",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+255,
+196,
+102,
+1.0
+],
+"pos": [
+171.1875,
+272.0
+],
+"align": "C",
+"lh": 27,
+"adv": 140.6875,
+"parent": "Detail5",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail5DescA",
+"s": "털모자와 귀마개, 포근한 스웨터.",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+311.5
+],
+"align": "L",
+"lh": 32,
+"adv": 277.75,
+"parent": "Detail5",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "Detail5DescB",
+"s": "추운 날에도 운동은 계속!",
+"weight": "Medium",
+"px": 21.0,
+"color": [
+228,
+233,
+240,
+1.0
+],
+"pos": [
+86.0,
+344.5
+],
+"align": "L",
+"lh": 32,
+"adv": 214.484375,
+"parent": "Detail5",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "TurnCtl",
+"rect": [
+447,
+798,
+897,
+858
+],
+"anchor": [
+0.4019138755980861,
+0.9
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "button",
+"name": "Btn_TurnL",
+"rect": [
+447,
+798,
+507,
+858
+],
+"style": "box",
+"rad": 30,
+"fill": [
+22,
+38,
+58,
+0.92
+],
+"outline": [
+118,
+128,
+145,
+1.0
+],
+"ow": 1.5,
+"parent": "TurnCtl",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Btn_TurnLIcon",
+"tex": "T_UI_Icon_TurnL",
+"rect": [
+460.0,
+811.0,
+494.0,
+845.0
+],
+"tint": null,
+"parent": "Btn_TurnL",
+"anchor": null,
+"tex_px": [
+96,
+96
+]
+},
+{
+"type": "button",
+"name": "Btn_TurnR",
+"rect": [
+837,
+798,
+897,
+858
+],
+"style": "box",
+"rad": 30,
+"fill": [
+22,
+38,
+58,
+0.92
+],
+"outline": [
+118,
+128,
+145,
+1.0
+],
+"ow": 1.5,
+"parent": "TurnCtl",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Btn_TurnRIcon",
+"tex": "T_UI_Icon_TurnR",
+"rect": [
+850.0,
+811.0,
+884.0,
+845.0
+],
+"tint": null,
+"parent": "Btn_TurnR",
+"anchor": null,
+"tex_px": [
+96,
+96
+]
+},
+{
+"type": "group",
+"name": "LockerPanel",
+"rect": [
+940,
+123,
+1634,
+869
+],
+"anchor": [
+1,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "LockerPanelBg",
+"rect": [
+940,
+123,
+1634,
+869
+],
+"fill": [
+22,
+38,
+55,
+0.95
+],
+"outline": [
+129,
+133,
+150,
+1.0
+],
+"ow": 1.5,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "LockerPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "PanelIcon",
+"tex": "T_UI_Icon_Locker_O",
+"rect": [
+980.0,
+147.0,
+1040.0,
+207.0
+],
+"tint": null,
+"parent": "LockerPanel",
+"anchor": null,
+"tex_px": [
+128,
+128
+]
+},
+{
+"type": "text",
+"name": "PanelTitle",
+"s": "내 의상",
+"weight": "Black",
+"px": 51.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1060.0,
+136.0
+],
+"align": "L",
+"lh": 75,
+"adv": 152.4375,
+"parent": "LockerPanel",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "OwnedLabel",
+"s": "보유",
+"weight": "Medium",
+"px": 22.0,
+"color": [
+160,
+175,
+195,
+1.0
+],
+"pos": [
+1520.46875,
+160.5
+],
+"align": "R",
+"lh": 33,
+"adv": 40.46875,
+"parent": "LockerPanel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "OwnedText",
+"s": "6 / 6",
+"weight": "Bold",
+"px": 30.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1607.640625,
+152.0
+],
+"align": "R",
+"lh": 44,
+"adv": 60.640625,
+"parent": "LockerPanel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "button",
+"name": "Btn_Card0",
+"rect": [
+962,
+226,
+1168,
+482
+],
+"style": "box",
+"rad": 14,
+"fill": [
+16,
+31,
+49,
+1.0
+],
+"outline": [
+90,
+106,
+128,
+1.0
+],
+"ow": 1.5,
+"parent": "LockerPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card0Img",
+"tex": "T_UI_Skin_Default",
+"rect": [
+965.0,
+230.0,
+1165.0,
+430.0
+],
+"tint": null,
+"parent": "Btn_Card0",
+"anchor": null,
+"tex_px": [
+512,
+512
+]
+},
+{
+"type": "text",
+"name": "Card0Name",
+"s": "기본 버니",
+"weight": "Bold",
+"px": 22.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1064.96875,
+436.0
+],
+"align": "C",
+"lh": 33,
+"adv": 85.9375,
+"parent": "Btn_Card0",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card0Lock",
+"rect": [
+962,
+226,
+1168,
+482
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card0",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card0LockDim",
+"rect": [
+963.5,
+227.5,
+1166.5,
+433
+],
+"fill": [
+8,
+16,
+28,
+0.62
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+13,
+13,
+0,
+0
+],
+"parent": "Card0Lock",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card0LockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+1046.0,
+304.0,
+1084.0,
+349.0
+],
+"tint": null,
+"parent": "Card0Lock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "Card0LockText",
+"s": "잠김",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+220,
+226,
+236,
+1.0
+],
+"pos": [
+1065.0625,
+355.0
+],
+"align": "C",
+"lh": 27,
+"adv": 33.125,
+"parent": "Card0Lock",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card0Badge",
+"rect": [
+970,
+234,
+1058,
+264
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card0",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card0BadgeBg",
+"rect": [
+970,
+234,
+1058,
+264
+],
+"fill": [
+255,
+170,
+40,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Card0Badge",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card0BadgeIcon",
+"tex": "T_UI_Icon_CheckW",
+"rect": [
+980.0,
+242.0,
+997.0,
+256.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Card0Badge",
+"anchor": null,
+"tex_px": [
+104,
+88
+]
+},
+{
+"type": "text",
+"name": "Card0BadgeText",
+"s": "착용 중",
+"weight": "Bold",
+"px": 16.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1002.0,
+236.0
+],
+"align": "L",
+"lh": 24,
+"adv": 47.78125,
+"parent": "Card0Badge",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card0Sel",
+"rect": [
+962,
+226,
+1168,
+482
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card0",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card0SelFrame",
+"rect": [
+962,
+226,
+1168,
+482
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+255,
+216,
+74,
+1.0
+],
+"ow": 3,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Card0Sel",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Btn_Card1",
+"rect": [
+1184,
+226,
+1390,
+482
+],
+"style": "box",
+"rad": 14,
+"fill": [
+16,
+31,
+49,
+1.0
+],
+"outline": [
+90,
+106,
+128,
+1.0
+],
+"ow": 1.5,
+"parent": "LockerPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card1Img",
+"tex": "T_UI_Skin_Cook",
+"rect": [
+1187.0,
+230.0,
+1387.0,
+430.0
+],
+"tint": null,
+"parent": "Btn_Card1",
+"anchor": null,
+"tex_px": [
+512,
+512
+]
+},
+{
+"type": "text",
+"name": "Card1Name",
+"s": "요리사 버니",
+"weight": "Bold",
+"px": 22.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1287.0859375,
+436.0
+],
+"align": "C",
+"lh": 33,
+"adv": 106.171875,
+"parent": "Btn_Card1",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card1Lock",
+"rect": [
+1184,
+226,
+1390,
+482
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card1",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card1LockDim",
+"rect": [
+1185.5,
+227.5,
+1388.5,
+433
+],
+"fill": [
+8,
+16,
+28,
+0.62
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+13,
+13,
+0,
+0
+],
+"parent": "Card1Lock",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card1LockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+1268.0,
+304.0,
+1306.0,
+349.0
+],
+"tint": null,
+"parent": "Card1Lock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "Card1LockText",
+"s": "잠김",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+220,
+226,
+236,
+1.0
+],
+"pos": [
+1287.0625,
+355.0
+],
+"align": "C",
+"lh": 27,
+"adv": 33.125,
+"parent": "Card1Lock",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card1Badge",
+"rect": [
+1192,
+234,
+1280,
+264
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card1",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card1BadgeBg",
+"rect": [
+1192,
+234,
+1280,
+264
+],
+"fill": [
+255,
+170,
+40,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Card1Badge",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card1BadgeIcon",
+"tex": "T_UI_Icon_CheckW",
+"rect": [
+1202.0,
+242.0,
+1219.0,
+256.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Card1Badge",
+"anchor": null,
+"tex_px": [
+104,
+88
+]
+},
+{
+"type": "text",
+"name": "Card1BadgeText",
+"s": "착용 중",
+"weight": "Bold",
+"px": 16.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1224.0,
+236.0
+],
+"align": "L",
+"lh": 24,
+"adv": 47.78125,
+"parent": "Card1Badge",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card1Sel",
+"rect": [
+1184,
+226,
+1390,
+482
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card1",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card1SelFrame",
+"rect": [
+1184,
+226,
+1390,
+482
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+255,
+216,
+74,
+1.0
+],
+"ow": 3,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Card1Sel",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Btn_Card2",
+"rect": [
+1406,
+226,
+1612,
+482
+],
+"style": "box",
+"rad": 14,
+"fill": [
+16,
+31,
+49,
+1.0
+],
+"outline": [
+90,
+106,
+128,
+1.0
+],
+"ow": 1.5,
+"parent": "LockerPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card2Img",
+"tex": "T_UI_Skin_Explorer",
+"rect": [
+1409.0,
+230.0,
+1609.0,
+430.0
+],
+"tint": null,
+"parent": "Btn_Card2",
+"anchor": null,
+"tex_px": [
+512,
+512
+]
+},
+{
+"type": "text",
+"name": "Card2Name",
+"s": "탐험가 버니",
+"weight": "Bold",
+"px": 22.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1509.0859375,
+436.0
+],
+"align": "C",
+"lh": 33,
+"adv": 106.171875,
+"parent": "Btn_Card2",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card2Lock",
+"rect": [
+1406,
+226,
+1612,
+482
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card2",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card2LockDim",
+"rect": [
+1407.5,
+227.5,
+1610.5,
+433
+],
+"fill": [
+8,
+16,
+28,
+0.62
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+13,
+13,
+0,
+0
+],
+"parent": "Card2Lock",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card2LockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+1490.0,
+304.0,
+1528.0,
+349.0
+],
+"tint": null,
+"parent": "Card2Lock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "Card2LockText",
+"s": "잠김",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+220,
+226,
+236,
+1.0
+],
+"pos": [
+1509.0625,
+355.0
+],
+"align": "C",
+"lh": 27,
+"adv": 33.125,
+"parent": "Card2Lock",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card2Badge",
+"rect": [
+1414,
+234,
+1502,
+264
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card2",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card2BadgeBg",
+"rect": [
+1414,
+234,
+1502,
+264
+],
+"fill": [
+255,
+170,
+40,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Card2Badge",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card2BadgeIcon",
+"tex": "T_UI_Icon_CheckW",
+"rect": [
+1424.0,
+242.0,
+1441.0,
+256.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Card2Badge",
+"anchor": null,
+"tex_px": [
+104,
+88
+]
+},
+{
+"type": "text",
+"name": "Card2BadgeText",
+"s": "착용 중",
+"weight": "Bold",
+"px": 16.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1446.0,
+236.0
+],
+"align": "L",
+"lh": 24,
+"adv": 47.78125,
+"parent": "Card2Badge",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card2Sel",
+"rect": [
+1406,
+226,
+1612,
+482
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card2",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card2SelFrame",
+"rect": [
+1406,
+226,
+1612,
+482
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+255,
+216,
+74,
+1.0
+],
+"ow": 3,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Card2Sel",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Btn_Card3",
+"rect": [
+962,
+498,
+1168,
+754
+],
+"style": "box",
+"rad": 14,
+"fill": [
+16,
+31,
+49,
+1.0
+],
+"outline": [
+90,
+106,
+128,
+1.0
+],
+"ow": 1.5,
+"parent": "LockerPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card3Img",
+"tex": "T_UI_Skin_Police",
+"rect": [
+965.0,
+502.0,
+1165.0,
+702.0
+],
+"tint": null,
+"parent": "Btn_Card3",
+"anchor": null,
+"tex_px": [
+512,
+512
+]
+},
+{
+"type": "text",
+"name": "Card3Name",
+"s": "경찰 버니",
+"weight": "Bold",
+"px": 22.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1064.96875,
+708.0
+],
+"align": "C",
+"lh": 33,
+"adv": 85.9375,
+"parent": "Btn_Card3",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card3Lock",
+"rect": [
+962,
+498,
+1168,
+754
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card3",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card3LockDim",
+"rect": [
+963.5,
+499.5,
+1166.5,
+705
+],
+"fill": [
+8,
+16,
+28,
+0.62
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+13,
+13,
+0,
+0
+],
+"parent": "Card3Lock",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card3LockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+1046.0,
+576.0,
+1084.0,
+621.0
+],
+"tint": null,
+"parent": "Card3Lock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "Card3LockText",
+"s": "잠김",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+220,
+226,
+236,
+1.0
+],
+"pos": [
+1065.0625,
+627.0
+],
+"align": "C",
+"lh": 27,
+"adv": 33.125,
+"parent": "Card3Lock",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card3Badge",
+"rect": [
+970,
+506,
+1058,
+536
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card3",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card3BadgeBg",
+"rect": [
+970,
+506,
+1058,
+536
+],
+"fill": [
+255,
+170,
+40,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Card3Badge",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card3BadgeIcon",
+"tex": "T_UI_Icon_CheckW",
+"rect": [
+980.0,
+514.0,
+997.0,
+528.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Card3Badge",
+"anchor": null,
+"tex_px": [
+104,
+88
+]
+},
+{
+"type": "text",
+"name": "Card3BadgeText",
+"s": "착용 중",
+"weight": "Bold",
+"px": 16.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1002.0,
+508.0
+],
+"align": "L",
+"lh": 24,
+"adv": 47.78125,
+"parent": "Card3Badge",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card3Sel",
+"rect": [
+962,
+498,
+1168,
+754
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card3",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card3SelFrame",
+"rect": [
+962,
+498,
+1168,
+754
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+255,
+216,
+74,
+1.0
+],
+"ow": 3,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Card3Sel",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Btn_Card4",
+"rect": [
+1184,
+498,
+1390,
+754
+],
+"style": "box",
+"rad": 14,
+"fill": [
+16,
+31,
+49,
+1.0
+],
+"outline": [
+90,
+106,
+128,
+1.0
+],
+"ow": 1.5,
+"parent": "LockerPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card4Img",
+"tex": "T_UI_Skin_Sailor",
+"rect": [
+1187.0,
+502.0,
+1387.0,
+702.0
+],
+"tint": null,
+"parent": "Btn_Card4",
+"anchor": null,
+"tex_px": [
+512,
+512
+]
+},
+{
+"type": "text",
+"name": "Card4Name",
+"s": "세일러 버니",
+"weight": "Bold",
+"px": 22.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1287.0859375,
+708.0
+],
+"align": "C",
+"lh": 33,
+"adv": 106.171875,
+"parent": "Btn_Card4",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card4Lock",
+"rect": [
+1184,
+498,
+1390,
+754
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card4",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card4LockDim",
+"rect": [
+1185.5,
+499.5,
+1388.5,
+705
+],
+"fill": [
+8,
+16,
+28,
+0.62
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+13,
+13,
+0,
+0
+],
+"parent": "Card4Lock",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card4LockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+1268.0,
+576.0,
+1306.0,
+621.0
+],
+"tint": null,
+"parent": "Card4Lock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "Card4LockText",
+"s": "잠김",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+220,
+226,
+236,
+1.0
+],
+"pos": [
+1287.0625,
+627.0
+],
+"align": "C",
+"lh": 27,
+"adv": 33.125,
+"parent": "Card4Lock",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card4Badge",
+"rect": [
+1192,
+506,
+1280,
+536
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card4",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card4BadgeBg",
+"rect": [
+1192,
+506,
+1280,
+536
+],
+"fill": [
+255,
+170,
+40,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Card4Badge",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card4BadgeIcon",
+"tex": "T_UI_Icon_CheckW",
+"rect": [
+1202.0,
+514.0,
+1219.0,
+528.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Card4Badge",
+"anchor": null,
+"tex_px": [
+104,
+88
+]
+},
+{
+"type": "text",
+"name": "Card4BadgeText",
+"s": "착용 중",
+"weight": "Bold",
+"px": 16.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1224.0,
+508.0
+],
+"align": "L",
+"lh": 24,
+"adv": 47.78125,
+"parent": "Card4Badge",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card4Sel",
+"rect": [
+1184,
+498,
+1390,
+754
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card4",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card4SelFrame",
+"rect": [
+1184,
+498,
+1390,
+754
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+255,
+216,
+74,
+1.0
+],
+"ow": 3,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Card4Sel",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Btn_Card5",
+"rect": [
+1406,
+498,
+1612,
+754
+],
+"style": "box",
+"rad": 14,
+"fill": [
+16,
+31,
+49,
+1.0
+],
+"outline": [
+90,
+106,
+128,
+1.0
+],
+"ow": 1.5,
+"parent": "LockerPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card5Img",
+"tex": "T_UI_Skin_Winter",
+"rect": [
+1409.0,
+502.0,
+1609.0,
+702.0
+],
+"tint": null,
+"parent": "Btn_Card5",
+"anchor": null,
+"tex_px": [
+512,
+512
+]
+},
+{
+"type": "text",
+"name": "Card5Name",
+"s": "겨울 버니",
+"weight": "Bold",
+"px": 22.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1508.96875,
+708.0
+],
+"align": "C",
+"lh": 33,
+"adv": 85.9375,
+"parent": "Btn_Card5",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card5Lock",
+"rect": [
+1406,
+498,
+1612,
+754
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card5",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card5LockDim",
+"rect": [
+1407.5,
+499.5,
+1610.5,
+705
+],
+"fill": [
+8,
+16,
+28,
+0.62
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+13,
+13,
+0,
+0
+],
+"parent": "Card5Lock",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card5LockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+1490.0,
+576.0,
+1528.0,
+621.0
+],
+"tint": null,
+"parent": "Card5Lock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "Card5LockText",
+"s": "잠김",
+"weight": "Bold",
+"px": 18.0,
+"color": [
+220,
+226,
+236,
+1.0
+],
+"pos": [
+1509.0625,
+627.0
+],
+"align": "C",
+"lh": 27,
+"adv": 33.125,
+"parent": "Card5Lock",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card5Badge",
+"rect": [
+1414,
+506,
+1502,
+536
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card5",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card5BadgeBg",
+"rect": [
+1414,
+506,
+1502,
+536
+],
+"fill": [
+255,
+170,
+40,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+15,
+15,
+15,
+15
+],
+"parent": "Card5Badge",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card5BadgeIcon",
+"tex": "T_UI_Icon_CheckW",
+"rect": [
+1424.0,
+514.0,
+1441.0,
+528.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Card5Badge",
+"anchor": null,
+"tex_px": [
+104,
+88
+]
+},
+{
+"type": "text",
+"name": "Card5BadgeText",
+"s": "착용 중",
+"weight": "Bold",
+"px": 16.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1446.0,
+508.0
+],
+"align": "L",
+"lh": 24,
+"adv": 47.78125,
+"parent": "Card5Badge",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Card5Sel",
+"rect": [
+1406,
+498,
+1612,
+754
+],
+"anchor": [
+0,
+0
+],
+"parent": "Btn_Card5",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Card5SelFrame",
+"rect": [
+1406,
+498,
+1612,
+754
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+255,
+216,
+74,
+1.0
+],
+"ow": 3,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Card5Sel",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Btn_Equip",
+"rect": [
+962,
+770,
+1612,
+850
+],
+"style": "orange",
+"rad": 14,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "LockerPanel",
+"anchor": null,
+"var": true,
+"hidden_in_preview": true
+},
+{
+"type": "img",
+"name": "EquipIcon",
+"tex": "T_UI_Icon_CheckW",
+"rect": [
+1196.0,
+793.0,
+1236.0,
+827.0
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Btn_Equip",
+"anchor": null,
+"tex_px": [
+104,
+88
+]
+},
+{
+"type": "text",
+"name": "EquipText",
+"s": "착용하기",
+"weight": "Black",
+"px": 36.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+1250.0,
+782.0
+],
+"align": "L",
+"lh": 53,
+"adv": 132.5,
+"parent": "Btn_Equip",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "EquipOn",
+"rect": [
+962,
+770,
+1612,
+850
+],
+"anchor": [
+0,
+0
+],
+"parent": "LockerPanel",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "EquipOnBg",
+"rect": [
+962,
+770,
+1612,
+850
+],
+"fill": [
+26,
+41,
+61,
+1.0
+],
+"outline": [
+246,
+176,
+66,
+1.0
+],
+"ow": 2,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "EquipOn",
+"anchor": null
+},
+{
+"type": "img",
+"name": "EquipOnIcon",
+"tex": "T_UI_Icon_CheckW",
+"rect": [
+1214.0,
+795.0,
+1250.0,
+825.0
+],
+"tint": [
+246,
+176,
+66,
+1.0
+],
+"parent": "EquipOn",
+"anchor": null,
+"tex_px": [
+104,
+88
+]
+},
+{
+"type": "text",
+"name": "EquipOnText",
+"s": "착용 중",
+"weight": "Bold",
+"px": 32.0,
+"color": [
+246,
+176,
+66,
+1.0
+],
+"pos": [
+1264.0,
+784.0
+],
+"align": "L",
+"lh": 48,
+"adv": 95.578125,
+"parent": "EquipOn",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "EquipLocked",
+"rect": [
+962,
+770,
+1612,
+850
+],
+"anchor": [
+0,
+0
+],
+"parent": "LockerPanel",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "EquipLockedBg",
+"rect": [
+962,
+770,
+1612,
+850
+],
+"fill": [
+20,
+30,
+44,
+1.0
+],
+"outline": [
+77,
+86,
+103,
+1.0
+],
+"ow": 1.5,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "EquipLocked",
+"anchor": null
+},
+{
+"type": "img",
+"name": "EquipLockedIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+1166.0,
+793.0,
+1194.0,
+826.0
+],
+"tint": [
+150,
+160,
+175,
+1.0
+],
+"parent": "EquipLocked",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "EquipLockedText",
+"s": "아직 잠겨 있는 의상이에요",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+150,
+160,
+175,
+1.0
+],
+"pos": [
+1208.0,
+789.0
+],
+"align": "L",
+"lh": 39,
+"adv": 280.859375,
+"parent": "EquipLocked",
+"shadow": null,
+"anchor": null,
+"var": false
+}
+],
+"tex_sizes": {
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_CheckW": [
+104,
+88
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Lock": [
+112,
+132
+],
+"T_UI_Icon_Locker_M": [
+128,
+128
+],
+"T_UI_Icon_Locker_O": [
+128,
+128
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_TurnL": [
+96,
+96
+],
+"T_UI_Icon_TurnR": [
+96,
+96
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Skin_Cook": [
+512,
+512
+],
+"T_UI_Skin_Default": [
+512,
+512
+],
+"T_UI_Skin_Explorer": [
+512,
+512
+],
+"T_UI_Skin_Police": [
+512,
+512
+],
+"T_UI_Skin_Sailor": [
+512,
+512
+],
+"T_UI_Skin_Winter": [
+512,
+512
+]
+}
+}

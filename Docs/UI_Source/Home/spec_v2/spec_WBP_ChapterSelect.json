@@ -1,0 +1,1216 @@
+{
+"name": "WBP_ChapterSelect",
+"src": "n02_chapter_select.png",
+"els": [
+{
+"type": "img",
+"name": "Bg",
+"tex": "T_UI_ChapterSelect_Bg",
+"rect": [
+0.0,
+0.0,
+1672.0,
+941.0
+],
+"tint": null,
+"parent": null,
+"anchor": null,
+"stretch_xy": true,
+"tex_px": [
+1920,
+1080
+]
+},
+{
+"type": "group",
+"name": "TitleBar",
+"rect": [
+36,
+26,
+292,
+88
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "button",
+"name": "Btn_Back",
+"rect": [
+36,
+26,
+292,
+88
+],
+"style": "none",
+"rad": 14,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "TitleBar",
+"anchor": null
+},
+{
+"type": "img",
+"name": "BackIcon",
+"tex": "T_UI_Icon_ChevronL",
+"rect": [
+51.55,
+40.55,
+71.85,
+72.45
+],
+"tint": null,
+"parent": "Btn_Back",
+"anchor": null,
+"tex_px": [
+28,
+44
+]
+},
+{
+"type": "box",
+"name": "TitleDivider",
+"rect": [
+96,
+40,
+98,
+72
+],
+"fill": [
+205,
+212,
+224,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Btn_Back",
+"anchor": null
+},
+{
+"type": "text",
+"name": "TitleText",
+"s": "챕터 선택",
+"weight": "Bold",
+"px": 35.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+121.0,
+28
+],
+"align": "L",
+"lh": 52,
+"adv": 136.75,
+"parent": "Btn_Back",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "CardL",
+"rect": [
+-405.9,
+207.5,
+298.5,
+626.5
+],
+"anchor": [
+0,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "img",
+"name": "CardLArt",
+"tex": "T_UI_ChapterCard3",
+"rect": [
+-402.4,
+211.0,
+295.0,
+623.0
+],
+"tint": null,
+"parent": "CardL",
+"anchor": null,
+"var": true,
+"tex_px": [
+906,
+533
+]
+},
+{
+"type": "group",
+"name": "CardLDim",
+"rect": [
+-405.9,
+207.5,
+298.5,
+626.5
+],
+"anchor": [
+0,
+0
+],
+"parent": "CardL",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "CardLDimBox",
+"rect": [
+-402.4,
+211.0,
+295.0,
+623.0
+],
+"fill": [
+6,
+18,
+52,
+0.52
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+34.32983193277311,
+34.32983193277311,
+34.32983193277311,
+34.32983193277311
+],
+"parent": "CardLDim",
+"anchor": null
+},
+{
+"type": "img",
+"name": "CardLFrame",
+"tex": "T_UI_CardFrame_White",
+"rect": [
+-406.7708333333333,
+206.62916666666666,
+299.47499999999997,
+627.2416666666667
+],
+"tint": null,
+"parent": "CardL",
+"anchor": null,
+"tex_px": [
+811,
+483
+]
+},
+{
+"type": "group",
+"name": "CardLLock",
+"rect": [
+-405.9,
+207.5,
+298.5,
+626.5
+],
+"anchor": [
+0,
+0
+],
+"parent": "CardL",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "CardLLockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+129.62704918032787,
+394.0327868852459,
+166.3483606557377,
+437.3114754098361
+],
+"tint": [
+235,
+240,
+250,
+0.9
+],
+"parent": "CardLLock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "button",
+"name": "Btn_CardL",
+"rect": [
+0,
+207.5,
+298.5,
+626.5
+],
+"style": "none",
+"rad": 30,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "CardL",
+"anchor": null
+},
+{
+"type": "group",
+"name": "CardR",
+"rect": [
+1371.5,
+207.5,
+2075.9,
+626.5
+],
+"anchor": [
+1,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "img",
+"name": "CardRArt",
+"tex": "T_UI_ChapterCard2",
+"rect": [
+1375.0,
+211.0,
+2072.4,
+623.0
+],
+"tint": null,
+"parent": "CardR",
+"anchor": null,
+"var": true,
+"tex_px": [
+906,
+533
+]
+},
+{
+"type": "group",
+"name": "CardRDim",
+"rect": [
+1371.5,
+207.5,
+2075.9,
+626.5
+],
+"anchor": [
+0,
+0
+],
+"parent": "CardR",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "CardRDimBox",
+"rect": [
+1375.0,
+211.0,
+2072.4,
+623.0
+],
+"fill": [
+6,
+18,
+52,
+0.52
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+34.32983193277311,
+34.32983193277311,
+34.32983193277311,
+34.32983193277311
+],
+"parent": "CardRDim",
+"anchor": null
+},
+{
+"type": "img",
+"name": "CardRFrame",
+"tex": "T_UI_CardFrame_White",
+"rect": [
+1370.6291666666666,
+206.62916666666666,
+2076.875,
+627.2416666666667
+],
+"tint": null,
+"parent": "CardR",
+"anchor": null,
+"tex_px": [
+811,
+483
+]
+},
+{
+"type": "group",
+"name": "CardRLock",
+"rect": [
+1371.5,
+207.5,
+2075.9,
+626.5
+],
+"anchor": [
+0,
+0
+],
+"parent": "CardR",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "img",
+"name": "CardRLockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+1502.127049180328,
+394.0327868852459,
+1538.8483606557377,
+437.3114754098361
+],
+"tint": [
+235,
+240,
+250,
+0.9
+],
+"parent": "CardRLock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "button",
+"name": "Btn_CardR",
+"rect": [
+1371.5,
+207.5,
+1672,
+626.5
+],
+"style": "none",
+"rad": 30,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "CardR",
+"anchor": null
+},
+{
+"type": "group",
+"name": "CardC",
+"rect": [
+434.5,
+179.5,
+1234.5,
+655.5
+],
+"anchor": [
+0.5,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "img",
+"name": "CardCArt",
+"tex": "T_UI_ChapterCard1",
+"rect": [
+440.0,
+186.0,
+1229.0,
+650.0
+],
+"tint": null,
+"parent": "CardC",
+"anchor": null,
+"var": true,
+"tex_px": [
+906,
+533
+]
+},
+{
+"type": "img",
+"name": "CardCShade",
+"tex": "T_UI_CardShade",
+"rect": [
+440.0,
+186.0,
+1229.0,
+650.0
+],
+"tint": null,
+"parent": "CardC",
+"anchor": null,
+"tex_px": [
+906,
+533
+]
+},
+{
+"type": "group",
+"name": "CardCLock",
+"rect": [
+434.5,
+179.5,
+1234.5,
+655.5
+],
+"anchor": [
+0,
+0
+],
+"parent": "CardC",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "CardCLockDim",
+"rect": [
+440,
+186,
+1229,
+650
+],
+"fill": [
+4,
+10,
+26,
+0.55
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+39,
+39,
+39,
+39
+],
+"parent": "CardCLock",
+"anchor": null
+},
+{
+"type": "img",
+"name": "CardCLockIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+808.5245901639345,
+347.39344262295083,
+857.1803278688525,
+404.73770491803276
+],
+"tint": [
+240,
+244,
+252,
+1.0
+],
+"parent": "CardCLock",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "CardCLockText",
+"s": "준비 중인 챕터예요",
+"weight": "Bold",
+"px": 27.0,
+"color": [
+226,
+232,
+242,
+1.0
+],
+"pos": [
+834.5,
+410.5
+],
+"align": "C",
+"lh": 40,
+"adv": 211.0,
+"parent": "CardCLock",
+"shadow": [
+0,
+2,
+0.5
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "CardCFrame",
+"tex": "T_UI_CardFrame_Gold",
+"rect": [
+433.62916666666666,
+178.62916666666666,
+1235.6666666666667,
+656.7166666666667
+],
+"tint": null,
+"parent": "CardC",
+"anchor": null,
+"tex_px": [
+921,
+549
+]
+},
+{
+"type": "text",
+"name": "CardCNum",
+"s": "챕터 1",
+"weight": "Bold",
+"px": 27.5,
+"color": [
+240,
+206,
+35,
+1.0
+],
+"pos": [
+471.0,
+538
+],
+"align": "L",
+"lh": 40,
+"adv": 73.0625,
+"parent": "CardC",
+"shadow": [
+0,
+2,
+0.55
+],
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "CardCName",
+"s": "폐기 레일",
+"weight": "Bold",
+"px": 42.0,
+"color": [
+244,
+245,
+246,
+1.0
+],
+"pos": [
+471.0,
+572
+],
+"align": "L",
+"lh": 62,
+"adv": 241.375,
+"parent": "CardC",
+"shadow": [
+0,
+2,
+0.55
+],
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "CardCNameLockedG",
+"rect": [
+434.5,
+179.5,
+1234.5,
+655.5
+],
+"anchor": [
+0,
+0
+],
+"parent": "CardC",
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "text",
+"name": "CardCNameLocked",
+"s": "곧 열려요",
+"weight": "Bold",
+"px": 42.0,
+"color": [
+200,
+208,
+222,
+1.0
+],
+"pos": [
+471.0,
+572
+],
+"align": "L",
+"lh": 62,
+"adv": 164.09375,
+"parent": "CardCNameLockedG",
+"shadow": [
+0,
+2,
+0.55
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_Prev",
+"rect": [
+338,
+388,
+396,
+447
+],
+"style": "none",
+"rad": 29,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": null,
+"anchor": [
+0.5,
+0.5
+]
+},
+{
+"type": "img",
+"name": "PrevIcon",
+"tex": "T_UI_Icon_ChevronL",
+"rect": [
+355.35,
+399.35,
+378.45,
+435.65
+],
+"tint": null,
+"parent": "Btn_Prev",
+"anchor": null,
+"tex_px": [
+28,
+44
+]
+},
+{
+"type": "button",
+"name": "Btn_Next",
+"rect": [
+1275,
+388,
+1333,
+447
+],
+"style": "none",
+"rad": 29,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": null,
+"anchor": [
+0.5,
+0.5
+]
+},
+{
+"type": "img",
+"name": "NextIcon",
+"tex": "T_UI_Icon_ChevronR",
+"rect": [
+1291.6,
+399.4,
+1315.6,
+435.4
+],
+"tint": null,
+"parent": "Btn_Next",
+"anchor": null,
+"tex_px": [
+30,
+45
+]
+},
+{
+"type": "button",
+"name": "Btn_Play",
+"rect": [
+619,
+714,
+1051,
+798
+],
+"style": "orange",
+"rad": 30,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": null,
+"anchor": [
+0.5,
+0.5
+]
+},
+{
+"type": "img",
+"name": "PlayIcon",
+"tex": "T_UI_Icon_Play",
+"rect": [
+723.36,
+737.02,
+755.7,
+773.98
+],
+"tint": [
+42,
+26,
+8,
+1.0
+],
+"parent": "Btn_Play",
+"anchor": null,
+"tex_px": [
+49,
+56
+]
+},
+{
+"type": "text",
+"name": "PlayText",
+"s": "플레이하기",
+"weight": "Black",
+"px": 34.5,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+777.0,
+728
+],
+"align": "L",
+"lh": 51,
+"adv": 158.671875,
+"parent": "Btn_Play",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "LockedNote",
+"rect": [
+619,
+714,
+1051,
+798
+],
+"anchor": [
+0.5,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": false,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "LockedNoteBg",
+"rect": [
+619,
+714,
+1051,
+798
+],
+"fill": [
+54,
+62,
+78,
+0.96
+],
+"outline": [
+106,
+116,
+134,
+1.0
+],
+"ow": 1.5,
+"radii": [
+30,
+30,
+30,
+30
+],
+"parent": "LockedNote",
+"anchor": null
+},
+{
+"type": "img",
+"name": "LockedNoteIcon",
+"tex": "T_UI_Icon_Lock",
+"rect": [
+719.7704918032787,
+736.327868852459,
+750.983606557377,
+773.1147540983607
+],
+"tint": [
+196,
+202,
+214,
+1.0
+],
+"parent": "LockedNote",
+"anchor": null,
+"tex_px": [
+112,
+132
+]
+},
+{
+"type": "text",
+"name": "LockedNoteText",
+"s": "잠긴 챕터",
+"weight": "Black",
+"px": 34.5,
+"color": [
+196,
+202,
+214,
+1.0
+],
+"pos": [
+777.0,
+728
+],
+"align": "L",
+"lh": 51,
+"adv": 134.84375,
+"parent": "LockedNote",
+"shadow": null,
+"anchor": null,
+"var": false
+}
+],
+"tex_sizes": {
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_CardFrame_Gold": [
+921,
+549
+],
+"T_UI_CardFrame_White": [
+811,
+483
+],
+"T_UI_CardShade": [
+906,
+533
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Chapter1_v2": [
+752,
+328
+],
+"T_UI_ChapterCard1": [
+906,
+533
+],
+"T_UI_ChapterCard2": [
+906,
+533
+],
+"T_UI_ChapterCard3": [
+906,
+533
+],
+"T_UI_ChapterSelect_Bg": [
+1920,
+1080
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_CheckW": [
+104,
+88
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_D": [
+54,
+34
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Lock": [
+112,
+132
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_Locker_M": [
+128,
+128
+],
+"T_UI_Icon_Locker_O": [
+128,
+128
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Icon_TurnL": [
+96,
+96
+],
+"T_UI_Icon_TurnR": [
+96,
+96
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+],
+"T_UI_TrainCard": [
+752,
+328
+]
+}
+}

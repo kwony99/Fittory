@@ -1,0 +1,60 @@
+{
+ "screen": [
+  1920,
+  1080
+ ],
+ "k": 1.5,
+ "face": [
+  616,
+  112
+ ],
+ "margin": 18,
+ "radius": 28,
+ "items": {
+  "StartButton": {
+   "normal": "T_TitleV_Start_Normal",
+   "pressed": "T_TitleV_Start_Pressed",
+   "size": [
+    652,
+    148
+   ],
+   "x": 0,
+   "y": 674.0
+  },
+  "ExitButton": {
+   "normal": "T_TitleV_Exit_Normal",
+   "pressed": "T_TitleV_Exit_Pressed",
+   "size": [
+    652,
+    148
+   ],
+   "x": 0,
+   "y": 822.0
+  },
+  "VideoFirst": {
+   "tex": "T_TitleV_VideoFirst",
+   "size": [
+    1920,
+    1080
+   ]
+  }
+ },
+ "text": {
+  "T_TitleV_Start_Normal": {
+   "font_size_1080p": 54.0,
+   "weight": "Bold"
+  },
+  "T_TitleV_Start_Pressed": {
+   "font_size_1080p": 54.0,
+   "weight": "Bold"
+  },
+  "T_TitleV_Exit_Normal": {
+   "font_size_1080p": 49.3,
+   "weight": "Bold"
+  },
+  "T_TitleV_Exit_Pressed": {
+   "font_size_1080p": 49.3,
+   "weight": "Bold"
+  }
+ }
+}

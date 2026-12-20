@@ -1,0 +1,2203 @@
+{
+"name": "WBP_RewardPopup",
+"src": "n10_reward.png",
+"els": [
+{
+"type": "blur",
+"name": "Blur",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"strength": 12,
+"parent": null
+},
+{
+"type": "box",
+"name": "Dim",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"fill": [
+6,
+14,
+28,
+0.38
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": null,
+"anchor": null,
+"block": true
+},
+{
+"type": "group",
+"name": "Panel",
+"rect": [
+150,
+131,
+1522,
+804
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "nine",
+"name": "PanelBg",
+"tex": "T_UI_SetupPanel9",
+"rect": [
+150,
+131,
+1522,
+804
+],
+"rad": 27.87,
+"parent": "Panel",
+"tint": null,
+"anchor": null
+},
+{
+"type": "box",
+"name": "PanelRim",
+"rect": [
+150,
+131,
+1522,
+804
+],
+"fill": [
+0,
+0,
+0,
+0.0
+],
+"outline": [
+56,
+88,
+118,
+1.0
+],
+"ow": 2.2,
+"radii": [
+24,
+24,
+24,
+24
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "HeadIcon",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+206.0,
+168.0,
+260.0,
+220.0
+],
+"tint": [
+255,
+168,
+38,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "text",
+"name": "HeadText",
+"s": "훈련 보상",
+"weight": "Black",
+"px": 50.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+295.0,
+154
+],
+"align": "L",
+"lh": 74,
+"adv": 197.375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_X",
+"rect": [
+1418,
+159,
+1486,
+227
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "XIcon",
+"tex": "T_UI_Rec_Close",
+"rect": [
+1436.0,
+177.0,
+1468.0,
+209.0
+],
+"tint": null,
+"parent": "Btn_X",
+"anchor": null,
+"tex_px": [
+37,
+37
+]
+},
+{
+"type": "box",
+"name": "Card0Bg",
+"rect": [
+181,
+246,
+820,
+556
+],
+"fill": [
+31,
+55,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+20,
+20,
+20,
+20
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card0Pic",
+"tex": "T_UI_RwdBlur_Cook",
+"rect": [
+194.0,
+251.0,
+494.0,
+551.0
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"var": true,
+"tex_px": [
+384,
+384
+]
+},
+{
+"type": "text",
+"name": "Card0Title",
+"s": "3일차 보상",
+"weight": "Bold",
+"px": 38.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+629.9296875,
+338.5
+],
+"align": "C",
+"lh": 56,
+"adv": 170.859375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "img",
+"name": "Card0Lock",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+610.7609756097561,
+414.8,
+649.2390243902439,
+461.2
+],
+"tint": [
+150,
+170,
+190,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "text",
+"name": "Card0Got",
+"s": "획득 완료",
+"weight": "Bold",
+"px": 28.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+630.2109375,
+416.0
+],
+"align": "C",
+"lh": 42,
+"adv": 109.421875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "box",
+"name": "Card1Bg",
+"rect": [
+852,
+246,
+1491,
+556
+],
+"fill": [
+31,
+55,
+76,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+20,
+20,
+20,
+20
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Card1Pic",
+"tex": "T_UI_RwdBlur_Sailor",
+"rect": [
+865.0,
+251.0,
+1165.0,
+551.0
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"var": true,
+"tex_px": [
+384,
+384
+]
+},
+{
+"type": "text",
+"name": "Card1Title",
+"s": "7일차 보상",
+"weight": "Bold",
+"px": 38.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1300.9296875,
+338.5
+],
+"align": "C",
+"lh": 56,
+"adv": 170.859375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "img",
+"name": "Card1Lock",
+"tex": "T_UI_Icon_Lock2",
+"rect": [
+1281.760975609756,
+414.8,
+1320.239024390244,
+461.2
+],
+"tint": [
+150,
+170,
+190,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true,
+"tex_px": [
+102,
+123
+]
+},
+{
+"type": "text",
+"name": "Card1Got",
+"s": "획득 완료",
+"weight": "Bold",
+"px": 28.0,
+"color": [
+255,
+168,
+38,
+1.0
+],
+"pos": [
+1301.2109375,
+416.0
+],
+"align": "C",
+"lh": 42,
+"adv": 109.421875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true,
+"vis": false
+},
+{
+"type": "box",
+"name": "Line0Off",
+"rect": [
+272.0,
+656.0,
+460.0,
+660.0
+],
+"fill": [
+62,
+87,
+111,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Line0On",
+"rect": [
+272.0,
+654.0,
+460.0,
+662.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Line1Off",
+"rect": [
+460.0,
+656.0,
+648.0,
+660.0
+],
+"fill": [
+62,
+87,
+111,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Line1On",
+"rect": [
+460.0,
+654.0,
+648.0,
+662.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Line2Off",
+"rect": [
+648.0,
+656.0,
+836.0,
+660.0
+],
+"fill": [
+62,
+87,
+111,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Line2On",
+"rect": [
+648.0,
+654.0,
+836.0,
+662.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Line3Off",
+"rect": [
+836.0,
+656.0,
+1024.0,
+660.0
+],
+"fill": [
+62,
+87,
+111,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Line3On",
+"rect": [
+836.0,
+654.0,
+1024.0,
+662.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Line4Off",
+"rect": [
+1024.0,
+656.0,
+1212.0,
+660.0
+],
+"fill": [
+62,
+87,
+111,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Line4On",
+"rect": [
+1024.0,
+654.0,
+1212.0,
+662.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Line5Off",
+"rect": [
+1212.0,
+656.0,
+1400.0,
+660.0
+],
+"fill": [
+62,
+87,
+111,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Line5On",
+"rect": [
+1212.0,
+654.0,
+1400.0,
+662.0
+],
+"fill": [
+255,
+168,
+38,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Small0",
+"rect": [
+254.0,
+640.0,
+290.0,
+676.0
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Big0",
+"rect": [
+227.5,
+613.5,
+316.5,
+702.5
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+44.5,
+44.5,
+44.5,
+44.5
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "img",
+"name": "GiftO0",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+250.2695652173913,
+637.0,
+293.7304347826087,
+679.0
+],
+"tint": [
+255,
+168,
+38,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "GiftG0",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+250.2695652173913,
+637.0,
+293.7304347826087,
+679.0
+],
+"tint": [
+112,
+140,
+166,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "Stamp0",
+"tex": "T_UI_Rwd_Stamp",
+"rect": [
+224.5,
+610.5,
+319.5,
+705.5
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true,
+"tex_px": [
+110,
+110
+]
+},
+{
+"type": "text",
+"name": "Label0",
+"s": "1일",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+272.125,
+708.5
+],
+"align": "C",
+"lh": 37,
+"adv": 37.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Small1",
+"rect": [
+442.0,
+640.0,
+478.0,
+676.0
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Big1",
+"rect": [
+415.5,
+613.5,
+504.5,
+702.5
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+44.5,
+44.5,
+44.5,
+44.5
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "img",
+"name": "GiftO1",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+438.2695652173913,
+637.0,
+481.7304347826087,
+679.0
+],
+"tint": [
+255,
+168,
+38,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "GiftG1",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+438.2695652173913,
+637.0,
+481.7304347826087,
+679.0
+],
+"tint": [
+112,
+140,
+166,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "Stamp1",
+"tex": "T_UI_Rwd_Stamp",
+"rect": [
+412.5,
+610.5,
+507.5,
+705.5
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true,
+"tex_px": [
+110,
+110
+]
+},
+{
+"type": "text",
+"name": "Label1",
+"s": "2일",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+460.125,
+708.5
+],
+"align": "C",
+"lh": 37,
+"adv": 37.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Small2",
+"rect": [
+630.0,
+640.0,
+666.0,
+676.0
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Big2",
+"rect": [
+603.5,
+613.5,
+692.5,
+702.5
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+44.5,
+44.5,
+44.5,
+44.5
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "img",
+"name": "GiftO2",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+626.2695652173913,
+637.0,
+669.7304347826087,
+679.0
+],
+"tint": [
+255,
+168,
+38,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "GiftG2",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+626.2695652173913,
+637.0,
+669.7304347826087,
+679.0
+],
+"tint": [
+112,
+140,
+166,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "Stamp2",
+"tex": "T_UI_Rwd_Stamp",
+"rect": [
+600.5,
+610.5,
+695.5,
+705.5
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+110,
+110
+]
+},
+{
+"type": "text",
+"name": "Label2",
+"s": "3일",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+648.125,
+708.5
+],
+"align": "C",
+"lh": 37,
+"adv": 37.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Small3",
+"rect": [
+818.0,
+640.0,
+854.0,
+676.0
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Big3",
+"rect": [
+791.5,
+613.5,
+880.5,
+702.5
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+44.5,
+44.5,
+44.5,
+44.5
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "img",
+"name": "GiftO3",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+814.2695652173913,
+637.0,
+857.7304347826087,
+679.0
+],
+"tint": [
+255,
+168,
+38,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "GiftG3",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+814.2695652173913,
+637.0,
+857.7304347826087,
+679.0
+],
+"tint": [
+112,
+140,
+166,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "Stamp3",
+"tex": "T_UI_Rwd_Stamp",
+"rect": [
+788.5,
+610.5,
+883.5,
+705.5
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+110,
+110
+]
+},
+{
+"type": "text",
+"name": "Label3",
+"s": "4일",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+836.125,
+708.5
+],
+"align": "C",
+"lh": 37,
+"adv": 37.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Small4",
+"rect": [
+1006.0,
+640.0,
+1042.0,
+676.0
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Big4",
+"rect": [
+979.5,
+613.5,
+1068.5,
+702.5
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+44.5,
+44.5,
+44.5,
+44.5
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "img",
+"name": "GiftO4",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+1002.2695652173913,
+637.0,
+1045.7304347826087,
+679.0
+],
+"tint": [
+255,
+168,
+38,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "GiftG4",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+1002.2695652173913,
+637.0,
+1045.7304347826087,
+679.0
+],
+"tint": [
+112,
+140,
+166,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "Stamp4",
+"tex": "T_UI_Rwd_Stamp",
+"rect": [
+976.5,
+610.5,
+1071.5,
+705.5
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+110,
+110
+]
+},
+{
+"type": "text",
+"name": "Label4",
+"s": "5일",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1024.125,
+708.5
+],
+"align": "C",
+"lh": 37,
+"adv": 37.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Small5",
+"rect": [
+1194.0,
+640.0,
+1230.0,
+676.0
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "box",
+"name": "Big5",
+"rect": [
+1167.5,
+613.5,
+1256.5,
+702.5
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+44.5,
+44.5,
+44.5,
+44.5
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "img",
+"name": "GiftO5",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+1190.2695652173913,
+637.0,
+1233.7304347826087,
+679.0
+],
+"tint": [
+255,
+168,
+38,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "GiftG5",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+1190.2695652173913,
+637.0,
+1233.7304347826087,
+679.0
+],
+"tint": [
+112,
+140,
+166,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "Stamp5",
+"tex": "T_UI_Rwd_Stamp",
+"rect": [
+1164.5,
+610.5,
+1259.5,
+705.5
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+110,
+110
+]
+},
+{
+"type": "text",
+"name": "Label5",
+"s": "6일",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1212.125,
+708.5
+],
+"align": "C",
+"lh": 37,
+"adv": 37.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "Small6",
+"rect": [
+1382.0,
+640.0,
+1418.0,
+676.0
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true
+},
+{
+"type": "box",
+"name": "Big6",
+"rect": [
+1355.5,
+613.5,
+1444.5,
+702.5
+],
+"fill": [
+11,
+34,
+63,
+1.0
+],
+"outline": [
+96,
+124,
+150,
+1.0
+],
+"ow": 3.0,
+"radii": [
+44.5,
+44.5,
+44.5,
+44.5
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true
+},
+{
+"type": "img",
+"name": "GiftO6",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+1378.2695652173913,
+637.0,
+1421.7304347826087,
+679.0
+],
+"tint": [
+255,
+168,
+38,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "GiftG6",
+"tex": "T_UI_Rwd_GiftW",
+"rect": [
+1378.2695652173913,
+637.0,
+1421.7304347826087,
+679.0
+],
+"tint": [
+112,
+140,
+166,
+1.0
+],
+"parent": "Panel",
+"anchor": null,
+"vis": true,
+"var": true,
+"tex_px": [
+119,
+115
+]
+},
+{
+"type": "img",
+"name": "Stamp6",
+"tex": "T_UI_Rwd_Stamp",
+"rect": [
+1352.5,
+610.5,
+1447.5,
+705.5
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"vis": false,
+"var": true,
+"tex_px": [
+110,
+110
+]
+},
+{
+"type": "text",
+"name": "Label6",
+"s": "7일",
+"weight": "Medium",
+"px": 25.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1400.125,
+708.5
+],
+"align": "C",
+"lh": 37,
+"adv": 37.25,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+}
+],
+"tex_sizes": {
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Done_Check": [
+106,
+103
+],
+"T_UI_Done_Clock": [
+92,
+92
+],
+"T_UI_Done_Flame": [
+87,
+109
+],
+"T_UI_Done_HomeDark": [
+77,
+70
+],
+"T_UI_ExSq_JumpSquat": [
+128,
+128
+],
+"T_UI_ExSq_Lunge": [
+128,
+128
+],
+"T_UI_ExSq_Oblique": [
+128,
+128
+],
+"T_UI_ExSq_Squat": [
+128,
+128
+],
+"T_UI_ExSq_WideSquat": [
+128,
+128
+],
+"T_UI_Ex_JumpSquat": [
+92,
+99
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Camera_O": [
+88,
+70
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_CheckG": [
+53,
+42
+],
+"T_UI_Icon_ChevDown": [
+44,
+26
+],
+"T_UI_Icon_ChevUp": [
+44,
+26
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Home_O": [
+116,
+105
+],
+"T_UI_Icon_Lock2": [
+102,
+123
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Icon_Warn": [
+80,
+80
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_PanelShadow": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Rec_Close": [
+37,
+37
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_RwdBlur_Cook": [
+384,
+384
+],
+"T_UI_RwdBlur_Explorer": [
+384,
+384
+],
+"T_UI_RwdBlur_Police": [
+384,
+384
+],
+"T_UI_RwdBlur_Sailor": [
+384,
+384
+],
+"T_UI_RwdBlur_Winter": [
+384,
+384
+],
+"T_UI_RwdCard_Cook": [
+384,
+384
+],
+"T_UI_RwdCard_Explorer": [
+384,
+384
+],
+"T_UI_RwdCard_Police": [
+384,
+384
+],
+"T_UI_RwdCard_Sailor": [
+384,
+384
+],
+"T_UI_RwdCard_Winter": [
+384,
+384
+],
+"T_UI_Rwd_GiftW": [
+119,
+115
+],
+"T_UI_Rwd_Stamp": [
+110,
+110
+],
+"T_UI_SetupPanel9": [
+128,
+128
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+]
+}
+}

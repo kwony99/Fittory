@@ -1,0 +1,6 @@
+REHAB24-6, DOI 10.5281/zenodo.13305826, version v1 (2024-08-28).
+Creators: Andrej Cernek, Jan Sedmidubsky, Petra Budikova and collaborators.
+Original record: https://zenodo.org/records/13305826
+Record API license: CC-BY-NC-4.0. Description restricts use to academic / non-profit non-commercial research.
+Cite: Cernek, Sedmidubsky, Budikova. REHAB24-6: Physical Therapy Dataset for Analyzing Pose Estimation Methods. SISAP 2024.
+Original files retained; local MediaPipe extraction and quality models are derived research artifacts.

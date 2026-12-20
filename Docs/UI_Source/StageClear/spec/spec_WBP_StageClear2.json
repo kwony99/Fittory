@@ -1,0 +1,936 @@
+{
+"name": "WBP_StageClear2",
+"src": "report_mockup.jpg",
+"els": [
+{
+"type": "group",
+"name": "Panel",
+"rect": [
+776,
+44,
+1580,
+857
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false,
+"var": true
+},
+{
+"type": "box",
+"name": "PanelBg",
+"rect": [
+776,
+44,
+1580,
+857
+],
+"fill": [
+7,
+31,
+50,
+0.98
+],
+"outline": [
+60,
+78,
+98,
+1.0
+],
+"ow": 1.8,
+"radii": [
+22,
+22,
+22,
+22
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Title",
+"tex": "T_UI_Report_Title",
+"rect": [
+864.0,
+72.0,
+1491.0,
+186.0
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+720,
+131
+]
+},
+{
+"type": "box",
+"name": "ReportLineL",
+"rect": [
+820,
+204,
+1072,
+206.5
+],
+"fill": [
+104,
+132,
+153,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "box",
+"name": "ReportLineR",
+"rect": [
+1283,
+204,
+1539,
+206.5
+],
+"fill": [
+104,
+132,
+153,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "ReportLabel",
+"s": "동작 리포트",
+"weight": "Bold",
+"px": 34.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1177.75,
+177.5
+],
+"align": "C",
+"lh": 51,
+"adv": 166.5,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Card0",
+"rect": [
+803,
+250,
+1043,
+513
+],
+"fill": [
+19,
+52,
+78,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card0Name",
+"s": "스쿼트",
+"weight": "Bold",
+"px": 28.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+922.828125,
+259.0
+],
+"align": "C",
+"lh": 43,
+"adv": 78.65625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "SquatText",
+"s": "0회",
+"weight": "Black",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+922.8203125,
+299.0
+],
+"align": "C",
+"lh": 45,
+"adv": 46.640625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "img",
+"name": "Ring0",
+"tex": "T_UI_Report_RingBase",
+"rect": [
+851.0,
+351.0,
+994.0,
+494.0
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+164,
+164
+],
+"var": true
+},
+{
+"type": "text",
+"name": "Ring0Pct",
+"s": "—",
+"weight": "Black",
+"px": 33.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+922.328125,
+383.5
+],
+"align": "C",
+"lh": 49,
+"adv": 30.65625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Ring0Cap",
+"s": "자세 점수",
+"weight": "Medium",
+"px": 15.0,
+"color": [
+150,
+175,
+205,
+1.0
+],
+"pos": [
+922.28125,
+436.5
+],
+"align": "C",
+"lh": 23,
+"adv": 58.5625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Card1",
+"rect": [
+1058,
+250,
+1298,
+513
+],
+"fill": [
+19,
+52,
+78,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card1Name",
+"s": "오블리크",
+"weight": "Bold",
+"px": 28.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1177.9375,
+259.0
+],
+"align": "C",
+"lh": 43,
+"adv": 104.875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "StretchText",
+"s": "0회",
+"weight": "Black",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1177.8203125,
+299.0
+],
+"align": "C",
+"lh": 45,
+"adv": 46.640625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "img",
+"name": "Ring1",
+"tex": "T_UI_Report_RingBase",
+"rect": [
+1106.5,
+351.0,
+1249.5,
+494.0
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+164,
+164
+],
+"var": true
+},
+{
+"type": "text",
+"name": "Ring1Pct",
+"s": "—",
+"weight": "Black",
+"px": 33.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1177.828125,
+383.5
+],
+"align": "C",
+"lh": 49,
+"adv": 30.65625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Ring1Cap",
+"s": "자세 점수",
+"weight": "Medium",
+"px": 15.0,
+"color": [
+150,
+175,
+205,
+1.0
+],
+"pos": [
+1177.78125,
+436.5
+],
+"align": "C",
+"lh": 23,
+"adv": 58.5625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Card2",
+"rect": [
+1314,
+250,
+1554,
+513
+],
+"fill": [
+19,
+52,
+78,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Card2Name",
+"s": "점프 스쿼트",
+"weight": "Bold",
+"px": 28.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1433.78125,
+259.0
+],
+"align": "C",
+"lh": 43,
+"adv": 137.5625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "JumpText",
+"s": "0회",
+"weight": "Black",
+"px": 30.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1433.8203125,
+299.0
+],
+"align": "C",
+"lh": 45,
+"adv": 46.640625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "img",
+"name": "Ring2",
+"tex": "T_UI_Report_RingBase",
+"rect": [
+1361.5,
+351.0,
+1504.5,
+494.0
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+164,
+164
+],
+"var": true
+},
+{
+"type": "text",
+"name": "Ring2Pct",
+"s": "—",
+"weight": "Black",
+"px": 33.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1432.828125,
+383.5
+],
+"align": "C",
+"lh": 49,
+"adv": 30.65625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Ring2Cap",
+"s": "성공률",
+"weight": "Medium",
+"px": 15.0,
+"color": [
+150,
+175,
+205,
+1.0
+],
+"pos": [
+1432.6953125,
+436.5
+],
+"align": "C",
+"lh": 23,
+"adv": 41.390625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "RecBox",
+"rect": [
+803,
+542,
+1204,
+701
+],
+"fill": [
+19,
+52,
+78,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "RecLabel",
+"s": "훈련소 추천",
+"weight": "Bold",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+841.0,
+558.5
+],
+"align": "L",
+"lh": 40,
+"adv": 132.734375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "RecTitle",
+"s": "고르게 잘했어요!",
+"weight": "Black",
+"px": 31.5,
+"color": [
+244,
+164,
+41,
+1.0
+],
+"pos": [
+841.0,
+594.5
+],
+"align": "L",
+"lh": 47,
+"adv": 222.609375,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "RecLine",
+"s": "훈련소에서 다른 운동도 해 봐요",
+"weight": "Medium",
+"px": 21.5,
+"color": [
+226,
+242,
+248,
+1.0
+],
+"pos": [
+841.0,
+642.0
+],
+"align": "L",
+"lh": 32,
+"adv": 276.53125,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "KcalBox",
+"rect": [
+1221,
+542,
+1554,
+701
+],
+"fill": [
+19,
+52,
+78,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+14,
+14,
+14,
+14
+],
+"parent": "Panel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "KcalIcon",
+"tex": "T_UI_Report_Flame",
+"rect": [
+1265.0,
+554.0,
+1314.0,
+608.0
+],
+"tint": null,
+"parent": "Panel",
+"anchor": null,
+"tex_px": [
+56,
+62
+]
+},
+{
+"type": "text",
+"name": "KcalLabel",
+"s": "예상 소모 칼로리",
+"weight": "Bold",
+"px": 26.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1323.0,
+560.0
+],
+"align": "L",
+"lh": 39,
+"adv": 182.65625,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "KcalText",
+"s": "0 kcal",
+"weight": "Black",
+"px": 50.0,
+"color": [
+249,
+162,
+28,
+1.0
+],
+"pos": [
+1387.0234375,
+610.0
+],
+"align": "C",
+"lh": 73,
+"adv": 145.046875,
+"parent": "Panel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "button",
+"name": "Btn_Train",
+"rect": [
+800,
+733,
+1106,
+820
+],
+"style": "tex3",
+"rad": 16,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Panel",
+"anchor": null,
+"tex9": "T_UI_Report_BtnO",
+"cap": 0.4482758620689655
+},
+{
+"type": "text",
+"name": "TrainText",
+"s": "훈련소 가기",
+"weight": "Black",
+"px": 33.5,
+"color": [
+31,
+15,
+3,
+1.0
+],
+"pos": [
+952.8671875,
+748.5
+],
+"align": "C",
+"lh": 49,
+"adv": 161.734375,
+"parent": "Btn_Train",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_Home",
+"rect": [
+1118,
+735,
+1328,
+817
+],
+"style": "box",
+"rad": 16,
+"fill": [
+19,
+52,
+78,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"parent": "Panel",
+"anchor": null,
+"hfill": [
+32,
+72,
+104,
+1.0
+],
+"houtline": [
+150,
+175,
+210,
+1.0
+],
+"how": 1.6,
+"pfill": [
+14,
+40,
+62,
+1.0
+]
+},
+{
+"type": "text",
+"name": "HomeText",
+"s": "홈으로",
+"weight": "Black",
+"px": 33.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1223.21875,
+749.0
+],
+"align": "C",
+"lh": 49,
+"adv": 92.4375,
+"parent": "Btn_Home",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_Retry",
+"rect": [
+1344,
+735,
+1554,
+817
+],
+"style": "box",
+"rad": 16,
+"fill": [
+19,
+52,
+78,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"parent": "Panel",
+"anchor": null,
+"hfill": [
+32,
+72,
+104,
+1.0
+],
+"houtline": [
+150,
+175,
+210,
+1.0
+],
+"how": 1.6,
+"pfill": [
+14,
+40,
+62,
+1.0
+]
+},
+{
+"type": "text",
+"name": "RetryText",
+"s": "다시 플레이",
+"weight": "Black",
+"px": 33.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1448.8671875,
+748.5
+],
+"align": "C",
+"lh": 49,
+"adv": 161.734375,
+"parent": "Btn_Retry",
+"shadow": null,
+"anchor": null,
+"var": false
+}
+]
+}

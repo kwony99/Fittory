@@ -1,0 +1,226 @@
+{
+ "T_UI_Gym_SetupBg": {
+  "size_px": [
+   1672,
+   941
+  ],
+  "note": "full-screen gym behind the setup panels (n04/n05 shared background, panel areas filled) - make_gym_setup_bg.py"
+ },
+ "T_UI_SetupPanel9": {
+  "size_px": [
+   128,
+   128
+  ],
+  "note": "panel 9-slice (gradient fill + outline), Box margin 0.25, rad 27.87 mockup px - make_setup_tex.py"
+ },
+ "T_UI_PanelShadow": {
+  "size_px": [
+   128,
+   128
+  ],
+  "note": "soft drop shadow under the panels, 9-slice like SetupPanel9 - make_setup_tex.py"
+ },
+ "T_UI_Ex_JumpSquat": {
+  "size_px": [
+   92,
+   99
+  ],
+  "note": "jump squat pictogram in the style of T_UI_Ex_Squat - make_jumpsquat_icon.py"
+ },
+ "T_UI_Icon_Camera_O": {
+  "size_px": [
+   88,
+   70
+  ],
+  "note": "orange camera, 내 자세 보기 header (training HUD) - make_hud_tex.py"
+ },
+ "T_UI_Icon_Home_O": {
+  "size_px": [
+   116,
+   105
+  ],
+  "note": "orange house, 일시정지 popup 홈 화면으로 - make_hud_tex.py"
+ },
+ "T_UI_Icon_ChevUp": {
+  "size_px": [
+   44,
+   26
+  ],
+  "note": "white chevron ^ (camera panel fold), tinted in UMG - make_hud_tex.py"
+ },
+ "T_UI_Icon_ChevDown": {
+  "size_px": [
+   44,
+   26
+  ],
+  "note": "white chevron v (camera panel unfold), tinted in UMG - make_hud_tex.py"
+ },
+ "T_UI_Icon_CheckG": {
+  "size_px": [
+   53,
+   42
+  ],
+  "note": "light green check, finished rows of 운동 순서 - make_hud_tex.py"
+ },
+ "T_UI_Icon_Warn": {
+  "size_px": [
+   80,
+   80
+  ],
+  "note": "amber disc with white !, orange 알림 - make_hud_tex.py"
+ },
+ "T_UI_ExSq_Squat": {
+  "size_px": [
+   128,
+   128
+  ],
+  "note": "squat pictogram centred in a 128 square (64 mockup px), 운동 순서 rows - make_hud_tex.py"
+ },
+ "T_UI_ExSq_JumpSquat": {
+  "size_px": [
+   128,
+   128
+  ],
+  "note": "jump squat pictogram in a 128 square - make_hud_tex.py"
+ },
+ "T_UI_ExSq_Lunge": {
+  "size_px": [
+   128,
+   128
+  ],
+  "note": "lunge pictogram in a 128 square - make_hud_tex.py"
+ },
+ "T_UI_ExSq_Oblique": {
+  "size_px": [
+   128,
+   128
+  ],
+  "note": "oblique pictogram in a 128 square - make_hud_tex.py"
+ },
+ "T_UI_ExSq_WideSquat": {
+  "size_px": [
+   128,
+   128
+  ],
+  "note": "wide squat pictogram in a 128 square - make_hud_tex.py"
+ },
+ "T_UI_Done_Check": {
+  "size_px": [
+   106,
+   103
+  ],
+  "note": "orange check circle of the 훈련 완료 title (n08 cut, colour to alpha: the check is the panel showing through) - make_done_tex.py"
+ },
+ "T_UI_Done_Flame": {
+  "size_px": [
+   87,
+   109
+  ],
+  "note": "orange flame before 예상 소모 칼로리 (n08 cut) - make_done_tex.py"
+ },
+ "T_UI_Done_Clock": {
+  "size_px": [
+   92,
+   92
+  ],
+  "note": "white clock before 총 운동 시간 (n08 cut) - make_done_tex.py"
+ },
+ "T_UI_Done_HomeDark": {
+  "size_px": [
+   77,
+   70
+  ],
+  "note": "dark house on the orange 홈 화면으로 button (n08 cut, darkness only) - make_done_tex.py"
+ },
+ "T_UI_Rec_Close": {
+  "size_px": [
+   37,
+   37
+  ],
+  "note": "white X of the 훈련 기록 / 훈련 보상 popups (n09 cut, colour to alpha) - make_record_tex.py"
+ },
+ "T_UI_Rwd_Stamp": {
+  "size_px": [
+   110,
+   110
+  ],
+  "note": "orange bunny stamp of a trained day (훈련 보상 track), cut from n10 day 1 inside its circle - make_reward_tex.py"
+ },
+ "T_UI_Rwd_GiftW": {
+  "size_px": [
+   119,
+   115
+  ],
+  "note": "white line gift of a reward day (훈련 보상 header + track; tinted orange / grey-blue), cut from n10 day 3 - make_reward_tex.py"
+ },
+ "T_UI_RwdCard_Cook": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Cook on a clear background (got reward card), from the locker render T_UI_Skin_Cook - make_reward_tex.py"
+ },
+ "T_UI_RwdBlur_Cook": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Cook blurred (locked reward card), from the locker render T_UI_Skin_Cook - make_reward_tex.py"
+ },
+ "T_UI_RwdCard_Explorer": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Explorer on a clear background (got reward card), from the locker render T_UI_Skin_Explorer - make_reward_tex.py"
+ },
+ "T_UI_RwdBlur_Explorer": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Explorer blurred (locked reward card), from the locker render T_UI_Skin_Explorer - make_reward_tex.py"
+ },
+ "T_UI_RwdCard_Police": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Police on a clear background (got reward card), from the locker render T_UI_Skin_Police - make_reward_tex.py"
+ },
+ "T_UI_RwdBlur_Police": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Police blurred (locked reward card), from the locker render T_UI_Skin_Police - make_reward_tex.py"
+ },
+ "T_UI_RwdCard_Sailor": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Sailor on a clear background (got reward card), from the locker render T_UI_Skin_Sailor - make_reward_tex.py"
+ },
+ "T_UI_RwdBlur_Sailor": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Sailor blurred (locked reward card), from the locker render T_UI_Skin_Sailor - make_reward_tex.py"
+ },
+ "T_UI_RwdCard_Winter": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Winter on a clear background (got reward card), from the locker render T_UI_Skin_Winter - make_reward_tex.py"
+ },
+ "T_UI_RwdBlur_Winter": {
+  "size_px": [
+   384,
+   384
+  ],
+  "note": "costume Winter blurred (locked reward card), from the locker render T_UI_Skin_Winter - make_reward_tex.py"
+ }
+}

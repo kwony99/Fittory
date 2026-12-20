@@ -1,0 +1,509 @@
+{
+"name": "WBP_Settings",
+"src": "settings_mockup.png",
+"els": [
+{
+"type": "img",
+"name": "Bg",
+"tex": "T_UI_Set_Bg",
+"rect": [
+0.0,
+0.0,
+1672.0,
+941.0
+],
+"tint": null,
+"parent": null,
+"anchor": null,
+"tex_px": [
+1920,
+1080
+],
+"stretch_xy": true,
+"block": true
+},
+{
+"type": "button",
+"name": "Btn_Back",
+"rect": [
+36,
+28,
+214,
+88
+],
+"style": "none",
+"rad": 14,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": null,
+"anchor": null
+},
+{
+"type": "img",
+"name": "BackIcon",
+"tex": "T_UI_Set_Back",
+"rect": [
+43.8,
+36.8,
+74.2,
+79.2
+],
+"tint": null,
+"parent": "Btn_Back",
+"anchor": null,
+"tex_px": [
+35,
+48
+]
+},
+{
+"type": "box",
+"name": "BackDiv",
+"rect": [
+97.5,
+41,
+99.5,
+75
+],
+"fill": [
+255,
+255,
+255,
+0.9
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Btn_Back",
+"anchor": null
+},
+{
+"type": "text",
+"name": "TitleText",
+"s": "설정",
+"weight": "Bold",
+"px": 35.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+128.0,
+30.0
+],
+"align": "L",
+"lh": 52,
+"adv": 64.40625,
+"parent": "Btn_Back",
+"shadow": [
+0,
+2,
+0.35
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "SoundIcon",
+"tex": "T_UI_Set_Speaker",
+"rect": [
+394.0,
+200.0,
+458.0,
+253.0
+],
+"tint": null,
+"parent": null,
+"anchor": null,
+"tex_px": [
+73,
+61
+]
+},
+{
+"type": "text",
+"name": "SoundTitle",
+"s": "사운드",
+"weight": "Bold",
+"px": 36.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+476.0,
+195.0
+],
+"align": "L",
+"lh": 54,
+"adv": 100.734375,
+"parent": null,
+"shadow": [
+0,
+2,
+0.35
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "BgmRow",
+"rect": [
+368,
+285.5,
+1304.5,
+386.5
+],
+"fill": [
+0,
+22,
+45,
+0.88
+],
+"outline": [
+135,
+155,
+190,
+1.0
+],
+"ow": 1.5,
+"radii": [
+16,
+16,
+16,
+16
+],
+"parent": null,
+"anchor": null
+},
+{
+"type": "text",
+"name": "BgmLabel",
+"s": "배경음",
+"weight": "Medium",
+"px": 31.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+418.0,
+308.0
+],
+"align": "L",
+"lh": 45,
+"adv": 85.546875,
+"parent": null,
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "slider",
+"name": "BgmSlider",
+"track": [
+656,
+324.5,
+1140,
+346.5
+],
+"value": 0.6,
+"knob_tex": "T_UI_Set_Knob",
+"knob_px": [
+52.25,
+52.25
+],
+"parent": null,
+"track_col": [
+80,
+117,
+155,
+1.0
+],
+"fill_tex": "T_UI_Set_Fill",
+"anchor": null
+},
+{
+"type": "text",
+"name": "BgmText",
+"s": "60%",
+"weight": "Medium",
+"px": 32.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1265.515625,
+307.5
+],
+"align": "R",
+"lh": 48,
+"adv": 66.515625,
+"parent": null,
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "SfxRow",
+"rect": [
+368,
+404.5,
+1304.5,
+502.5
+],
+"fill": [
+0,
+22,
+45,
+0.88
+],
+"outline": [
+135,
+155,
+190,
+1.0
+],
+"ow": 1.5,
+"radii": [
+16,
+16,
+16,
+16
+],
+"parent": null,
+"anchor": null
+},
+{
+"type": "text",
+"name": "SfxLabel",
+"s": "효과음",
+"weight": "Medium",
+"px": 31.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+418.0,
+426.0
+],
+"align": "L",
+"lh": 45,
+"adv": 85.546875,
+"parent": null,
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "slider",
+"name": "SfxSlider",
+"track": [
+656,
+442.0,
+1140,
+464.0
+],
+"value": 0.8,
+"knob_tex": "T_UI_Set_Knob",
+"knob_px": [
+52.25,
+52.25
+],
+"parent": null,
+"track_col": [
+80,
+117,
+155,
+1.0
+],
+"fill_tex": "T_UI_Set_Fill",
+"anchor": null
+},
+{
+"type": "text",
+"name": "SfxText",
+"s": "80%",
+"weight": "Medium",
+"px": 32.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1266.515625,
+425.5
+],
+"align": "R",
+"lh": 48,
+"adv": 66.515625,
+"parent": null,
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "img",
+"name": "SubIcon",
+"tex": "T_UI_Set_Chat",
+"rect": [
+394.0,
+565.0,
+457.0,
+618.0
+],
+"tint": null,
+"parent": null,
+"anchor": null,
+"tex_px": [
+72,
+61
+]
+},
+{
+"type": "text",
+"name": "SubTitle",
+"s": "자막",
+"weight": "Bold",
+"px": 36.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+475.0,
+556.5
+],
+"align": "L",
+"lh": 54,
+"adv": 67.15625,
+"parent": null,
+"shadow": [
+0,
+2,
+0.35
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "SubRow",
+"rect": [
+368,
+639.5,
+1304.5,
+736.5
+],
+"fill": [
+0,
+22,
+45,
+0.88
+],
+"outline": [
+135,
+155,
+190,
+1.0
+],
+"ow": 1.5,
+"radii": [
+16,
+16,
+16,
+16
+],
+"parent": null,
+"anchor": null
+},
+{
+"type": "text",
+"name": "SubLabel",
+"s": "버니 자막",
+"weight": "Medium",
+"px": 33.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+419.0,
+659.5
+],
+"align": "L",
+"lh": 49,
+"adv": 128.859375,
+"parent": null,
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "SubOnText",
+"s": "켜짐",
+"weight": "Medium",
+"px": 29.0,
+"color": [
+248,
+224,
+90,
+1.0
+],
+"pos": [
+1147.375,
+664.5
+],
+"align": "R",
+"lh": 43,
+"adv": 53.375,
+"parent": null,
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "toggle",
+"name": "SubToggle",
+"rect": [
+1169.775,
+658.775,
+1282.225,
+719.225
+],
+"on_tex": "T_UI_Set_ToggleOn",
+"off_tex": "T_UI_Set_ToggleOff",
+"on": true,
+"parent": null,
+"anchor": null
+}
+]
+}

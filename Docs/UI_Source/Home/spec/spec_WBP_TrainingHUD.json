@@ -1,0 +1,1993 @@
+{
+"name": "WBP_TrainingHUD",
+"src": "m3_hud.png",
+"els": [
+{
+"type": "group",
+"name": "HudTitle",
+"rect": [
+38,
+8,
+400,
+72
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "img",
+"name": "HudLogo",
+"tex": "T_UI_Logo_Fittory",
+"rect": [
+38.2,
+9.0,
+245.8,
+70.1
+],
+"tint": null,
+"parent": "HudTitle",
+"anchor": null,
+"tex_px": [
+248,
+73
+]
+},
+{
+"type": "box",
+"name": "HudTitleDivider",
+"rect": [
+262,
+22,
+263.5,
+56
+],
+"fill": [
+190,
+196,
+206,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "HudTitle",
+"anchor": null
+},
+{
+"type": "text",
+"name": "HudTitleText",
+"s": "훈련소",
+"weight": "Bold",
+"px": 35.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+286.0,
+11
+],
+"align": "L",
+"lh": 53,
+"adv": 97.96875,
+"parent": "HudTitle",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Progress",
+"rect": [
+525,
+11,
+1148,
+66
+],
+"anchor": [
+0.5,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "ProgressBg",
+"rect": [
+525,
+11,
+1148,
+66
+],
+"fill": [
+20,
+34,
+54,
+0.92
+],
+"outline": [
+150,
+160,
+178,
+1.0
+],
+"ow": 1.5,
+"radii": [
+27,
+27,
+27,
+27
+],
+"parent": "Progress",
+"anchor": null
+},
+{
+"type": "text",
+"name": "ProgressLabel",
+"s": "오늘의 훈련",
+"weight": "Bold",
+"px": 28.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+605.0,
+15
+],
+"align": "L",
+"lh": 43,
+"adv": 137.5625,
+"parent": "Progress",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "ProgressDivider",
+"rect": [
+765,
+28,
+766.5,
+50
+],
+"fill": [
+170,
+178,
+190,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Progress",
+"anchor": null
+},
+{
+"type": "text",
+"name": "ProgressCount",
+"s": "1 / 4",
+"weight": "Bold",
+"px": 24.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+791.0,
+16
+],
+"align": "L",
+"lh": 37,
+"adv": 49.515625,
+"parent": "Progress",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "button",
+"name": "ProgressSeg1",
+"rect": [
+868,
+29,
+920,
+48
+],
+"style": "orange",
+"rad": 9,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Progress",
+"anchor": null
+},
+{
+"type": "box",
+"name": "ProgressSeg2",
+"rect": [
+929,
+29,
+978,
+48
+],
+"fill": [
+103,
+110,
+124,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+9,
+9,
+9,
+9
+],
+"parent": "Progress",
+"anchor": null
+},
+{
+"type": "box",
+"name": "ProgressSeg3",
+"rect": [
+985,
+29,
+1034,
+48
+],
+"fill": [
+103,
+110,
+124,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+9,
+9,
+9,
+9
+],
+"parent": "Progress",
+"anchor": null
+},
+{
+"type": "box",
+"name": "ProgressSeg4",
+"rect": [
+1043,
+29,
+1093,
+48
+],
+"fill": [
+103,
+110,
+124,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+9,
+9,
+9,
+9
+],
+"parent": "Progress",
+"anchor": null
+},
+{
+"type": "group",
+"name": "TopRight",
+"rect": [
+1436,
+11,
+1642,
+174
+],
+"anchor": [
+1,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "button",
+"name": "Btn_Pause",
+"rect": [
+1445,
+11,
+1642,
+69
+],
+"style": "box",
+"rad": 22,
+"fill": [
+24,
+38,
+58,
+0.92
+],
+"outline": [
+150,
+160,
+178,
+1.0
+],
+"ow": 1.5,
+"parent": "TopRight",
+"anchor": null
+},
+{
+"type": "img",
+"name": "PauseIcon",
+"tex": "T_UI_Icon_Pause",
+"rect": [
+1470.0,
+23.0,
+1499.6083333333333,
+56.09166666666667
+],
+"tint": null,
+"parent": "Btn_Pause",
+"anchor": null,
+"tex_px": [
+34,
+38
+]
+},
+{
+"type": "text",
+"name": "PauseText",
+"s": "일시정지",
+"weight": "Bold",
+"px": 24.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1524.0,
+20
+],
+"align": "L",
+"lh": 37,
+"adv": 90.1875,
+"parent": "Btn_Pause",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "button",
+"name": "Btn_Gift",
+"rect": [
+1436,
+89,
+1524,
+173
+],
+"style": "box",
+"rad": 16,
+"fill": [
+22,
+35,
+52,
+0.92
+],
+"outline": [
+176,
+184,
+196,
+1.0
+],
+"ow": 2.0,
+"parent": "TopRight",
+"anchor": null
+},
+{
+"type": "img",
+"name": "GiftIcon",
+"tex": "T_UI_Icon_Gift_O",
+"rect": [
+1455.0,
+103.0,
+1508.1208333333334,
+159.60416666666666
+],
+"tint": null,
+"parent": "Btn_Gift",
+"anchor": null,
+"tex_px": [
+61,
+65
+]
+},
+{
+"type": "button",
+"name": "Btn_Calendar",
+"rect": [
+1549,
+89,
+1636,
+173
+],
+"style": "box",
+"rad": 16,
+"fill": [
+22,
+35,
+52,
+0.92
+],
+"outline": [
+176,
+184,
+196,
+1.0
+],
+"ow": 2.0,
+"parent": "TopRight",
+"anchor": null
+},
+{
+"type": "img",
+"name": "CalendarIcon",
+"tex": "T_UI_Icon_Calendar_O",
+"rect": [
+1565.0,
+101.0,
+1619.8625,
+160.21666666666667
+],
+"tint": null,
+"parent": "Btn_Calendar",
+"anchor": null,
+"tex_px": [
+63,
+68
+]
+},
+{
+"type": "group",
+"name": "Banner",
+"rect": [
+370,
+87,
+1301,
+195
+],
+"anchor": [
+0.5,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "BannerBg",
+"rect": [
+370,
+87,
+1301,
+195
+],
+"fill": [
+24,
+36,
+57,
+0.93
+],
+"outline": [
+150,
+160,
+178,
+1.0
+],
+"ow": 1.6,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Banner",
+"anchor": null
+},
+{
+"type": "img",
+"name": "BannerIcon",
+"tex": "T_UI_Ex_Squat",
+"rect": [
+454.0,
+100.0,
+526.2791666666667,
+186.2125
+],
+"tint": null,
+"parent": "Banner",
+"anchor": null,
+"tex_px": [
+83,
+99
+]
+},
+{
+"type": "box",
+"name": "BannerDivA",
+"rect": [
+554.5,
+110,
+556,
+172
+],
+"fill": [
+170,
+178,
+190,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Banner",
+"anchor": null
+},
+{
+"type": "text",
+"name": "BannerName",
+"s": "스쿼트",
+"weight": "Black",
+"px": 48.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+591.0,
+101
+],
+"align": "L",
+"lh": 71,
+"adv": 133.875,
+"parent": "Banner",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": true
+},
+{
+"type": "button",
+"name": "Pill_BannerBody",
+"rect": [
+757,
+115,
+876,
+170
+],
+"style": "orange",
+"rad": 27,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Banner",
+"anchor": null
+},
+{
+"type": "text",
+"name": "BannerBodyText",
+"s": "하체",
+"weight": "Black",
+"px": 33.0,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+816.359375,
+116.0
+],
+"align": "C",
+"lh": 49,
+"adv": 60.71875,
+"parent": "Pill_BannerBody",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "BannerDivB",
+"rect": [
+927,
+110,
+928.5,
+172
+],
+"fill": [
+170,
+178,
+190,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Banner",
+"anchor": null
+},
+{
+"type": "text",
+"name": "BannerCount",
+"s": "3",
+"weight": "Black",
+"px": 81.5,
+"color": [
+255,
+176,
+40,
+1.0
+],
+"pos": [
+1046.640625,
+75
+],
+"align": "R",
+"lh": 119,
+"adv": 49.640625,
+"parent": "Banner",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "BannerTarget",
+"s": "/ 15회",
+"weight": "Black",
+"px": 54.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1077.0,
+100
+],
+"align": "L",
+"lh": 80,
+"adv": 149.984375,
+"parent": "Banner",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "OrderPanel",
+"rect": [
+36,
+275,
+425,
+672
+],
+"anchor": [
+0,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "OrderPanelBg",
+"rect": [
+36,
+275,
+425,
+672
+],
+"fill": [
+25,
+37,
+58,
+0.93
+],
+"outline": [
+150,
+160,
+178,
+1.0
+],
+"ow": 1.5,
+"radii": [
+16,
+16,
+16,
+16
+],
+"parent": "OrderPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "OrderIcon",
+"tex": "T_UI_Icon_Clipboard",
+"rect": [
+72.0,
+288.0,
+112.0,
+331.0
+],
+"tint": null,
+"parent": "OrderPanel",
+"anchor": null,
+"tex_px": [
+60,
+64
+]
+},
+{
+"type": "text",
+"name": "OrderTitle",
+"s": "운동 순서",
+"weight": "Black",
+"px": 34.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+131.0,
+283
+],
+"align": "L",
+"lh": 51,
+"adv": 134.84375,
+"parent": "OrderPanel",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Order1",
+"rect": [
+51,
+347,
+412,
+417
+],
+"anchor": [
+0,
+0
+],
+"parent": "OrderPanel",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Order1Bg",
+"rect": [
+51,
+347,
+412,
+417
+],
+"fill": [
+86,
+62,
+35,
+1.0
+],
+"outline": [
+250,
+184,
+61,
+1.0
+],
+"ow": 2.6,
+"radii": [
+11,
+11,
+11,
+11
+],
+"parent": "Order1",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Order1Icon",
+"tex": "T_UI_Ex_Squat",
+"rect": [
+91.87878787878788,
+358.0,
+132.12121212121212,
+406.0
+],
+"tint": null,
+"parent": "Order1",
+"anchor": null,
+"tex_px": [
+83,
+99
+]
+},
+{
+"type": "text",
+"name": "Order1Name",
+"s": "스쿼트",
+"weight": "Bold",
+"px": 27.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+166.0,
+360.0
+],
+"align": "L",
+"lh": 40,
+"adv": 75.890625,
+"parent": "Order1",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Order1Count",
+"s": "15회",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+391.609375,
+360.5
+],
+"align": "R",
+"lh": 39,
+"adv": 54.609375,
+"parent": "Order1",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Order2",
+"rect": [
+51,
+428,
+412,
+494
+],
+"anchor": [
+0,
+0
+],
+"parent": "OrderPanel",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Order2Bg",
+"rect": [
+51,
+428,
+412,
+494
+],
+"fill": [
+21,
+32,
+49,
+1.0
+],
+"outline": [
+95,
+108,
+128,
+1.0
+],
+"ow": 1.4,
+"radii": [
+11,
+11,
+11,
+11
+],
+"parent": "Order2",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Order2Icon",
+"tex": "T_UI_Ex_Plank",
+"rect": [
+79.42307692307692,
+444.5,
+144.5769230769231,
+477.5
+],
+"tint": null,
+"parent": "Order2",
+"anchor": null,
+"tex_px": [
+154,
+78
+]
+},
+{
+"type": "text",
+"name": "Order2Name",
+"s": "플랭크",
+"weight": "Bold",
+"px": 28.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+166.0,
+438.5
+],
+"align": "L",
+"lh": 42,
+"adv": 77.296875,
+"parent": "Order2",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Order2Count",
+"s": "1분",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+392.265625,
+439.5
+],
+"align": "R",
+"lh": 39,
+"adv": 39.265625,
+"parent": "Order2",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Order3",
+"rect": [
+51,
+505,
+412,
+572
+],
+"anchor": [
+0,
+0
+],
+"parent": "OrderPanel",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Order3Bg",
+"rect": [
+51,
+505,
+412,
+572
+],
+"fill": [
+21,
+32,
+49,
+1.0
+],
+"outline": [
+95,
+108,
+128,
+1.0
+],
+"ow": 1.4,
+"radii": [
+11,
+11,
+11,
+11
+],
+"parent": "Order3",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Order3Icon",
+"tex": "T_UI_Ex_Lunge",
+"rect": [
+89.0,
+515.5,
+135.0,
+561.5
+],
+"tint": null,
+"parent": "Order3",
+"anchor": null,
+"tex_px": [
+87,
+87
+]
+},
+{
+"type": "text",
+"name": "Order3Name",
+"s": "런지",
+"weight": "Bold",
+"px": 27.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+166.0,
+516.5
+],
+"align": "L",
+"lh": 40,
+"adv": 49.6875,
+"parent": "Order3",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Order3Count",
+"s": "15회",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+391.609375,
+517.0
+],
+"align": "R",
+"lh": 39,
+"adv": 54.609375,
+"parent": "Order3",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Order4",
+"rect": [
+51,
+583,
+412,
+650
+],
+"anchor": [
+0,
+0
+],
+"parent": "OrderPanel",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Order4Bg",
+"rect": [
+51,
+583,
+412,
+650
+],
+"fill": [
+21,
+32,
+49,
+1.0
+],
+"outline": [
+95,
+108,
+128,
+1.0
+],
+"ow": 1.4,
+"radii": [
+11,
+11,
+11,
+11
+],
+"parent": "Order4",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Order4Icon",
+"tex": "T_UI_Ex_Oblique",
+"rect": [
+81.08695652173913,
+598.5,
+142.91304347826087,
+634.5
+],
+"tint": null,
+"parent": "Order4",
+"anchor": null,
+"tex_px": [
+79,
+46
+]
+},
+{
+"type": "text",
+"name": "Order4Name",
+"s": "오블리크",
+"weight": "Bold",
+"px": 27.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+166.0,
+594.5
+],
+"align": "L",
+"lh": 40,
+"adv": 99.375,
+"parent": "Order4",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "text",
+"name": "Order4Count",
+"s": "10회 × 2",
+"weight": "Bold",
+"px": 23.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+392.28125,
+597.5
+],
+"align": "R",
+"lh": 34,
+"adv": 95.28125,
+"parent": "Order4",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "NextPanel",
+"rect": [
+1338,
+304,
+1642,
+575
+],
+"anchor": [
+1,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "NextPanelBg",
+"rect": [
+1338,
+304,
+1642,
+575
+],
+"fill": [
+25,
+37,
+58,
+0.93
+],
+"outline": [
+150,
+160,
+178,
+1.0
+],
+"ow": 1.5,
+"radii": [
+16,
+16,
+16,
+16
+],
+"parent": "NextPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "NextIcon",
+"tex": "T_UI_Icon_FastForward",
+"rect": [
+1378.0,
+318.0,
+1420.6708333333333,
+351.9625
+],
+"tint": null,
+"parent": "NextPanel",
+"anchor": null,
+"tex_px": [
+49,
+39
+]
+},
+{
+"type": "text",
+"name": "NextTitle",
+"s": "다음 운동",
+"weight": "Black",
+"px": 32.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1432.0,
+310
+],
+"align": "L",
+"lh": 48,
+"adv": 125.078125,
+"parent": "NextPanel",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "NextCardBg",
+"rect": [
+1352,
+366,
+1629,
+563
+],
+"fill": [
+18,
+31,
+48,
+1.0
+],
+"outline": [
+90,
+104,
+126,
+1.0
+],
+"ow": 1.4,
+"radii": [
+12,
+12,
+12,
+12
+],
+"parent": "NextPanel",
+"anchor": null
+},
+{
+"type": "img",
+"name": "NextExIcon",
+"tex": "T_UI_Ex_Plank",
+"rect": [
+1417.0,
+384.0,
+1551.1083333333333,
+451.925
+],
+"tint": null,
+"parent": "NextPanel",
+"anchor": null,
+"tex_px": [
+154,
+78
+]
+},
+{
+"type": "text",
+"name": "NextName",
+"s": "플랭크",
+"weight": "Black",
+"px": 37.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1493.0703125,
+453
+],
+"align": "C",
+"lh": 54,
+"adv": 102.140625,
+"parent": "NextPanel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "NextDivider",
+"rect": [
+1424,
+514,
+1559,
+515.5
+],
+"fill": [
+150,
+160,
+178,
+0.8
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "NextPanel",
+"anchor": null
+},
+{
+"type": "text",
+"name": "NextAmount",
+"s": "1분",
+"weight": "Bold",
+"px": 26.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1494.6328125,
+515
+],
+"align": "C",
+"lh": 39,
+"adv": 39.265625,
+"parent": "NextPanel",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Toast",
+"rect": [
+668,
+764,
+996,
+824
+],
+"anchor": [
+0.5,
+1
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "ToastBg",
+"rect": [
+668,
+764,
+996,
+824
+],
+"fill": [
+162,
+232,
+179,
+1.0
+],
+"outline": [
+214,
+250,
+222,
+1.0
+],
+"ow": 2.0,
+"radii": [
+30,
+30,
+30,
+30
+],
+"parent": "Toast",
+"anchor": null
+},
+{
+"type": "img",
+"name": "ToastIcon",
+"tex": "T_UI_Icon_Check",
+"rect": [
+698.0,
+775.0,
+744.1541666666667,
+811.575
+],
+"tint": null,
+"parent": "Toast",
+"anchor": null,
+"tex_px": [
+53,
+42
+]
+},
+{
+"type": "text",
+"name": "ToastText",
+"s": "좋은 자세예요!",
+"weight": "Black",
+"px": 32.0,
+"color": [
+22,
+50,
+30,
+1.0
+],
+"pos": [
+761.0,
+767
+],
+"align": "L",
+"lh": 48,
+"adv": 196.65625,
+"parent": "Toast",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "Subtitle",
+"rect": [
+317,
+836,
+1353,
+913
+],
+"anchor": [
+0.5,
+1
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "SubtitleBg",
+"rect": [
+317,
+836,
+1353,
+913
+],
+"fill": [
+22,
+34,
+51,
+0.93
+],
+"outline": [
+150,
+160,
+178,
+1.0
+],
+"ow": 1.5,
+"radii": [
+38,
+38,
+38,
+38
+],
+"parent": "Subtitle",
+"anchor": null
+},
+{
+"type": "button",
+"name": "Pill_Speaker",
+"rect": [
+397,
+853,
+498,
+896
+],
+"style": "orange",
+"rad": 21,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Subtitle",
+"anchor": null
+},
+{
+"type": "text",
+"name": "SpeakerText",
+"s": "버니",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+42,
+26,
+8,
+1.0
+],
+"pos": [
+447.453125,
+854
+],
+"align": "C",
+"lh": 38,
+"adv": 46.90625,
+"parent": "Pill_Speaker",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "box",
+"name": "SubtitleDivider",
+"rect": [
+526,
+852,
+527.5,
+897
+],
+"fill": [
+170,
+178,
+190,
+0.85
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Subtitle",
+"anchor": null
+},
+{
+"type": "text",
+"name": "SubtitleText",
+"s": "좋아! 천천히 앉았다가 일어나 보자!",
+"weight": "Bold",
+"px": 34.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+565.0,
+844
+],
+"align": "L",
+"lh": 51,
+"adv": 501.125,
+"parent": "Subtitle",
+"shadow": null,
+"anchor": null,
+"var": true
+},
+{
+"type": "group",
+"name": "OkHint",
+"rect": [
+1462,
+852,
+1640,
+905
+],
+"anchor": [
+1,
+1
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "img",
+"name": "OkHintIcon",
+"tex": "T_UI_Hint_OK",
+"rect": [
+1467.6454545454546,
+855.0,
+1516.3545454545454,
+902.0
+],
+"tint": null,
+"parent": "OkHint",
+"anchor": null,
+"tex_px": [
+57,
+55
+]
+},
+{
+"type": "text",
+"name": "OkHintText",
+"s": "일시정지",
+"weight": "Bold",
+"px": 25.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1535.0,
+856
+],
+"align": "L",
+"lh": 38,
+"adv": 93.8125,
+"parent": "OkHint",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+}
+],
+"tex_sizes": {
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+]
+}
+}

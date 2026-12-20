@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Version": 2,
+  "VersionName": "0.2.0",
+  "FriendlyName": "JellyGym Bridge",
+  "Description": "Local exercise missions, JSON results, shared webcam preview and Blueprint events.",
+  "Category": "Input",
+  "CanContainContent": false,
+  "Modules": [
+    {
+      "Name": "JellyGymBridge",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

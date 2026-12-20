@@ -1,0 +1,172 @@
+{
+ "T_UI_Chapter1_v2": {
+  "src": "n01_home_story.png",
+  "box": [
+   960.0,
+   305.0,
+   1615.0,
+   591.0
+  ],
+  "offset": [
+   960.0,
+   305.0
+  ],
+  "size_px": [
+   752,
+   328
+  ]
+ },
+ "T_UI_TrainCard": {
+  "src": "n03_home_training.png",
+  "box": [
+   960.0,
+   305.0,
+   1615.0,
+   591.0
+  ],
+  "offset": [
+   960.0,
+   305.0
+  ],
+  "size_px": [
+   752,
+   328
+  ]
+ },
+ "T_UI_ChapterCard1": {
+  "src": "n02_chapter_select.png",
+  "box": [
+   440.0,
+   186.0,
+   1229.0,
+   650.0
+  ],
+  "offset": [
+   440.0,
+   186.0
+  ],
+  "size_px": [
+   906,
+   533
+  ]
+ },
+ "T_UI_ChapterCard2": {
+  "src": "n02_chapter_select.png",
+  "box": [
+   1377.0,
+   213.0,
+   1672.0,
+   621.0
+  ],
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "size_px": [
+   906,
+   533
+  ]
+ },
+ "T_UI_ChapterCard3": {
+  "src": "n02_chapter_select.png",
+  "box": [
+   0.0,
+   213.0,
+   294.0,
+   621.0
+  ],
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "size_px": [
+   906,
+   533
+  ]
+ },
+ "T_UI_ChapterSelect_Bg": {
+  "src": "n02_chapter_select.png",
+  "box": [
+   0.0,
+   0.0,
+   1672.0,
+   941.0
+  ],
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "size_px": [
+   1920,
+   1080
+  ]
+ },
+ "T_UI_CardFrame_Gold": {
+  "src": "n02_chapter_select.png",
+  "box": [
+   434.5,
+   179.5,
+   1234.5,
+   655.5
+  ],
+  "offset": [
+   433.62916666666666,
+   178.62916666666666
+  ],
+  "size_px": [
+   921,
+   549
+  ]
+ },
+ "T_UI_CardFrame_White": {
+  "src": "n02_chapter_select.png",
+  "box": [
+   0.0,
+   207.5,
+   704.4,
+   626.5
+  ],
+  "offset": [
+   0.0,
+   206.62916666666666
+  ],
+  "size_px": [
+   811,
+   483
+  ]
+ },
+ "T_UI_CardShade": {
+  "src": "made",
+  "box": [
+   440,
+   186,
+   1229,
+   650
+  ],
+  "offset": [
+   440,
+   186
+  ],
+  "size_px": [
+   906,
+   533
+  ]
+ },
+ "T_UI_Icon_Dumbbell_D": {
+  "src": "made from T_UI_Icon_Dumbbell_W",
+  "box": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "offset": [
+   0,
+   0
+  ],
+  "size_px": [
+   54,
+   34
+  ]
+ }
+}

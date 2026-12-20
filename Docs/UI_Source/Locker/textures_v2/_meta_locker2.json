@@ -1,0 +1,135 @@
+{
+ "T_UI_SkinHead_Default": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "card portrait, card 276x223 mockup px"
+ },
+ "T_UI_CharHead_Bunny": {
+  "size_px": [
+   289,
+   363
+  ],
+  "note": "left card 168x211"
+ },
+ "T_UI_SkinHead_Cook": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "card portrait, card 276x223 mockup px"
+ },
+ "T_UI_SkinGray_Cook": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "locked card (grey like n11)"
+ },
+ "T_UI_SkinHead_Explorer": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "card portrait, card 276x223 mockup px"
+ },
+ "T_UI_SkinGray_Explorer": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "locked card (grey like n11)"
+ },
+ "T_UI_SkinHead_Police": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "card portrait, card 276x223 mockup px"
+ },
+ "T_UI_SkinGray_Police": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "locked card (grey like n11)"
+ },
+ "T_UI_SkinHead_Sailor": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "card portrait, card 276x223 mockup px"
+ },
+ "T_UI_SkinGray_Sailor": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "locked card (grey like n11)"
+ },
+ "T_UI_SkinHead_Winter": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "card portrait, card 276x223 mockup px"
+ },
+ "T_UI_SkinGray_Winter": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "locked card (grey like n11)"
+ },
+ "T_UI_CharSil_Cat": {
+  "size_px": [
+   282,
+   312
+  ],
+  "note": "from n11 box (50, 443, 214, 624)"
+ },
+ "T_UI_CharSil_Robot": {
+  "size_px": [
+   282,
+   353
+  ],
+  "note": "from n11 box (50, 643, 214, 848)"
+ },
+ "T_UI_SkinCard_Navy": {
+  "size_px": [
+   475,
+   384
+  ],
+  "note": "card bg 276x223"
+ },
+ "T_UI_Icon_Lock2": {
+  "size_px": [
+   102,
+   123
+  ],
+  "note": "padlock 34x41 mockup px (drawn)"
+ },
+ "T_UI_Icon_Exit": {
+  "size_px": [
+   59,
+   48
+  ],
+  "note": "n12 exit icon"
+ },
+ "T_UI_Icon_Toolbox": {
+  "size_px": [
+   83,
+   70
+  ],
+  "note": "n12 title icon"
+ },
+ "T_UI_Badge_Check": {
+  "size_px": [
+   88,
+   88
+  ],
+  "note": "drawn: dark badge + orange check (44 mockup px)"
+ }
+}

@@ -1,0 +1,85 @@
+from uispec import *
+from spec_home import topbar, tm
+PANEL = (15, 30, 48); ROWBG = (18, 33, 50); ROWEDGE = (101, 118, 137); YEL = (255, 216, 74)
+def build_training():
+    s = Screen('WBP_TrainingSetup', 'm2_training.png')
+    topbar(s)
+    # back + title
+    s.group('TitleBar', (60, 92, 300, 140), anchor=(0, 0))
+    s.btn('Btn_Back', (60, 94, 142, 139), style='box', rad=10, fill=(22, 38, 58), outline=(118, 128, 145), parent='TitleBar')
+    s.img('BackIcon', 'T_UI_Icon_ArrowLeft', parent='Btn_Back')
+    ink, px = tm('m2_training.png', 'title'); s.text('TitleText', '훈련소', 'Black', px, WHITE, ink=ink, parent='TitleBar', shadow=(0, 2, 0.4))
+    # ---- left panel: today's routine ----
+    s.group('RoutinePanel', (80, 156, 810, 856), anchor=(0, 0.5))
+    s.box('RoutinePanelBg', (80, 156, 810, 856), PANEL, outline=EDGE, ow=1.5, rad=18, parent='RoutinePanel', alpha=0.95)
+    s.img('RoutineIcon', 'T_UI_Icon_Clipboard', parent='RoutinePanel')
+    ink, px = tm('m2_training.png', 'today'); s.text('RoutineTitle', '오늘의 훈련', 'Black', px, WHITE, ink=ink, parent='RoutinePanel', shadow=(0, 2, 0.4))
+    ink, px = tm('m2_training.png', 'recommend'); s.text('RoutineSub', '추천 루틴', 'Medium', px, (205, 212, 222), ink=ink, parent='RoutinePanel')
+    s.btn('Pill_Level', (313, 228, 398, 263), style='orange', rad=17, parent='RoutinePanel')
+    s.text('LevelPillText', '초급', 'Bold', 23, DARK, at=(355.5, 245.5), align='C', parent='Pill_Level')
+    rows = [(281, 358, '스쿼트', '15회'), (368, 445, '플랭크', '1분'), (454, 531, '런지', '15회'), (541, 618, '오블리크', '10회 × 2')]
+    ink_n, pxn = tm('m2_training.png', 'row_name'); ink_c, pxc = tm('m2_training.png', 'row_cnt')
+    for i, (y0, y1, nm, cnt) in enumerate(rows):
+        k = i + 1; yc = (y0 + y1) / 2 - 1
+        s.group('Row%d' % k, (107, y0, 783, y1), parent='RoutinePanel')
+        s.box('Row%dBg' % k, (107, y0, 783, y1), ROWBG, outline=ROWEDGE, ow=1.5, rad=12, parent='Row%d' % k)
+        s.btn('Btn_Row%dHandle' % k, (130, y0 + 13, 196, y1 - 12), style='box', rad=9, fill=(32, 50, 69), outline=(100, 118, 142), parent='Row%d' % k)
+        s.img('Row%dHandleIcon' % k, 'T_UI_Icon_Handle', center=(163, yc + 0.5), h=29, parent='Btn_Row%dHandle' % k)
+        s.text('Row%dName' % k, nm, 'Bold', 34, WHITE, at=(229, yc), parent='Row%d' % k, var=True)
+        s.line('Row%dDivider' % k, (466, y0 + 20, 467.5, y1 - 20), (125, 139, 162), parent='Row%d' % k)
+        s.text('Row%dCount' % k, cnt, 'Bold', 33, WHITE, at=(514, yc), parent='Row%d' % k, var=True)
+        s.btn('Btn_Row%dRemove' % k, (706, yc - 24, 760, yc + 24), style='none', parent='Row%d' % k)
+        s.img('Row%dRemoveIcon' % k, 'T_UI_Icon_MinusCircle', center=(733, yc + 0.5), h=49, parent='Btn_Row%dRemove' % k)
+    s.btn('Btn_AddExercise', (113, 639, 781, 700), style='box', rad=12, fill=(14, 28, 46), outline=YEL, ow=2.2, parent='RoutinePanel')
+    s.img('AddExerciseIcon', 'T_UI_Icon_Plus', parent='Btn_AddExercise')
+    ink, px = tm('m2_training.png', 'add_ex'); s.text('AddExerciseText', '운동 추가', 'Bold', px, WHITE, ink=ink, parent='Btn_AddExercise')
+    ink, px = tm('m2_training.png', 'hint'); s.text('ReorderHint', '순서 버튼을 선택해 운동 순서를 바꿔보세요', 'Medium', px, (236, 240, 245), ink=ink, align='C', parent='RoutinePanel')
+    s.btn('Btn_StartTraining', (113, 753, 781, 835), style='orange', rad=14, parent='RoutinePanel')
+    s.img('StartIcon', 'T_UI_Icon_Play', center=(351, 794), h=44, tint=DARK, parent='Btn_StartTraining')
+    ink, px = tm('m2_training.png', 'start'); s.text('StartText', '훈련 시작', 'Black', px, DARK, ink=ink, parent='Btn_StartTraining')
+    # ---- right panel: add exercise ----
+    s.group('AddPanel', (849, 156, 1602, 856), anchor=(1, 0.5))
+    s.box('AddPanelBg', (849, 156, 1602, 856), PANEL, outline=EDGE, ow=1.5, rad=18, parent='AddPanel', alpha=0.95)
+    s.img('AddPanelIcon', 'T_UI_Icon_Dumbbell_O', parent='AddPanel')
+    ink, px = tm('m2_training.png', 'add_hdr'); s.text('AddPanelTitle', '운동 추가', 'Black', px, WHITE, ink=ink, parent='AddPanel', shadow=(0, 2, 0.4))
+    s.btn('Btn_CharBunny', (875, 248, 1066, 346), style='orange', rad=12, parent='AddPanel')
+    s.img('CharBunnyIcon', 'T_UI_Portrait_Bunny', rect=(890, 226, 981, 346), parent='Btn_CharBunny')
+    ink, px = tm('m2_training.png', 'bunny_tab'); s.text('CharBunnyText', '버니', 'Bold', px, DARK, ink=ink, parent='Btn_CharBunny')
+    for nm, tex, x0, x1 in [('Bear', 'T_UI_Icon_Bear', 1075, 1238), ('Girl', 'T_UI_Icon_Girl', 1248, 1410), ('Robot', 'T_UI_Icon_Robot', 1420, 1582)]:
+        s.btn('Btn_Char' + nm, (x0, 248, x1, 346), style='box', rad=12, fill=(20, 36, 55), outline=(84, 96, 116), parent='AddPanel')
+        s.img('Char%sIcon' % nm, tex, parent='Btn_Char' + nm)
+    s.box('ExListBg', (864, 366, 1590, 797), (12, 30, 49), outline=(95, 112, 135), ow=1.5, rad=14, parent='AddPanel')
+    s.img('ExListPortrait', 'T_UI_Portrait_Bunny', parent='AddPanel')
+    ink, px = tm('m2_training.png', 'with'); s.text('ExListTitle', '버니와 함께하는 운동', 'Black', px, WHITE, ink=ink, parent='AddPanel', shadow=(0, 2, 0.4), var=True)
+    s.btn('Pill_Body', (1340, 400, 1429, 438), style='orange', rad=18, parent='AddPanel')
+    ink, px = tm('m2_training.png', 'hache'); s.text('BodyPillText', '하체', 'Bold', px, DARK, ink=ink, align='C', parent='Pill_Body')
+    exs = [(475, 574, 'T_UI_Ex_Squat', '스쿼트', '15회', True), (585, 677, 'T_UI_Ex_WideSquat', '와이드 스쿼트', '15회', False), (689, 781, 'T_UI_Ex_Lunge', '런지', '15회', False)]
+    for i, (y0, y1, tex, nm, cnt, sel) in enumerate(exs):
+        k = i + 1; yc = (y0 + y1) / 2 - 1.5
+        s.group('Ex%d' % k, (876, y0, 1562, y1), parent='AddPanel')
+        s.box('Ex%dBg' % k, (876, y0, 1562, y1), (16, 31, 49), outline=YEL if sel else (90, 106, 128), ow=2.6 if sel else 1.5, rad=12, parent='Ex%d' % k)
+        s.img('Ex%dIcon' % k, tex, center=(957, yc + 1), h=74 if k == 1 else 76, parent='Ex%d' % k)
+        s.line('Ex%dDivA' % k, (1036.5, y0 + 22, 1038, y1 - 22), (125, 139, 162), parent='Ex%d' % k)
+        ink, px = tm('m2_training.png', ['ex_name', 'ex_name2', 'ex3'][i]); s.text('Ex%dName' % k, nm, 'Bold', px, WHITE, ink=ink, parent='Ex%d' % k, var=True)
+        s.line('Ex%dDivB' % k, (1285.5, y0 + 22, 1287, y1 - 22), (125, 139, 162), parent='Ex%d' % k)
+        s.text('Ex%dCount' % k, cnt, 'Bold', 30, WHITE, at=(1321, yc + 1), parent='Ex%d' % k, var=True)
+        s.btn('Btn_Ex%dAdd' % k, (1462, yc - 33, 1532, yc + 33), style='none', parent='Ex%d' % k)
+        s.img('Ex%dAddIcon' % k, 'T_UI_Icon_PlusCircle_Gold' if sel else 'T_UI_Icon_PlusCircle', center=(1497, yc + 1), h=70 if sel else 64, parent='Btn_Ex%dAdd' % k)
+    s.box('ScrollTrack', (1572, 462, 1583, 788), (61, 69, 80), rad=5, parent='AddPanel')
+    s.box('ScrollThumb', (1572, 462, 1583, 629), (214, 211, 212), rad=5, parent='AddPanel')
+    # ---- bottom hints ----
+    s.group('Hints', (1130, 862, 1620, 922), anchor=(1, 1))
+    s.img('HintMoveIcon', 'T_UI_Hint_DPad', parent='Hints')
+    ink, px = tm('m2_training.png', 'hint_move'); s.text('HintMoveText', '이동', 'Bold', px, WHITE, ink=ink, parent='Hints', shadow=(0, 2, 0.45))
+    s.line('HintDiv1', (1280, 877, 1281.5, 909), (150, 158, 172), alpha=0.7, parent='Hints')
+    s.img('HintOkIcon', 'T_UI_Hint_OK', parent='Hints')
+    ink, px = tm('m2_training.png', 'sel'); s.text('HintOkText', '선택', 'Bold', px, WHITE, ink=ink, parent='Hints', shadow=(0, 2, 0.45))
+    s.line('HintDiv2', (1458, 877, 1459.5, 909), (150, 158, 172), alpha=0.7, parent='Hints')
+    s.img('HintBackIcon', 'T_UI_Hint_BackKey', parent='Hints')
+    ink, px = tm('m2_training.png', 'hint_back'); s.text('HintBackText', '뒤로', 'Bold', px, WHITE, ink=ink, parent='Hints', shadow=(0, 2, 0.45))
+    return s
+if __name__ == '__main__':
+    s = build_training()
+    json.dump(s.dump(), open('x/spec_WBP_TrainingSetup.json', 'w'), ensure_ascii=False, indent=0)
+    compare(s.dump(), 'x/cmp_training.png', bgsrc='../prev/prev_v10.png')
+    print(len(s.els), 'elements')

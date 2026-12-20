@@ -1,0 +1,1382 @@
+{
+"name": "WBP_RewardPopup",
+"src": "m4_reward.png",
+"els": [
+{
+"type": "group",
+"name": "Dim",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"anchor": [
+0,
+0
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": true
+},
+{
+"type": "blur",
+"name": "DimBlur",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"strength": 6,
+"parent": "Dim"
+},
+{
+"type": "box",
+"name": "DimTint",
+"rect": [
+0,
+0,
+1672,
+941
+],
+"fill": [
+8,
+14,
+26,
+0.35
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Dim",
+"anchor": null
+},
+{
+"type": "group",
+"name": "Popup",
+"rect": [
+190,
+100,
+1482,
+821
+],
+"anchor": [
+0.5,
+0.5
+],
+"parent": null,
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "FrameOuter",
+"rect": [
+198,
+172,
+1473,
+776
+],
+"fill": [
+27,
+46,
+77,
+1.0
+],
+"outline": [
+186,
+176,
+168,
+1.0
+],
+"ow": 1.6,
+"radii": [
+30,
+30,
+30,
+30
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Header",
+"rect": [
+208,
+184,
+1462,
+309
+],
+"fill": [
+19,
+36,
+63,
+1.0
+],
+"outline": [
+112,
+132,
+162,
+1.0
+],
+"ow": 1.5,
+"radii": [
+22,
+22,
+22,
+22
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "Paper",
+"rect": [
+212,
+314,
+1459,
+758
+],
+"fill": [
+252,
+227,
+197,
+1.0
+],
+"outline": [
+70,
+58,
+50,
+1.0
+],
+"ow": 1.4,
+"radii": [
+18,
+18,
+18,
+18
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Ring1",
+"tex": "T_UI_Ring",
+"rect": [
+378.0,
+107.0,
+445.0,
+229.8
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+77,
+141
+]
+},
+{
+"type": "img",
+"name": "Ring2",
+"tex": "T_UI_Ring",
+"rect": [
+800.0,
+107.0,
+867.0,
+229.8
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+77,
+141
+]
+},
+{
+"type": "img",
+"name": "Ring3",
+"tex": "T_UI_Ring",
+"rect": [
+1224.0,
+107.0,
+1291.0,
+229.8
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+77,
+141
+]
+},
+{
+"type": "button",
+"name": "Btn_X",
+"rect": [
+1344,
+214,
+1419,
+288
+],
+"style": "none",
+"rad": 12,
+"fill": null,
+"outline": null,
+"ow": 1.5,
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "XIcon",
+"tex": "T_UI_Btn_Close",
+"rect": [
+1344.0,
+214.0,
+1418.8916666666667,
+288.0208333333333
+],
+"tint": null,
+"parent": "Btn_X",
+"anchor": null,
+"tex_px": [
+86,
+85
+]
+},
+{
+"type": "button",
+"name": "Btn_Close",
+"rect": [
+686,
+745,
+982,
+815
+],
+"style": "box",
+"rad": 35,
+"fill": [
+21,
+39,
+66,
+1.0
+],
+"outline": [
+222,
+226,
+232,
+1.0
+],
+"ow": 2.0,
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "img",
+"name": "TitleIcon",
+"tex": "T_UI_Icon_Gift_W",
+"rect": [
+674.0,
+205.0,
+754.9875,
+290.3416666666667
+],
+"tint": null,
+"parent": "Popup",
+"anchor": null,
+"tex_px": [
+93,
+98
+]
+},
+{
+"type": "text",
+"name": "TitleText",
+"s": "훈련 보상",
+"weight": "Black",
+"px": 53.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+788.0,
+209
+],
+"align": "L",
+"lh": 79,
+"adv": 209.125,
+"parent": "Popup",
+"shadow": [
+0,
+2,
+0.45
+],
+"anchor": null,
+"var": false
+},
+{
+"type": "text",
+"name": "CloseText",
+"s": "닫기",
+"weight": "Black",
+"px": 35.0,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+834.203125,
+753
+],
+"align": "C",
+"lh": 52,
+"adv": 64.40625,
+"parent": "Btn_Close",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "group",
+"name": "Day1",
+"rect": [
+242,
+355,
+402,
+661
+],
+"anchor": [
+0,
+0
+],
+"parent": "Popup",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Day1Head",
+"rect": [
+242,
+355,
+402,
+416
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+0,
+0
+],
+"parent": "Day1",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Day1Text",
+"s": "1일",
+"weight": "Black",
+"px": 32.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+321.8515625,
+360.0
+],
+"align": "C",
+"lh": 48,
+"adv": 49.703125,
+"parent": "Day1",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Day1Body",
+"rect": [
+242,
+416,
+402,
+661
+],
+"fill": [
+251,
+225,
+193,
+1.0
+],
+"outline": [
+196,
+160,
+128,
+1.0
+],
+"ow": 1.3,
+"radii": [
+0,
+0,
+10,
+10
+],
+"parent": "Day1",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Day1Stamp",
+"tex": "T_UI_Stamp_On",
+"rect": [
+247.4179104477612,
+449.0,
+406.5820895522388,
+621.0
+],
+"tint": null,
+"parent": "Day1",
+"anchor": null,
+"tex_px": [
+186,
+201
+]
+},
+{
+"type": "group",
+"name": "Day2",
+"rect": [
+413,
+355,
+573,
+661
+],
+"anchor": [
+0,
+0
+],
+"parent": "Popup",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Day2Head",
+"rect": [
+413,
+355,
+573,
+416
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+0,
+0
+],
+"parent": "Day2",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Day2Text",
+"s": "2일",
+"weight": "Black",
+"px": 32.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+492.8515625,
+360.0
+],
+"align": "C",
+"lh": 48,
+"adv": 49.703125,
+"parent": "Day2",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Day2Body",
+"rect": [
+413,
+416,
+573,
+661
+],
+"fill": [
+251,
+225,
+193,
+1.0
+],
+"outline": [
+196,
+160,
+128,
+1.0
+],
+"ow": 1.3,
+"radii": [
+0,
+0,
+10,
+10
+],
+"parent": "Day2",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Day2Stamp",
+"tex": "T_UI_Stamp_On",
+"rect": [
+418.4179104477612,
+449.0,
+577.5820895522388,
+621.0
+],
+"tint": null,
+"parent": "Day2",
+"anchor": null,
+"tex_px": [
+186,
+201
+]
+},
+{
+"type": "group",
+"name": "Day3",
+"rect": [
+584,
+355,
+744,
+661
+],
+"anchor": [
+0,
+0
+],
+"parent": "Popup",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Day3Head",
+"rect": [
+584,
+355,
+744,
+416
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+0,
+0
+],
+"parent": "Day3",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Day3Text",
+"s": "3일",
+"weight": "Black",
+"px": 32.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+663.8515625,
+360.0
+],
+"align": "C",
+"lh": 48,
+"adv": 49.703125,
+"parent": "Day3",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "Day3Costume",
+"tex": "T_UI_Costume_Ranger",
+"rect": [
+583.0,
+414.0,
+745.0,
+662.0
+],
+"tint": null,
+"parent": "Day3",
+"anchor": null,
+"tex_px": [
+179,
+285
+]
+},
+{
+"type": "group",
+"name": "Day4",
+"rect": [
+755,
+355,
+915,
+661
+],
+"anchor": [
+0,
+0
+],
+"parent": "Popup",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Day4Head",
+"rect": [
+755,
+355,
+915,
+416
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+0,
+0
+],
+"parent": "Day4",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Day4Text",
+"s": "4일",
+"weight": "Black",
+"px": 32.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+834.8515625,
+360.0
+],
+"align": "C",
+"lh": 48,
+"adv": 49.703125,
+"parent": "Day4",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Day4Body",
+"rect": [
+755,
+416,
+915,
+661
+],
+"fill": [
+251,
+225,
+193,
+1.0
+],
+"outline": [
+196,
+160,
+128,
+1.0
+],
+"ow": 1.3,
+"radii": [
+0,
+0,
+10,
+10
+],
+"parent": "Day4",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Day4Stamp",
+"tex": "T_UI_Stamp_Off",
+"rect": [
+762.9831460674158,
+459.5,
+911.0168539325842,
+614.5
+],
+"tint": null,
+"parent": "Day4",
+"anchor": null,
+"tex_px": [
+170,
+178
+]
+},
+{
+"type": "group",
+"name": "Day5",
+"rect": [
+926,
+355,
+1086,
+661
+],
+"anchor": [
+0,
+0
+],
+"parent": "Popup",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Day5Head",
+"rect": [
+926,
+355,
+1086,
+416
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+0,
+0
+],
+"parent": "Day5",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Day5Text",
+"s": "5일",
+"weight": "Black",
+"px": 32.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1005.8515625,
+360.0
+],
+"align": "C",
+"lh": 48,
+"adv": 49.703125,
+"parent": "Day5",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Day5Body",
+"rect": [
+926,
+416,
+1086,
+661
+],
+"fill": [
+251,
+225,
+193,
+1.0
+],
+"outline": [
+196,
+160,
+128,
+1.0
+],
+"ow": 1.3,
+"radii": [
+0,
+0,
+10,
+10
+],
+"parent": "Day5",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Day5Stamp",
+"tex": "T_UI_Stamp_Off",
+"rect": [
+933.9831460674158,
+459.5,
+1082.0168539325844,
+614.5
+],
+"tint": null,
+"parent": "Day5",
+"anchor": null,
+"tex_px": [
+170,
+178
+]
+},
+{
+"type": "group",
+"name": "Day6",
+"rect": [
+1097,
+355,
+1257,
+661
+],
+"anchor": [
+0,
+0
+],
+"parent": "Popup",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Day6Head",
+"rect": [
+1097,
+355,
+1257,
+416
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+0,
+0
+],
+"parent": "Day6",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Day6Text",
+"s": "6일",
+"weight": "Black",
+"px": 32.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1176.8515625,
+360.0
+],
+"align": "C",
+"lh": 48,
+"adv": 49.703125,
+"parent": "Day6",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "Day6Body",
+"rect": [
+1097,
+416,
+1257,
+661
+],
+"fill": [
+251,
+225,
+193,
+1.0
+],
+"outline": [
+196,
+160,
+128,
+1.0
+],
+"ow": 1.3,
+"radii": [
+0,
+0,
+10,
+10
+],
+"parent": "Day6",
+"anchor": null
+},
+{
+"type": "img",
+"name": "Day6Stamp",
+"tex": "T_UI_Stamp_Off",
+"rect": [
+1104.9831460674156,
+459.5,
+1253.0168539325844,
+614.5
+],
+"tint": null,
+"parent": "Day6",
+"anchor": null,
+"tex_px": [
+170,
+178
+]
+},
+{
+"type": "group",
+"name": "Day7",
+"rect": [
+1268,
+355,
+1428,
+661
+],
+"anchor": [
+0,
+0
+],
+"parent": "Popup",
+"stretch_x": false,
+"vis": true,
+"stretch_xy": false
+},
+{
+"type": "box",
+"name": "Day7Head",
+"rect": [
+1268,
+355,
+1428,
+416
+],
+"fill": [
+19,
+37,
+66,
+1.0
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+10,
+10,
+0,
+0
+],
+"parent": "Day7",
+"anchor": null
+},
+{
+"type": "text",
+"name": "Day7Text",
+"s": "7일",
+"weight": "Black",
+"px": 32.5,
+"color": [
+255,
+255,
+255,
+1.0
+],
+"pos": [
+1347.8515625,
+360.0
+],
+"align": "C",
+"lh": 48,
+"adv": 49.703125,
+"parent": "Day7",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "img",
+"name": "Day7Costume",
+"tex": "T_UI_Costume_Sailor",
+"rect": [
+1267.0,
+414.0,
+1429.0,
+662.0
+],
+"tint": null,
+"parent": "Day7",
+"anchor": null,
+"tex_px": [
+191,
+285
+]
+},
+{
+"type": "text",
+"name": "HintText",
+"s": "오늘의 훈련을 모두 마치면 도장이 찍혀요",
+"weight": "Bold",
+"px": 31.5,
+"color": [
+24,
+38,
+66,
+1.0
+],
+"pos": [
+834.2578125,
+684
+],
+"align": "C",
+"lh": 47,
+"adv": 528.515625,
+"parent": "Popup",
+"shadow": null,
+"anchor": null,
+"var": false
+},
+{
+"type": "box",
+"name": "HintLineL",
+"rect": [
+335,
+710,
+541,
+712
+],
+"fill": [
+60,
+70,
+90,
+0.75
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+},
+{
+"type": "box",
+"name": "HintLineR",
+"rect": [
+1128,
+710,
+1334,
+712
+],
+"fill": [
+60,
+70,
+90,
+0.75
+],
+"outline": null,
+"ow": 1.5,
+"radii": [
+0,
+0,
+0,
+0
+],
+"parent": "Popup",
+"anchor": null
+}
+],
+"tex_sizes": {
+"T_UI_Btn_Close": [
+86,
+85
+],
+"T_UI_Chapter1": [
+746,
+320
+],
+"T_UI_Costume_Ranger": [
+179,
+285
+],
+"T_UI_Costume_Sailor": [
+191,
+285
+],
+"T_UI_Ex_Lunge": [
+87,
+87
+],
+"T_UI_Ex_Oblique": [
+79,
+46
+],
+"T_UI_Ex_Plank": [
+154,
+78
+],
+"T_UI_Ex_Squat": [
+83,
+99
+],
+"T_UI_Ex_WideSquat": [
+90,
+87
+],
+"T_UI_Hint_BackKey": [
+63,
+45
+],
+"T_UI_Hint_DPad": [
+57,
+55
+],
+"T_UI_Hint_OK": [
+57,
+55
+],
+"T_UI_Icon_ArrowLeft": [
+45,
+32
+],
+"T_UI_Icon_Bear": [
+92,
+82
+],
+"T_UI_Icon_Book": [
+48,
+37
+],
+"T_UI_Icon_Calendar_O": [
+63,
+68
+],
+"T_UI_Icon_Calendar_W": [
+102,
+98
+],
+"T_UI_Icon_Check": [
+53,
+42
+],
+"T_UI_Icon_ChevronL": [
+28,
+44
+],
+"T_UI_Icon_ChevronR": [
+30,
+45
+],
+"T_UI_Icon_Clipboard": [
+60,
+64
+],
+"T_UI_Icon_Clock": [
+40,
+38
+],
+"T_UI_Icon_Coin": [
+55,
+52
+],
+"T_UI_Icon_Dumbbell_O": [
+83,
+60
+],
+"T_UI_Icon_Dumbbell_W": [
+54,
+34
+],
+"T_UI_Icon_FastForward": [
+49,
+39
+],
+"T_UI_Icon_Gear_O": [
+61,
+63
+],
+"T_UI_Icon_Gear_W": [
+46,
+47
+],
+"T_UI_Icon_Gift_O": [
+61,
+65
+],
+"T_UI_Icon_Gift_W": [
+93,
+98
+],
+"T_UI_Icon_Girl": [
+113,
+87
+],
+"T_UI_Icon_Handle": [
+38,
+33
+],
+"T_UI_Icon_Locker": [
+48,
+49
+],
+"T_UI_Icon_MinusCircle": [
+61,
+57
+],
+"T_UI_Icon_Pause": [
+34,
+38
+],
+"T_UI_Icon_Play": [
+49,
+56
+],
+"T_UI_Icon_Plus": [
+45,
+45
+],
+"T_UI_Icon_PlusCircle": [
+75,
+75
+],
+"T_UI_Icon_PlusCircle_Gold": [
+84,
+83
+],
+"T_UI_Icon_Robot": [
+102,
+92
+],
+"T_UI_Icon_Swords": [
+42,
+42
+],
+"T_UI_Logo_Fittory": [
+248,
+73
+],
+"T_UI_Orange9": [
+128,
+128
+],
+"T_UI_Portrait_Bunny": [
+99,
+131
+],
+"T_UI_Ring": [
+77,
+141
+],
+"T_UI_Stamp_Off": [
+170,
+178
+],
+"T_UI_Stamp_On": [
+186,
+201
+]
+}
+}

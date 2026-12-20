@@ -1,0 +1,67 @@
+게임 한 번 실행으로 카메라 인식 시작 (2026-10-16)
+
+적용 대상: 이 Downloads 프로젝트. 다른 위치의 동명 폴더는 수정하지 않았다.
+일반 실행: Play/게임 실행 → AI 자동 시작 → 카메라/모델 준비 → 운동 구간에서 인식
+→ Stop/게임 종료 → AI 종료·카메라 해제.
+Python 카메라 영상과 Unreal 카메라 HUD를 표시하지 않고 JPEG도 전송하지 않는다.
+실제 카메라 촬영과 CPU 관절 추출·운동 판정, 상태 전달은 계속 실행한다.
+게임을 실행할 때마다 Python/BAT를 따로 켜지 않는다.
+
+이번 변경
+- Config/DefaultGame.ini: bAutoStart=True, bAllowCameraHUD=False.
+- managed_runtime.py: headless/wait_scene 켬, stream_preview 강제로 끔.
+  예전 unreal_runtime.json에 --stream-preview가 남아 있어도 자동 실행에서는 무시.
+- start_unreal.py: 수동 디버깅 실행도 기본 JPEG 전송 제거.
+- unreal_runtime.json: 스쿼트 기본, headless. 카메라가 1번이면 arguments에
+  "--camera", "1"을 추가하고 다시 Play.
+- RuntimeSubsystem과 MissionZone: 전역 카메라 HUD 차단 설정 추가.
+  기존 레벨에 저장된 Show Camera HUD=True도 이 설정으로 차단한다.
+  이 차단은 FittoryMissionZone이 생성하는 HUD 대상이다. 다른 Blueprint에서
+  카메라 위젯을 직접 생성한다면 그 별도 연결은 실제 에셋에서 꺼야 한다.
+- 카메라 장치 처리/추론/운동 판정/모델은 변경하지 않았다.
+  Windows 화면 밖 1px 카메라 처리 보조창은 유지하며 사용자 영상은 그리지 않는다.
+
+팀원 Windows에서 처음 적용
+1. 에디터와 기존 runner_pose.py, run_unreal.bat 등 카메라 프로그램을 종료한다.
+2. 프로젝트 Tools/FittoryAI/.venv/Scripts/python.exe가 있어야 한다.
+   이미 쓰던 Python 환경이 있으면 재설치할 필요 없다.
+   설치가 전혀 없다면 Python 3.11 x64 환경과 프로젝트 의존성 설치가 필요하다.
+3. UE 5.7 Development Editor / Win64 전체 빌드 후 에디터를 연다.
+   이번 UPROPERTY 추가는 단순 Python 파일 교체만으로 적용되지 않는다.
+4. Play만 누른다. 자동 AI 시작 때 모델/카메라 로딩을 기다린다(기본 제한 90초).
+5. 기존 FittoryMissionZone에 들어가 스쿼트 상태/횟수가 반영되는지 확인한다.
+   별도 Tools/vision의 OSC squatdown/up에만 연결된 BP는 자동 전환되지 않는다.
+   두 경로를 동시에 켜서 카메라를 중복 점유하거나 횟수를 중복 누적하지 않는다.
+6. Stop 후 카메라가 해제되고, 다시 Play해 정상 시작하는지 확인한다.
+
+준비/오류 확인
+GameInstanceSubsystem → FittoryRuntimeSubsystem의 State/LastError/LogPath 사용.
+ready는 AI가 첫 카메라 프레임을 처리했다는 의미로, 사람 자세 준비와 별개다.
+Saved/Fittory/Runtime/<실행ID>/runtime.log 및 status.json에 상태가 기록된다.
+기존 미션 시작 로직은 준비를 기다리고 실패를 알린다. 별도 메인메뉴 준비 표시
+또는 다른 Blueprint 게임 흐름은 이번에 새로 만들지 않았다.
+
+패키징
+이 변경은 AI 자동 실행 설정/코드다. Python 설치 프로그램이나 완성된 Windows
+배포 실행 파일을 만든 작업은 아니다. 기존 Build.cs에는 AI 자동 staging이 없다.
+패키징 게임의 실제 ProjectDir/Tools/FittoryAI에 코드·모델·의존성을 일반 파일로
+배치하고, 해당 위치/PC의 Python 환경을 준비해야 한다(.pak 안에만 넣지 않음).
+개발 PC의 .venv를 그대로 복사하지 않는다. 준비된 전시 PC에서는 게임만 실행한다.
+패키징 출력으로도 시작/인식/종료/재시작과 카메라 없음 오류를 확인해야 한다.
+
+이번 사본의 기존 설치 검증 문제
+작업 전 bundle_manifest와 다음 5파일의 해시가 이미 달랐다:
+jellygym/camera.py, jellygym/exercise_runtime.py, jellygym/fittory_transport.py,
+jellygym/live_preview.py, jellygym/transport.py.
+이번에 직접 변경한 파일의 해시만 갱신했다. 위 불일치는 숨기지 않았다.
+따라서 verify_bundle.py와 이를 호출하는 setup_windows.bat은 이 기존 문제로
+검증 실패할 수 있다. 원래 전달본의 해시와 팀원 수정 사항을 대조해 배포 목록을
+확정해야 한다. 기존 설치 환경에서 모델 --check를 수행하는 것과 별개다.
+
+범위와 한계
+- 런지 모델/이전 기능은 보존하며 현재 기본 운동만 squat으로 지정했다.
+- 몸 전체 좌우 이동 기능은 이 팀원 사본에 아직 합치지 않았다.
+- 확인한 Blueprint 에셋은 Git LFS 포인터라 실제 노드 연결은 검증하지 못했다.
+- Python 모의 장치/하위 프로세스 검사와 실제 가중치 추론은 별도 검증 기록 참조.
+  Windows 실물 웹캠, UHT/UBT 빌드, 패키징 게임 및 FPS는 이 Mac에서 미검증이다.
+- 수동 디버깅이 필요하면 bAutoStart=False로 바꾸고 run_unreal.bat 하나만 사용한다.

@@ -1,0 +1,20 @@
+{
+ "name": "WBP_StagePause",
+ "src": "n07_pause.png (훈련소 PausePopup 과 같은 모양, 2026-12-15 HANDOFF 74)",
+ "els": [
+  {"type": "group", "name": "PausePopup", "rect": [0, 0, 1672, 941], "anchor": [0, 0], "parent": null, "stretch_x": false, "vis": true, "stretch_xy": true},
+  {"type": "group", "name": "Dim", "rect": [0, 0, 1672, 941], "anchor": [0, 0], "parent": "PausePopup", "stretch_x": false, "vis": true, "stretch_xy": true},
+  {"type": "box", "name": "DimTint", "rect": [0, 0, 1672, 941], "fill": [2, 20, 45, 0.51], "outline": null, "ow": 1.5, "radii": [0, 0, 0, 0], "parent": "Dim", "anchor": null, "block": true},
+  {"type": "group", "name": "Popup", "rect": [548, 283.5, 1122.5, 635.5], "anchor": [0.5, 0.5], "parent": "PausePopup", "stretch_x": false, "vis": true, "stretch_xy": false},
+  {"type": "box", "name": "PopupBg", "rect": [548, 283.5, 1122.5, 635.5], "fill": [2, 35, 61, 1.0], "outline": [96, 146, 186, 1.0], "ow": 3.0, "radii": [28, 28, 28, 28], "parent": "Popup", "anchor": null},
+  {"type": "img", "name": "PopupIcon", "tex": "T_UI_Icon_Pause", "rect": [715.15625, 315.96875, 760.84375, 367.03125], "tint": [249, 159, 37, 1.0], "parent": "Popup", "anchor": null, "tex_px": [34, 38]},
+  {"type": "text", "name": "PopupTitle", "s": "일시정지", "weight": "Bold", "px": 44.5, "color": [255, 255, 255, 1.0], "pos": [797.0, 304], "align": "L", "lh": 65, "adv": 163.76, "parent": "Popup", "shadow": [0, 2, 0.45], "anchor": null, "var": false},
+  {"type": "button", "name": "Btn_Resume", "rect": [595.5, 398.5, 1075.5, 486], "style": "orange", "rad": 24, "fill": null, "outline": null, "ow": 1.5, "parent": "Popup", "anchor": null},
+  {"type": "img", "name": "ResumeIcon", "tex": "T_UI_Icon_Play", "rect": [666.24, 418.42, 708.38, 466.58], "tint": [8, 30, 50, 1.0], "parent": "Btn_Resume", "anchor": null, "tex_px": [49, 56]},
+  {"type": "text", "name": "ResumeText", "s": "계속 플레이하기", "weight": "Black", "px": 39.0, "color": [28, 14, 4, 1.0], "pos": [745.67, 412], "align": "L", "lh": 58, "adv": 260.09, "parent": "Btn_Resume", "shadow": null, "anchor": null, "var": false},
+  {"type": "button", "name": "Btn_Home", "rect": [595.5, 507.5, 1075.5, 598.5], "style": "box", "rad": 26, "fill": [4, 45, 74, 1.0], "outline": [100, 150, 190, 1.0], "ow": 2.5, "parent": "Popup", "anchor": null},
+  {"type": "img", "name": "HomeIcon", "tex": "T_UI_Icon_Home_O", "rect": [660.22, 526.020618556701, 717.62, 577.979381443299], "tint": null, "parent": "Btn_Home", "anchor": null, "tex_px": [116, 105]},
+  {"type": "text", "name": "HomeText", "s": "홈으로 돌아가기", "weight": "Bold", "px": 39.5, "color": [255, 255, 255, 1.0], "pos": [751.67, 522], "align": "L", "lh": 58, "adv": 263.35, "parent": "Btn_Home", "shadow": null, "anchor": null, "var": false}
+ ],
+ "tex_sizes": {"T_UI_Icon_Pause": [34, 38], "T_UI_Icon_Play": [49, 56], "T_UI_Icon_Home_O": [116, 105]}
+}

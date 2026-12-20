@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "notes": "Development examples, not final exercise targets or validated technique criteria. Unreal may override targets per scene.",
+  "quality": {
+    "accept_score": 0.65,
+    "reject_score": 0.35,
+    "coaching_after_failures": 2,
+    "mode": "observe_only"
+  },
+  "hold": {
+    "enter_drop": 0.45,
+    "exit_drop": 0.35,
+    "max_gap_seconds": 0.25
+  },
+  "tutorial": {
+    "practice_reps": 1,
+    "practice_hold_seconds": 1.0
+  },
+  "scenes": {
+    "jump_charge": {
+      "kind": "repetitions",
+      "target_reps": 3,
+      "on_complete": "jump",
+      "tutorial": true
+    },
+    "steam_hold": {
+      "kind": "hold",
+      "target_hold_seconds": 3.0,
+      "on_complete": "pass_steam",
+      "tutorial": true
+    },
+    "drone_move": {
+      "kind": "repetitions",
+      "target_reps": 1,
+      "on_complete": "advance_one_cover",
+      "tutorial": true
+    },
+    "drone_hold": {
+      "kind": "hold",
+      "target_hold_seconds": 5.0,
+      "on_complete": "patrol_passed",
+      "tutorial": true
+    },
+    "exit_hold": {
+      "kind": "hold",
+      "target_hold_seconds": 8.0,
+      "on_complete": "open_exit",
+      "tutorial": true
+    }
+  },
+  "sensitivity": "balanced"
+}

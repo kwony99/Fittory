@@ -1,0 +1,1704 @@
+{
+ "expanel": {
+  "name": "expanel",
+  "wbp": "/Game/_Jelly/UI/WBP_ExercisePanel",
+  "root": "Content",
+  "rect": [
+   958,
+   71,
+   1521,
+   838
+  ],
+  "els": [
+   {
+    "type": "keep",
+    "name": "Icon",
+    "rect": [
+     994,
+     101,
+     1086,
+     201
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "vis": null
+   },
+   {
+    "type": "text",
+    "name": "HeaderText",
+    "s": "처음 하는 운동",
+    "weight": "Medium",
+    "px": 30,
+    "color": [
+     205,
+     216,
+     228
+    ],
+    "pos": [
+     1103.0,
+     93
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": true,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "TitleText",
+    "s": "스쿼트 연습",
+    "weight": "Black",
+    "px": 56,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     1104.0,
+     132
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": true,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "box",
+    "name": "Divider",
+    "rect": [
+     981,
+     230,
+     1498,
+     232.2
+    ],
+    "fill": [
+     225,
+     230,
+     240,
+     0.9
+    ],
+    "outline": null,
+    "ow": 2.0,
+    "rad": 1,
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "DemoLabel",
+    "s": "자세 시범",
+    "weight": "Bold",
+    "px": 30,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     1001.0,
+     245
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "CamLabel",
+    "s": "내 자세",
+    "weight": "Bold",
+    "px": 30,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     1261.0,
+     245
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "box",
+    "name": "DemoBox",
+    "rect": [
+     981,
+     298,
+     1231,
+     631
+    ],
+    "fill": [
+     226,
+     229,
+     234
+    ],
+    "outline": null,
+    "ow": 2.0,
+    "rad": 14,
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "box",
+    "name": "CamBox",
+    "rect": [
+     1248,
+     298,
+     1498,
+     631
+    ],
+    "fill": [
+     8,
+     22,
+     36
+    ],
+    "outline": null,
+    "ow": 2.0,
+    "rad": 14,
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "keep",
+    "name": "ScaleBox_0",
+    "rect": [
+     983,
+     300,
+     1229,
+     629
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 2,
+    "vis": null
+   },
+   {
+    "type": "keep",
+    "name": "MyPoseView",
+    "rect": [
+     1248,
+     298,
+     1498,
+     631
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 2,
+    "vis": null
+   },
+   {
+    "type": "img",
+    "name": "DemoMask",
+    "tex": "T_GH_CamMask9",
+    "rect": [
+     980.0,
+     297.0,
+     1232.0,
+     632.0
+    ],
+    "tint": [
+     5,
+     32,
+     54,
+     1.0
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 3,
+    "var": false,
+    "draw": "box",
+    "margin": 0.25,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "box",
+    "name": "DemoFrame",
+    "rect": [
+     981,
+     298,
+     1231,
+     631
+    ],
+    "fill": [
+     0,
+     0,
+     0,
+     0.0
+    ],
+    "outline": [
+     150,
+     172,
+     195
+    ],
+    "ow": 2.5,
+    "rad": 14,
+    "parent": null,
+    "anchor": null,
+    "z": 4,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "img",
+    "name": "CamMask",
+    "tex": "T_GH_CamMask9",
+    "rect": [
+     1247.0,
+     297.0,
+     1499.0,
+     632.0
+    ],
+    "tint": [
+     5,
+     32,
+     54,
+     1.0
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 3,
+    "var": false,
+    "draw": "box",
+    "margin": 0.25,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "box",
+    "name": "CamFrame",
+    "rect": [
+     1248,
+     298,
+     1498,
+     631
+    ],
+    "fill": [
+     0,
+     0,
+     0,
+     0.0
+    ],
+    "outline": [
+     155,
+     166,
+     188
+    ],
+    "ow": 2.5,
+    "rad": 14,
+    "parent": null,
+    "anchor": null,
+    "z": 4,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "keep",
+    "name": "CamText",
+    "rect": [
+     1248,
+     438,
+     1498,
+     478
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "vis": false
+   },
+   {
+    "type": "text",
+    "name": "Instruction",
+    "s": "시범을 보고 2회 따라 해 주세요",
+    "weight": "Bold",
+    "px": 33,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     1239.6015625,
+     657.5
+    ],
+    "align": "C",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": true,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "box",
+    "name": "CheckBar",
+    "rect": [
+     981,
+     728,
+     1498,
+     811
+    ],
+    "fill": [
+     22,
+     59,
+     84
+    ],
+    "outline": [
+     52,
+     95,
+     128
+    ],
+    "ow": 2.0,
+    "rad": 14,
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "CheckLabel",
+    "s": "올바른 자세 확인",
+    "weight": "Bold",
+    "px": 35,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     1054.5,
+     744
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "CountNow",
+    "s": "0",
+    "weight": "Bold",
+    "px": 51,
+    "color": [
+     255,
+     186,
+     32
+    ],
+    "pos": [
+     1361.59375,
+     727
+    ],
+    "align": "R",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": true,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "CountMax",
+    "s": "/ 2",
+    "weight": "Bold",
+    "px": 40,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     1376.5,
+     738
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": true,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "keep",
+    "name": "CountText",
+    "rect": [
+     1320.5,
+     745,
+     1440.5,
+     805
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "vis": false
+   }
+  ],
+  "size": [
+   563,
+   767
+  ]
+ },
+ "card": {
+  "name": "card",
+  "wbp": "/Game/_Jelly/UI/WBP_Subtitle",
+  "root": "CardCanvas",
+  "rect": [
+   1281,
+   108,
+   1640,
+   236
+  ],
+  "els": [
+   {
+    "type": "img",
+    "name": "CardImage",
+    "tex": "T_GH_Card_JumpSquat",
+    "rect": [
+     1331.3431372549019,
+     120.0,
+     1372.6568627450981,
+     206.0
+    ],
+    "tint": null,
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "box",
+    "name": "CardDivider",
+    "rect": [
+     1418,
+     128,
+     1420.2,
+     196
+    ],
+    "fill": [
+     150,
+     160,
+     178,
+     0.75
+    ],
+    "outline": null,
+    "ow": 2.0,
+    "rad": 1,
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "CardTitle",
+    "s": "3초 안에",
+    "weight": "Medium",
+    "px": 24,
+    "color": [
+     255,
+     196,
+     46
+    ],
+    "pos": [
+     1444.0,
+     120
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "keep",
+    "name": "ScaleBox_0",
+    "rect": [
+     1444,
+     154,
+     1626,
+     199
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "vis": null
+   },
+   {
+    "type": "text",
+    "name": "CardName",
+    "s": "점프 스쿼트",
+    "weight": "Medium",
+    "px": 33.5,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     1444.0,
+     150
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "keep",
+    "name": "TimeBarBox",
+    "rect": [
+     1301,
+     211,
+     1621,
+     221
+    ],
+    "parent": null,
+    "anchor": null,
+    "z": 1,
+    "vis": null
+   }
+  ],
+  "card": [
+   1281,
+   108,
+   1640,
+   236
+  ],
+  "campanel": [
+   1285,
+   271,
+   1641,
+   855
+  ]
+ },
+ "tutstart": {
+  "name": "tutstart",
+  "wbp": "/Game/_Jelly/UI/WBP_TutorialStart",
+  "root": "Root",
+  "rect": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "els": [
+   {
+    "type": "blur",
+    "name": "BgBlur",
+    "rect": [
+     0,
+     0,
+     1672,
+     941
+    ],
+    "strength": 7,
+    "parent": null,
+    "stretch": true,
+    "z": 0
+   },
+   {
+    "type": "box",
+    "name": "Dim",
+    "rect": [
+     0,
+     0,
+     1672,
+     941
+    ],
+    "fill": [
+     2,
+     8,
+     16,
+     0.38
+    ],
+    "outline": null,
+    "ow": 2.0,
+    "rad": 0,
+    "parent": null,
+    "anchor": null,
+    "z": 0,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "nine",
+    "name": "Panel",
+    "rect": [
+     455,
+     240,
+     1217,
+     648
+    ],
+    "tex": "T_GH_Panel9",
+    "corner": 24,
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 1
+   },
+   {
+    "type": "img",
+    "name": "BookIcon",
+    "tex": "T_GH_Icon_Book",
+    "rect": [
+     487.4875,
+     280.2125,
+     534.5125,
+     316.7875
+    ],
+    "tint": null,
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 2,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "Title",
+    "s": "튜토리얼",
+    "weight": "Black",
+    "px": 40,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     554.0,
+     267
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 2,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "Desc",
+    "s": "버니와 함께 몸을 깨우고 출발해 보자!",
+    "weight": "Medium",
+    "px": 25,
+    "color": [
+     232,
+     236,
+     240
+    ],
+    "pos": [
+     492.0,
+     332
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 2,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "box",
+    "name": "StepBox",
+    "rect": [
+     487,
+     396,
+     1186,
+     508
+    ],
+    "fill": [
+     25,
+     52,
+     74,
+     0.92
+    ],
+    "outline": [
+     49,
+     76,
+     100
+    ],
+    "ow": 2.0,
+    "rad": 14,
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 2,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "img",
+    "name": "Step1Icon",
+    "tex": "T_GH_Step_Warmup",
+    "rect": [
+     552.3333333333334,
+     411.0,
+     595.6666666666666,
+     451.0
+    ],
+    "tint": null,
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "Step1Text",
+    "s": "준비운동",
+    "weight": "Bold",
+    "px": 24,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     530.0,
+     458
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "img",
+    "name": "Step2Icon",
+    "tex": "T_GH_Step_Squat",
+    "rect": [
+     728.1304347826087,
+     411.0,
+     769.8695652173913,
+     451.0
+    ],
+    "tint": null,
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "Step2Text",
+    "s": "스쿼트",
+    "weight": "Bold",
+    "px": 24,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     716.0,
+     458
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "img",
+    "name": "Step3Icon",
+    "tex": "T_GH_Step_Oblique",
+    "rect": [
+     913.031914893617,
+     411.0,
+     941.968085106383,
+     451.0
+    ],
+    "tint": null,
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "Step3Text",
+    "s": "오블리크",
+    "weight": "Bold",
+    "px": 24,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     880.0,
+     458
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "img",
+    "name": "Step4Icon",
+    "tex": "T_GH_Step_Obstacle",
+    "rect": [
+     1080.2307692307693,
+     411.0,
+     1121.7692307692307,
+     451.0
+    ],
+    "tint": null,
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "var": true,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "Step4Text",
+    "s": "장애물",
+    "weight": "Bold",
+    "px": 24,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     1101.1171875,
+     457.5
+    ],
+    "align": "C",
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "shadow": null,
+    "var": true,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "img",
+    "name": "Chev1",
+    "tex": "T_GH_Chevron",
+    "rect": [
+     656.9444444444445,
+     444.5,
+     667.0555555555555,
+     457.5
+    ],
+    "tint": [
+     100,
+     124,
+     144,
+     1.0
+    ],
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "img",
+    "name": "Chev2",
+    "tex": "T_GH_Chevron",
+    "rect": [
+     831.4444444444445,
+     444.5,
+     841.5555555555555,
+     457.5
+    ],
+    "tint": [
+     100,
+     124,
+     144,
+     1.0
+    ],
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "img",
+    "name": "Chev3",
+    "tex": "T_GH_Chevron",
+    "rect": [
+     1006.9444444444445,
+     444.5,
+     1017.0555555555555,
+     457.5
+    ],
+    "tint": [
+     100,
+     124,
+     144,
+     1.0
+    ],
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "button",
+    "name": "StartButton",
+    "rect": [
+     487,
+     537,
+     1186,
+     618
+    ],
+    "style": "orange",
+    "fill": null,
+    "outline": null,
+    "ow": 2.0,
+    "rad": 14,
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 3
+   },
+   {
+    "type": "text",
+    "name": "StartArrow",
+    "s": "▶",
+    "weight": "Black",
+    "px": 27,
+    "color": [
+     34,
+     22,
+     6
+    ],
+    "pos": [
+     717.0,
+     557
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 4,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "StartText",
+    "s": "플레이 시작",
+    "weight": "Black",
+    "px": 37,
+    "color": [
+     34,
+     22,
+     6
+    ],
+    "pos": [
+     766.0,
+     550
+    ],
+    "align": "L",
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 4,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   }
+  ],
+  "remove": [
+   "Title",
+   "Steps",
+   "Hint"
+  ]
+ },
+ "mainstart": {
+  "name": "mainstart",
+  "wbp": "/Game/_Jelly/UI/WBP_MainStageStart",
+  "root": "Root",
+  "rect": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "els": [
+   {
+    "type": "blur",
+    "name": "BgBlur",
+    "rect": [
+     0,
+     0,
+     1672,
+     941
+    ],
+    "strength": 7,
+    "parent": null,
+    "stretch": true,
+    "z": 0
+   },
+   {
+    "type": "box",
+    "name": "Dim",
+    "rect": [
+     0,
+     0,
+     1672,
+     941
+    ],
+    "fill": [
+     2,
+     8,
+     16,
+     0.38
+    ],
+    "outline": null,
+    "ow": 2.0,
+    "rad": 0,
+    "parent": null,
+    "anchor": null,
+    "z": 0,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "canvas",
+    "name": "PanelGroup",
+    "rect": [
+     478,
+     286,
+     1193,
+     611
+    ],
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 1
+   },
+   {
+    "type": "nine",
+    "name": "Panel",
+    "rect": [
+     478,
+     286,
+     1193,
+     611
+    ],
+    "tex": "T_GH_Panel9",
+    "corner": 24,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 0
+   },
+   {
+    "type": "text",
+    "name": "ChapterText",
+    "s": "챕터 1",
+    "weight": "Medium",
+    "px": 29.5,
+    "color": [
+     126,
+     159,
+     186
+    ],
+    "pos": [
+     529.0,
+     313
+    ],
+    "align": "L",
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "img",
+    "name": "FlagIcon",
+    "tex": "T_GH_Icon_Flag",
+    "rect": [
+     512.9708333333333,
+     385.6,
+     553.0291666666667,
+     427.4
+    ],
+    "tint": null,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 1,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "ChapterName",
+    "s": "폐기 레일",
+    "weight": "Black",
+    "px": 39.5,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     577.0,
+     375
+    ],
+    "align": "L",
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": true,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "Speaker",
+    "s": "버니",
+    "weight": "Black",
+    "px": 31.5,
+    "color": [
+     255,
+     170,
+     40
+    ],
+    "pos": [
+     519.0,
+     438
+    ],
+    "align": "L",
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "Desc",
+    "s": "장애물을 피해 공장 끝까지 같이 달려보자!",
+    "weight": "Medium",
+    "px": 30,
+    "color": [
+     232,
+     236,
+     240
+    ],
+    "pos": [
+     606.0,
+     441
+    ],
+    "align": "L",
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "button",
+    "name": "StartButton",
+    "rect": [
+     508,
+     512,
+     1031,
+     584
+    ],
+    "style": "orange",
+    "fill": null,
+    "outline": null,
+    "ow": 2.0,
+    "rad": 14,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 2
+   },
+   {
+    "type": "text",
+    "name": "StartArrow",
+    "s": "▶",
+    "weight": "Black",
+    "px": 25,
+    "color": [
+     34,
+     22,
+     6
+    ],
+    "pos": [
+     681.0,
+     528
+    ],
+    "align": "L",
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 3,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "text",
+    "name": "StartText",
+    "s": "출발하기",
+    "weight": "Black",
+    "px": 36.5,
+    "color": [
+     34,
+     22,
+     6
+    ],
+    "pos": [
+     726.0,
+     520
+    ],
+    "align": "L",
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 3,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "button",
+    "name": "HomeButton",
+    "rect": [
+     1052,
+     512,
+     1164,
+     584
+    ],
+    "style": "box",
+    "fill": [
+     0,
+     24,
+     44
+    ],
+    "outline": [
+     130,
+     164,
+     195
+    ],
+    "ow": 2.0,
+    "rad": 14,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 2
+   },
+   {
+    "type": "img",
+    "name": "HomeIcon",
+    "tex": "T_GH_Icon_Home",
+    "rect": [
+     1085.3076923076924,
+     528.0,
+     1130.6923076923076,
+     568.0
+    ],
+    "tint": null,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 3,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   }
+  ],
+  "remove": [
+   "Vignette",
+   "Title",
+   "Subtitle",
+   "Card",
+   "Hint"
+  ]
+ },
+ "tutclear": {
+  "name": "tutclear",
+  "wbp": "/Game/_Jelly/UI/WBP_TutorialClear",
+  "root": "Root",
+  "rect": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "els": [
+   {
+    "type": "blur",
+    "name": "BgBlur",
+    "rect": [
+     0,
+     0,
+     1672,
+     941
+    ],
+    "strength": 7,
+    "parent": null,
+    "stretch": true,
+    "z": 0
+   },
+   {
+    "type": "box",
+    "name": "Dim",
+    "rect": [
+     0,
+     0,
+     1672,
+     941
+    ],
+    "fill": [
+     2,
+     8,
+     16,
+     0.42
+    ],
+    "outline": null,
+    "ow": 2.0,
+    "rad": 0,
+    "parent": null,
+    "anchor": null,
+    "z": 0,
+    "var": false,
+    "vis": true
+   },
+   {
+    "type": "canvas",
+    "name": "PanelGroup",
+    "rect": [
+     544,
+     351,
+     1127,
+     590
+    ],
+    "parent": null,
+    "anchor": [
+     0.5,
+     0.5
+    ],
+    "z": 1
+   },
+   {
+    "type": "nine",
+    "name": "Panel",
+    "rect": [
+     544,
+     351,
+     1127,
+     590
+    ],
+    "tex": "T_GH_Panel9",
+    "corner": 24,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 0
+   },
+   {
+    "type": "img",
+    "name": "CheckIcon",
+    "tex": "T_GH_Icon_Check",
+    "rect": [
+     668.375,
+     387.81041666666664,
+     720.625,
+     439.18958333333336
+    ],
+    "tint": null,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 1,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   },
+   {
+    "type": "text",
+    "name": "Title",
+    "s": "튜토리얼 완료!",
+    "weight": "Black",
+    "px": 42,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "pos": [
+     740.0,
+     380
+    ],
+    "align": "L",
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 1,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "button",
+    "name": "HomeButton",
+    "rect": [
+     599,
+     472,
+     961,
+     555
+    ],
+    "style": "orange",
+    "fill": null,
+    "outline": null,
+    "ow": 2.0,
+    "rad": 14,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 2
+   },
+   {
+    "type": "text",
+    "name": "HomeText",
+    "s": "홈으로",
+    "weight": "Black",
+    "px": 31.5,
+    "color": [
+     34,
+     22,
+     6
+    ],
+    "pos": [
+     733.0,
+     488
+    ],
+    "align": "L",
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 3,
+    "shadow": null,
+    "var": false,
+    "vis": true,
+    "wrap": null
+   },
+   {
+    "type": "button",
+    "name": "RetryButton",
+    "rect": [
+     977,
+     472,
+     1073,
+     555
+    ],
+    "style": "box",
+    "fill": [
+     6,
+     43,
+     73
+    ],
+    "outline": [
+     110,
+     220,
+     240
+    ],
+    "ow": 2.0,
+    "rad": 14,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 2
+   },
+   {
+    "type": "img",
+    "name": "RetryIcon",
+    "tex": "T_GH_Icon_Retry",
+    "rect": [
+     1005.0,
+     493.5,
+     1045.0,
+     533.5
+    ],
+    "tint": null,
+    "parent": "PanelGroup",
+    "anchor": null,
+    "z": 3,
+    "var": false,
+    "draw": "image",
+    "margin": null,
+    "keep_brush": false,
+    "vis": true
+   }
+  ],
+  "remove": [
+   "Banner"
+  ]
+ }
+}

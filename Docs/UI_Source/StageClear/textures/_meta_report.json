@@ -1,0 +1,148 @@
+{
+ "T_UI_Report_Title": {
+  "box": [
+   864,
+   72,
+   1491,
+   186
+  ],
+  "offset": [
+   864,
+   72
+  ],
+  "size_px": [
+   720,
+   131
+  ],
+  "note": "STAGE CLEAR lettering off the panel colour"
+ },
+ "T_UI_Report_Flame": {
+  "box": [
+   1265,
+   554,
+   1314,
+   608
+  ],
+  "offset": [
+   1265,
+   554
+  ],
+  "size_px": [
+   56,
+   62
+  ],
+  "note": "fire icon off the calorie box colour"
+ },
+ "T_UI_Report_BtnO": {
+  "size_px": [
+   67,
+   100
+  ],
+  "cap": 0.4482758620689655,
+  "rect": [
+   800,
+   733,
+   1106,
+   820
+  ],
+  "note": "3-slice: caps 26 of 58 px keep their size, the middle stretches"
+ },
+ "T_UI_Report_RingBase": {
+  "size_px": [
+   164,
+   164
+  ],
+  "note": "no-value ring (track + dark inner disc); Play uses M_UI_Ring"
+ },
+ "colors": {
+  "panel_top": [
+   9,
+   37,
+   58
+  ],
+  "panel_bottom": [
+   6,
+   25,
+   42
+  ],
+  "panel_rim": [
+   60,
+   78,
+   98
+  ],
+  "card": [
+   19,
+   52,
+   78
+  ],
+  "ring_green": [
+   86,
+   236,
+   184
+  ],
+  "ring_orange": [
+   255,
+   151,
+   0
+  ],
+  "ring_track": [
+   58,
+   81,
+   98
+  ],
+  "ring_inner": [
+   8,
+   30,
+   52
+  ],
+  "ring_grey": [
+   58,
+   81,
+   98
+  ],
+  "orange_text": [
+   244,
+   164,
+   41
+  ],
+  "kcal_text": [
+   249,
+   162,
+   28
+  ],
+  "btn_dark_text": [
+   31,
+   15,
+   3
+  ],
+  "line": [
+   104,
+   132,
+   153
+  ],
+  "sub_white": [
+   226,
+   242,
+   248
+  ]
+ },
+ "ring": {
+  "outer_r": 71.5,
+  "inner_r": 53.5,
+  "thickness": 0.2517482517482518,
+  "centers": [
+   [
+    922.5,
+    422.5
+   ],
+   [
+    1178.0,
+    422.5
+   ],
+   [
+    1433.0,
+    422.5
+   ]
+  ]
+ }
+}

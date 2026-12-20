@@ -1,0 +1,85 @@
+{
+ "T_UI_Set_Bg": {
+  "size_px": [
+   1920,
+   1080
+  ],
+  "note": "mockup background, UI areas filled (normalised Gaussian 22 px)"
+ },
+ "T_UI_Set_Back": {
+  "box": [
+   43.8,
+   36.8,
+   74.2,
+   79.2
+  ],
+  "size_px": [
+   35,
+   48
+  ],
+  "note": "drawn chevron, stroke 5.2 mockup px"
+ },
+ "T_UI_Set_Speaker": {
+  "box": [
+   394,
+   200,
+   458,
+   253
+  ],
+  "offset": [
+   394,
+   200
+  ],
+  "size_px": [
+   73,
+   61
+  ]
+ },
+ "T_UI_Set_Chat": {
+  "box": [
+   394,
+   565,
+   457,
+   618
+  ],
+  "offset": [
+   394,
+   565
+  ],
+  "size_px": [
+   72,
+   61
+  ]
+ },
+ "T_UI_Set_Knob": {
+  "size_px": [
+   60,
+   60
+  ],
+  "disc": 48.229665071770334,
+  "note": "disc 42 mockup px + 6 px shadow margin each side"
+ },
+ "T_UI_Set_Fill": {
+  "size_px": [
+   64,
+   24
+  ],
+  "note": "Box 9-slice, margin 0.45 left / right, 0 top / bottom"
+ },
+ "T_UI_Set_ToggleOn": {
+  "size_px": [
+   129,
+   69
+  ],
+  "pad": 6,
+  "note": "102 x 50 mockup px switch + 6 px margin each side"
+ },
+ "T_UI_Set_ToggleOff": {
+  "size_px": [
+   129,
+   69
+  ],
+  "pad": 6,
+  "note": "102 x 50 mockup px switch + 6 px margin each side"
+ }
+}
